@@ -6,7 +6,7 @@ window.DASHBOARD_DATA = {
       "fechaValor": "Lunes, 30 Noviembre 2026"
     },
     "binance": {
-      "usdt": "1086,30"
+      "usdt": "1087,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -27,9 +27,9 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticia al Día",
-      "title": "Inician proyecto para recuperar la profundidad del canal de navegación del lago de Maracaibo",
-      "link": "https://noticialdia.com/al-dia/inician-proyecto-para-recuperar-la-profundidad-del-canal-de-navegacion-del-lago-de-maracaibo/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/11/PLANTILLA-WORDPRESS-46-1.webp?x74346"
+      "title": "¡Orgullo venezolano! Jesús Valenzuela rompió en llanto al recibir su medalla en la final de la Copa Libertadores",
+      "link": "https://noticialdia.com/sin-categoria/orgullo-venezolano-jesus-valenzuela-rompio-en-llanto-al-recibir-su-medalla-en-la-final-de-la-copa-libertadores/",
+      "image": null
     },
     {
       "source": "CNN en Español",
@@ -45,22 +45,22 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticiero Digital",
-      "title": "VENEZUELA RECIBIÓ 13 EQUIPOS PROCEDENTES DE CHINA PARA LA INDUSTRIA PETROLERA",
-      "link": "https://noticierodigital.com/2026/11/venezuela-recibio-13-equipos-procedentes-de-china-para-la-industria-petrolera/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2026/11/puerto-de-guanta-industria-petrolera-bolipuertos-627x376.jpg"
+      "title": "VENEZUELA OFICIALIZÓ LA ELIMINACIÓN DEL REQUISITO DE VISA PARA CIUDADANOS PANAMEÑOS",
+      "link": "https://noticierodigital.com/2026/11/venezuela-oficializo-la-eliminacion-del-requisito-de-visa-para-ciudadanos-panamenos/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2020/12/cancilleria-casa-amarilla-10dic2020.jpg"
     },
     {
       "source": "La Verdad",
-      "title": "Expulsan de Colombia a 14 venezolanos por infracciones a las normas de convivencia",
-      "link": "https://laverdad.com/expulsan-de-colombia-a-14-venezolanos-por-infracciones-a-las-normas-de-convivencia/",
-      "image": "https://laverdad.com/wp-content/uploads/2026/11/Migraciaon-colombia.jpg"
+      "title": "Papa León XIV pide pasos concretos hacia la paz durante el Adviento",
+      "link": "https://laverdad.com/papa-leon-xiv-pide-pasos-concretos-hacia-la-paz-durante-el-adviento/",
+      "image": "https://laverdad.com/wp-content/uploads/2026/11/54132a0e9e87e01ea629a5f92143a1ddca8bc008-scaled.jpg"
     },
     {
       "source": "Diario Versión Final",
-      "title": "Netanyahu propone un gobierno rotatorio con su rival Gadi Eisenkot",
-      "link": "https://diarioversionfinal.com/mundo/netanyahu-propone-un-gobierno-rotatorio-con-su-rival-gadi-eisenkot/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/11/9R2rE2ZO-image-750x430.jpg"
+      "title": "\"Este es nuestro patio trasero\": funcionario del Pentágono destaca acuerdo militar con Venezuela",
+      "link": "https://diarioversionfinal.com/mundo/este-es-nuestro-patio-trasero-funcionario-del-pentagono-destaca-acuerdo-militar-con-venezuela/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/11/c265103d-cecc-4cf5-ad78-cc6548281270-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-11-29T05:53:43.967Z"
+  "lastUpdate": "2026-11-29T15:10:25.728Z"
 };
