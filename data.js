@@ -6,7 +6,7 @@ window.DASHBOARD_DATA = {
       "fechaValor": "Lunes, 30 Noviembre 2026"
     },
     "binance": {
-      "usdt": "1087,00"
+      "usdt": "1076,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -15,21 +15,21 @@ window.DASHBOARD_DATA = {
   "news": [
     {
       "source": "Banca y Negocios",
-      "title": "Producción del sector cárnico aumentó a más de 5 millones de toneladas en lo que va de 2026",
-      "link": "https://www.bancaynegocios.com/produccion-del-sector-carnico-aumento-a-mas-de-5-millones-de-toneladas-en-lo-que-va-de-2026/",
-      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/11/VLADIMIR-PADRINO-COSECHA-DE-ARROZ.jpeg"
+      "title": "#Recuperación: Importaciones aumentaron 15% en el Puerto de La Guaira en el tercer trimestre",
+      "link": "https://www.bancaynegocios.com/recuperacion-importaciones-aumentaron-15-en-el-puerto-de-la-guaira-en-el-tercer-trimestre/",
+      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/07/PuertoDeLaGuairaMaquinasContenedores.jpg"
     },
     {
       "source": "Infobae",
-      "title": "Venezuela eliminó el requisito de visado para los ciudadanos de Panamá tras años de roces diplomáticos",
-      "link": "https://www.infobae.com/venezuela/2026/11/29/venezuela-elimino-el-requisito-de-visado-para-los-ciudadanos-de-panama-tras-anos-de-roces-diplomaticos/",
-      "image": "https://www.infobae.com/resizer/v2/7KGVDJKU4BGI5BFYPB6F35D3YY.jpg?auth=15663ee9f6826f905e1328a8fbeae1435d47869c77a42f1fdb80932ca4f342da&smart=true&width=350&height=197&quality=85"
+      "title": "Seis fusiles de guerra desaparecidos del Fuerte Tiuna, cinco militares investigados y solo un sargento condenado",
+      "link": "https://www.infobae.com/venezuela/2026/11/29/seis-fusiles-de-guerra-desaparecidos-del-fuerte-tiuna-cinco-militares-investigados-y-solo-un-sargento-condenado/",
+      "image": "https://www.infobae.com/resizer/v2/KIHFLICENFDNJH4CEGONYJYLSY.png?auth=e198fa160b88bbb447793d5c1673f6ad6412cb611d5f020386fa7e9c2667e512&smart=true&width=350&height=197&quality=85"
     },
     {
       "source": "Noticia al Día",
-      "title": "¡Orgullo venezolano! Jesús Valenzuela rompió en llanto al recibir su medalla en la final de la Copa Libertadores",
-      "link": "https://noticialdia.com/sin-categoria/orgullo-venezolano-jesus-valenzuela-rompio-en-llanto-al-recibir-su-medalla-en-la-final-de-la-copa-libertadores/",
-      "image": null
+      "title": "Adiós al eterno tricampeón mundial del boxeo: Betulio González",
+      "link": "https://noticialdia.com/principal/adios-al-eterno-tricampeon-mundial-del-boxeo-betulio-gonzalez/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/11/Diseno-sin-titulo-20-6.webp?x74346"
     },
     {
       "source": "CNN en Español",
@@ -39,15 +39,15 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Venezuela elimina requisito de visa para ciudadanos de Panamá",
-      "link": "https://noticiasvenevision.com/noticias/politica/venezuela-elimina-requisito-de-visa-para-ciudadanos-de-panama",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/images-1-856522.jpg"
+      "title": "Delcy Rodríguez recibe la visita del presidente de Cohesia, Christian Rodríguez",
+      "link": "https://noticiasvenevision.com/noticias/politica/delcy-rodriguez-recibe-la-visita-del-presidente-de-cohesia-christian-rodriguez",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/saveclip.app_937095953_18653214565034954_8424804578341932326_n-e6b83a.jpg"
     },
     {
       "source": "Noticiero Digital",
-      "title": "VENEZUELA OFICIALIZÓ LA ELIMINACIÓN DEL REQUISITO DE VISA PARA CIUDADANOS PANAMEÑOS",
-      "link": "https://noticierodigital.com/2026/11/venezuela-oficializo-la-eliminacion-del-requisito-de-visa-para-ciudadanos-panamenos/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2020/12/cancilleria-casa-amarilla-10dic2020.jpg"
+      "title": "DESINFECTARON LICEOS Y UN CENTRO ASISTENCIAL TRAS INTOXICACIÓN MASIVA EN TÁCHIRA",
+      "link": "https://noticierodigital.com/2026/11/desinfectaron-liceos-y-un-centro-asistencial-tras-intoxicacion-masiva-en-tachira/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2026/11/sanitizacion-liceos-tachira-intoxicacion-627x376.jpg"
     },
     {
       "source": "La Verdad",
@@ -57,10 +57,10 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Diario Versión Final",
-      "title": "\"Este es nuestro patio trasero\": funcionario del Pentágono destaca acuerdo militar con Venezuela",
-      "link": "https://diarioversionfinal.com/mundo/este-es-nuestro-patio-trasero-funcionario-del-pentagono-destaca-acuerdo-militar-con-venezuela/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/11/c265103d-cecc-4cf5-ad78-cc6548281270-750x430.jpg"
+      "title": "Pedro Sánchez felicita a Alberto Núñez Feijóo por su victoria en las elecciones de España",
+      "link": "https://diarioversionfinal.com/mundo/pedro-sanchez-felicita-a-alberto-nunez-feijoo-por-su-victoria-en-las-elecciones-de-espana/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/11/PEDRO-Y-FEIJOO.jpeg"
     }
   ],
-  "lastUpdate": "2026-11-29T15:10:25.728Z"
+  "lastUpdate": "2026-11-29T22:29:43.342Z"
 };
