@@ -6,7 +6,7 @@ window.DASHBOARD_DATA = {
       "fechaValor": "Lunes, 30 Noviembre 2026"
     },
     "binance": {
-      "usdt": "1082,00"
+      "usdt": "1086,30"
     },
     "kontigo": {
       "usd": "N/A"
@@ -21,15 +21,15 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Infobae",
-      "title": "María Corina Machado prometió terminar con las expropiaciones en Venezuela: “Vamos a desmontar ese aparato socialista y criminal”",
-      "link": "https://www.infobae.com/venezuela/2026/11/28/maria-corina-machado-prometio-terminar-con-las-expropiaciones-en-venezuela-vamos-a-desmontar-ese-aparato-socialista-y-criminal/",
-      "image": "https://www.infobae.com/resizer/v2/DRZ4MZNFDZBLRMNRDQQQDSUTBM.JPG?auth=c139f87a8cb1d8264ef925d17f47a1dcd6d766f8a60e8701424643b954355040&smart=true&width=350&height=197&quality=85"
+      "title": "Venezuela eliminó el requisito de visado para los ciudadanos de Panamá tras años de roces diplomáticos",
+      "link": "https://www.infobae.com/venezuela/2026/11/29/venezuela-elimino-el-requisito-de-visado-para-los-ciudadanos-de-panama-tras-anos-de-roces-diplomaticos/",
+      "image": "https://www.infobae.com/resizer/v2/7KGVDJKU4BGI5BFYPB6F35D3YY.jpg?auth=15663ee9f6826f905e1328a8fbeae1435d47869c77a42f1fdb80932ca4f342da&smart=true&width=350&height=197&quality=85"
     },
     {
       "source": "Noticia al Día",
-      "title": "Canciller Oliver Blanco anuncia la supresión del requisito de visa para ciudadanos de Panamá",
-      "link": "https://noticialdia.com/principal/canciller-oliver-blanco-anuncia-la-supresion-del-requisito-de-visa-para-ciudadanos-de-panama/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/11/v-efe-83.webp?x74346"
+      "title": "Inician proyecto para recuperar la profundidad del canal de navegación del lago de Maracaibo",
+      "link": "https://noticialdia.com/al-dia/inician-proyecto-para-recuperar-la-profundidad-del-canal-de-navegacion-del-lago-de-maracaibo/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/11/PLANTILLA-WORDPRESS-46-1.webp?x74346"
     },
     {
       "source": "CNN en Español",
@@ -57,10 +57,10 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Diario Versión Final",
-      "title": "Explosión en Afganistán deja al menos 10 muertos, la mayoría niños",
-      "link": "https://diarioversionfinal.com/mundo/explosion-en-afganistan-deja-al-menos-10-muertos-la-mayoria-ninos/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2023/06/Afganistan-ninas-750x430.jpg"
+      "title": "Netanyahu propone un gobierno rotatorio con su rival Gadi Eisenkot",
+      "link": "https://diarioversionfinal.com/mundo/netanyahu-propone-un-gobierno-rotatorio-con-su-rival-gadi-eisenkot/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/11/9R2rE2ZO-image-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-11-28T23:31:47.653Z"
+  "lastUpdate": "2026-11-29T05:53:43.967Z"
 };
