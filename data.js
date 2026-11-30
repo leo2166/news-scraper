@@ -6,7 +6,7 @@ window.DASHBOARD_DATA = {
       "fechaValor": "Lunes, 30 Noviembre 2026"
     },
     "binance": {
-      "usdt": "1083,00"
+      "usdt": "1080,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -15,9 +15,9 @@ window.DASHBOARD_DATA = {
   "news": [
     {
       "source": "Banca y Negocios",
-      "title": "#Recuperación: Importaciones aumentaron 15% en el Puerto de La Guaira en el tercer trimestre",
-      "link": "https://www.bancaynegocios.com/recuperacion-importaciones-aumentaron-15-en-el-puerto-de-la-guaira-en-el-tercer-trimestre/",
-      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/07/PuertoDeLaGuairaMaquinasContenedores.jpg"
+      "title": "#Dato: Economistas venezolanos proponen 4 aspectos para la reestructuración de la deuda",
+      "link": "https://www.bancaynegocios.com/dato-economistas-venezolanos-proponen-4-aspectos-para-la-reestructuracion-de-la-deuda/",
+      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/11/deuda-externa-1024x512-1-e1795629349395.png"
     },
     {
       "source": "Infobae",
@@ -27,9 +27,9 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticia al Día",
-      "title": "Proyecto Deporte Soy, Siglo 21 lamenta el fallecimiento de Betulio González:",
-      "link": "https://noticialdia.com/?p=699929",
-      "image": null
+      "title": "Todo listo para el retumbe de tambores en Cabimas en honor a San Benito",
+      "link": "https://noticialdia.com/?p=699951",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/11/San_Benito-pp.webp?x74346"
     },
     {
       "source": "CNN en Español",
@@ -45,22 +45,22 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticiero Digital",
-      "title": "DESINFECTARON LICEOS Y UN CENTRO ASISTENCIAL TRAS INTOXICACIÓN MASIVA EN TÁCHIRA",
-      "link": "https://noticierodigital.com/2026/11/desinfectaron-liceos-y-un-centro-asistencial-tras-intoxicacion-masiva-en-tachira/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2026/11/sanitizacion-liceos-tachira-intoxicacion-627x376.jpg"
+      "title": "PRESOS POLÍTICOS SUSPENDEN HUELGA DE HAMBRE EN RAMO VERDE",
+      "link": "https://noticierodigital.com/2026/11/presos-politicos-suspenden-huelga-de-hambre-en-ramo-verde/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2019/12/ramoverde_11dic2019_.jpg"
     },
     {
       "source": "La Verdad",
-      "title": "Papa León XIV pide pasos concretos hacia la paz durante el Adviento",
-      "link": "https://laverdad.com/papa-leon-xiv-pide-pasos-concretos-hacia-la-paz-durante-el-adviento/",
-      "image": "https://laverdad.com/wp-content/uploads/2026/11/54132a0e9e87e01ea629a5f92143a1ddca8bc008-scaled.jpg"
+      "title": "Sánchez dimite como secretario general del PSOE tras derrota electoral",
+      "link": "https://laverdad.com/sanchez-dimite-como-secretario-general-del-psoe-tras-derrota-electoral/",
+      "image": "https://laverdad.com/wp-content/uploads/2026/11/Pedro-Sanchez-elecciones.jpg"
     },
     {
       "source": "Diario Versión Final",
-      "title": "Pedro Sánchez felicita a Alberto Núñez Feijóo por su victoria en las elecciones de España",
-      "link": "https://diarioversionfinal.com/mundo/pedro-sanchez-felicita-a-alberto-nunez-feijoo-por-su-victoria-en-las-elecciones-de-espana/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/11/PEDRO-Y-FEIJOO.jpeg"
+      "title": "ABC: EE. UU prepara escenarios de intervención militar en Cuba",
+      "link": "https://diarioversionfinal.com/mundo/abc-ee-uu-prepara-escenarios-de-intervencion-militar-en-cuba/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/11/images-24.jpg"
     }
   ],
-  "lastUpdate": "2026-11-30T03:57:48.289Z"
+  "lastUpdate": "2026-11-30T15:06:55.195Z"
 };
