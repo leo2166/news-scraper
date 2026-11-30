@@ -6,7 +6,7 @@ window.DASHBOARD_DATA = {
       "fechaValor": "Lunes, 30 Noviembre 2026"
     },
     "binance": {
-      "usdt": "1076,00"
+      "usdt": "1083,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -27,9 +27,9 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticia al Día",
-      "title": "Adiós al eterno tricampeón mundial del boxeo: Betulio González",
-      "link": "https://noticialdia.com/principal/adios-al-eterno-tricampeon-mundial-del-boxeo-betulio-gonzalez/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/11/Diseno-sin-titulo-20-6.webp?x74346"
+      "title": "Proyecto Deporte Soy, Siglo 21 lamenta el fallecimiento de Betulio González:",
+      "link": "https://noticialdia.com/?p=699929",
+      "image": null
     },
     {
       "source": "CNN en Español",
@@ -39,9 +39,9 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Delcy Rodríguez recibe la visita del presidente de Cohesia, Christian Rodríguez",
-      "link": "https://noticiasvenevision.com/noticias/politica/delcy-rodriguez-recibe-la-visita-del-presidente-de-cohesia-christian-rodriguez",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/saveclip.app_937095953_18653214565034954_8424804578341932326_n-e6b83a.jpg"
+      "title": "Venezuela saluda la participación ciudadana en las elecciones de España y aboga por fortalecer la cooperación",
+      "link": "https://noticiasvenevision.com/noticias/politica/venezuela-saluda-la-participacion-ciudadana-en-las-elecciones-de-espana-y-aboga-por-fortalecer-la-cooperacion",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/plantillas-instagram-4-439296.jpg"
     },
     {
       "source": "Noticiero Digital",
@@ -62,5 +62,5 @@ window.DASHBOARD_DATA = {
       "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/11/PEDRO-Y-FEIJOO.jpeg"
     }
   ],
-  "lastUpdate": "2026-11-29T22:29:43.342Z"
+  "lastUpdate": "2026-11-30T03:57:48.289Z"
 };
