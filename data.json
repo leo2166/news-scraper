@@ -1,12 +1,12 @@
 {
   "rates": {
     "bcv": {
-      "usd": "928,55",
-      "eur": "1016,30",
-      "fechaValor": "Lunes, 30 Noviembre 2026"
+      "usd": "930,00",
+      "eur": "1012,51",
+      "fechaValor": "Martes, 01 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1080,00"
+      "usdt": "1061,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -15,21 +15,21 @@
   "news": [
     {
       "source": "Banca y Negocios",
-      "title": "#Dato: Economistas venezolanos proponen 4 aspectos para la reestructuración de la deuda",
-      "link": "https://www.bancaynegocios.com/dato-economistas-venezolanos-proponen-4-aspectos-para-la-reestructuracion-de-la-deuda/",
-      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/11/deuda-externa-1024x512-1-e1795629349395.png"
+      "title": "Venezolanos mueven miles de millones de dólares en criptomonedas ante desplome del bolívar",
+      "link": "https://www.bancaynegocios.com/venezolanos-mueven-miles-de-millones-de-dolares-en-criptomonedas-ante-desplome-del-bolivar/",
+      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/11/AFP__20261130__D6G969F__v1__MidRes__VenezuelaEconomyCrypto-e1796068954333.jpg"
     },
     {
       "source": "Infobae",
-      "title": "Seis fusiles de guerra desaparecidos del Fuerte Tiuna, cinco militares investigados y solo un sargento condenado",
-      "link": "https://www.infobae.com/venezuela/2026/11/29/seis-fusiles-de-guerra-desaparecidos-del-fuerte-tiuna-cinco-militares-investigados-y-solo-un-sargento-condenado/",
-      "image": "https://www.infobae.com/resizer/v2/KIHFLICENFDNJH4CEGONYJYLSY.png?auth=e198fa160b88bbb447793d5c1673f6ad6412cb611d5f020386fa7e9c2667e512&smart=true&width=350&height=197&quality=85"
+      "title": "Venezuela acordó renegociar una deuda de USD 1.128 millones con Brasil tras restablecer los vínculos diplomáticos entre ambos países",
+      "link": "https://www.infobae.com/venezuela/2026/12/01/venezuela-acordo-renegociar-una-deuda-de-usd-1128-millones-con-brasil-tras-restablecer-los-vinculos-diplomaticos-entre-ambos-paises/",
+      "image": "https://www.infobae.com/resizer/v2/CKSPE26RDBAKRC7FZRKLDG3PFI.JPG?auth=7fdb0eb1121887c7f8be9cd7208202be1540ddac22510dfd610792bd51bdb536&smart=true&width=350&height=197&quality=85"
     },
     {
       "source": "Noticia al Día",
-      "title": "Todo listo para el retumbe de tambores en Cabimas en honor a San Benito",
-      "link": "https://noticialdia.com/?p=699951",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/11/San_Benito-pp.webp?x74346"
+      "title": "¡Broche de oro! Jackson Chourio se titula campeón del Festival Jonrón Pepsi y corona un 2026 histórico",
+      "link": "https://noticialdia.com/deportes/broche-de-oro-jackson-chourio-se-titula-campeon-del-festival-jonron-pepsi-y-corona-un-2026-historico/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/11/20261130_223013_0000-1.webp?x74346"
     },
     {
       "source": "CNN en Español",
@@ -39,28 +39,28 @@
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Venezuela saluda la participación ciudadana en las elecciones de España y aboga por fortalecer la cooperación",
-      "link": "https://noticiasvenevision.com/noticias/politica/venezuela-saluda-la-participacion-ciudadana-en-las-elecciones-de-espana-y-aboga-por-fortalecer-la-cooperacion",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/plantillas-instagram-4-439296.jpg"
+      "title": "Diosdado Cabello afirma que magistrados con menos de 12 años en el cargo pueden postularse al TSJ",
+      "link": "https://noticiasvenevision.com/noticias/politica/diosdado-cabello-afirma-que-magistrados-con-menos-de-12-anos-en-el-cargo-pueden-postularse-al-tsj",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/photo_5136782106246713688_x-833891.jpg"
     },
     {
       "source": "Noticiero Digital",
-      "title": "PRESOS POLÍTICOS SUSPENDEN HUELGA DE HAMBRE EN RAMO VERDE",
-      "link": "https://noticierodigital.com/2026/11/presos-politicos-suspenden-huelga-de-hambre-en-ramo-verde/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2019/12/ramoverde_11dic2019_.jpg"
+      "title": "CAPTURARON EN CARACAS A UN HOMBRE REQUERIDO POR MÉXICO POR POSESIÓN ILEGAL DE TARJETAS BANCARIAS",
+      "link": "https://noticierodigital.com/2026/11/capturaron-en-caracas-a-un-hombre-requerido-por-mexico-por-posesion-ilegal-de-tarjetas-bancarias/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2026/11/detencion-mexico-caracas-interpol-627x376.jpg"
     },
     {
       "source": "La Verdad",
-      "title": "Sánchez dimite como secretario general del PSOE tras derrota electoral",
-      "link": "https://laverdad.com/sanchez-dimite-como-secretario-general-del-psoe-tras-derrota-electoral/",
-      "image": "https://laverdad.com/wp-content/uploads/2026/11/Pedro-Sanchez-elecciones.jpg"
+      "title": "Sismo de magnitud preliminar 6,8 sacude el sur de México",
+      "link": "https://laverdad.com/sismo-de-magnitud-preliminar-68-sacude-el-sur-de-mexico/",
+      "image": "https://laverdad.com/wp-content/uploads/2026/11/Sismo-Mexico.jpg"
     },
     {
       "source": "Diario Versión Final",
-      "title": "ABC: EE. UU prepara escenarios de intervención militar en Cuba",
-      "link": "https://diarioversionfinal.com/mundo/abc-ee-uu-prepara-escenarios-de-intervencion-militar-en-cuba/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/11/images-24.jpg"
+      "title": "Advierten sobre riesgos neurológicos de anestésico hospitalario en pacientes con ascendencia venezolana por línea materna",
+      "link": "https://diarioversionfinal.com/mundo/advierten-sobre-riesgos-neurologicos-de-anestesico-hospitalario-en-pacientes-con-ascendencia-venezolana-por-linea-materna/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/Sevoflurano-30-11-2026-554x430.jpg"
     }
   ],
-  "lastUpdate": "2026-11-30T15:06:55.195Z"
+  "lastUpdate": "2026-12-01T06:29:00.677Z"
 }
