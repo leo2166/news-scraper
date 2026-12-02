@@ -1,12 +1,12 @@
 {
   "rates": {
     "bcv": {
-      "usd": "930,00",
-      "eur": "1012,51",
-      "fechaValor": "Martes, 01 Diciembre 2026"
+      "usd": "932,09",
+      "eur": "1012,29",
+      "fechaValor": "Miércoles, 02 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1061,00"
+      "usdt": "1066,89"
     },
     "kontigo": {
       "usd": "N/A"
@@ -15,21 +15,21 @@
   "news": [
     {
       "source": "Banca y Negocios",
-      "title": "Venezolanos mueven miles de millones de dólares en criptomonedas ante desplome del bolívar",
-      "link": "https://www.bancaynegocios.com/venezolanos-mueven-miles-de-millones-de-dolares-en-criptomonedas-ante-desplome-del-bolivar/",
-      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/11/AFP__20261130__D6G969F__v1__MidRes__VenezuelaEconomyCrypto-e1796068954333.jpg"
+      "title": "Inflación acumula alza de 258,23% en 11 meses y subió 306,83% interanual",
+      "link": "https://www.bancaynegocios.com/inflacion-acumula-alza-de-258coma23-porciento-en-11-meses-y-subio-306coma83-porciento-interanual/",
+      "image": "https://www.bancaynegocios.com/wp-content/uploads/2024/01/BCV-sede.jpg"
     },
     {
       "source": "Infobae",
-      "title": "Venezuela acordó renegociar una deuda de USD 1.128 millones con Brasil tras restablecer los vínculos diplomáticos entre ambos países",
-      "link": "https://www.infobae.com/venezuela/2026/12/01/venezuela-acordo-renegociar-una-deuda-de-usd-1128-millones-con-brasil-tras-restablecer-los-vinculos-diplomaticos-entre-ambos-paises/",
-      "image": "https://www.infobae.com/resizer/v2/CKSPE26RDBAKRC7FZRKLDG3PFI.JPG?auth=7fdb0eb1121887c7f8be9cd7208202be1540ddac22510dfd610792bd51bdb536&smart=true&width=350&height=197&quality=85"
+      "title": "Sin brindar detalles, Delcy Rodríguez prometió más indultos para presos políticos en Venezuela",
+      "link": "https://www.infobae.com/venezuela/2026/12/02/sin-brindar-detalles-delcy-rodriguez-prometio-mas-indultos-para-presos-politicos-en-venezuela/",
+      "image": "https://www.infobae.com/resizer/v2/335YY3UWL5CRVOZFUOTUPYKNHI.JPG?auth=dc1e56a9c866431c889f9a6a37a699a7594d0d32806bb307b49dc274256fb615&smart=true&width=350&height=197&quality=85"
     },
     {
       "source": "Noticia al Día",
-      "title": "¡Broche de oro! Jackson Chourio se titula campeón del Festival Jonrón Pepsi y corona un 2026 histórico",
-      "link": "https://noticialdia.com/deportes/broche-de-oro-jackson-chourio-se-titula-campeon-del-festival-jonron-pepsi-y-corona-un-2026-historico/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/11/20261130_223013_0000-1.webp?x74346"
+      "title": "Boxeadores de San Francisco rinden emotivo tributo a Betulio González en su gimnasio antes de su última morada",
+      "link": "https://noticialdia.com/al-dia/boxeadores-de-san-francisco-rinden-emotivo-tributo-a-betulio-gonzalez-en-su-gimnasio-antes-de-su-ultima-morada/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/v-efe-42.webp?x74346"
     },
     {
       "source": "CNN en Español",
@@ -39,28 +39,28 @@
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Diosdado Cabello afirma que magistrados con menos de 12 años en el cargo pueden postularse al TSJ",
-      "link": "https://noticiasvenevision.com/noticias/politica/diosdado-cabello-afirma-que-magistrados-con-menos-de-12-anos-en-el-cargo-pueden-postularse-al-tsj",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/photo_5136782106246713688_x-833891.jpg"
+      "title": "María Corina Machado afirma que sin elecciones el país tendrá dificultades para atraer inversión extranjera",
+      "link": "https://noticiasvenevision.com/noticias/politica/maria-corina-machado-afirma-que-sin-elecciones-el-pais-tendra-dificultades-para-atraer-inversion-extranjera",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/venezuela-machado-lider-513b9b.webp"
     },
     {
       "source": "Noticiero Digital",
-      "title": "CAPTURARON EN CARACAS A UN HOMBRE REQUERIDO POR MÉXICO POR POSESIÓN ILEGAL DE TARJETAS BANCARIAS",
-      "link": "https://noticierodigital.com/2026/11/capturaron-en-caracas-a-un-hombre-requerido-por-mexico-por-posesion-ilegal-de-tarjetas-bancarias/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2026/11/detencion-mexico-caracas-interpol-627x376.jpg"
+      "title": "FALLECIÓ WARREN BUFFETT, EL MULTIMILLONARIO QUE REVOLUCIONÓ EL MUNDO DE LAS INVERSIONES",
+      "link": "https://noticierodigital.com/2026/12/fallecio-warren-buffett-el-multimillonario-que-revoluciono-el-mundo-de-las-inversiones/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/warren-buffett-627x376.jpg"
     },
     {
       "source": "La Verdad",
-      "title": "Sismo de magnitud preliminar 6,8 sacude el sur de México",
-      "link": "https://laverdad.com/sismo-de-magnitud-preliminar-68-sacude-el-sur-de-mexico/",
-      "image": "https://laverdad.com/wp-content/uploads/2026/11/Sismo-Mexico.jpg"
+      "title": "Registran casi 1.600 muertes por sida cada día en el mundo durante 2025",
+      "link": "https://laverdad.com/registran-casi-1-600-muertes-por-sida-cada-dia-en-el-mundo-durante-2025/",
+      "image": "https://laverdad.com/wp-content/uploads/2026/12/Dia-Mundial-de-la-Lucha-contra-el-Sida.jpg"
     },
     {
       "source": "Diario Versión Final",
-      "title": "Advierten sobre riesgos neurológicos de anestésico hospitalario en pacientes con ascendencia venezolana por línea materna",
-      "link": "https://diarioversionfinal.com/mundo/advierten-sobre-riesgos-neurologicos-de-anestesico-hospitalario-en-pacientes-con-ascendencia-venezolana-por-linea-materna/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/Sevoflurano-30-11-2026-554x430.jpg"
+      "title": "Warren Buffett, un gigante de las finanzas que falleció a los 96 años",
+      "link": "https://diarioversionfinal.com/mundo/warren-buffett-un-gigante-de-las-finanzas-que-fallecio-a-los-96-anos/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/i6AWaZ9i-image-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-01T06:29:00.677Z"
+  "lastUpdate": "2026-12-02T04:01:10.629Z"
 }
