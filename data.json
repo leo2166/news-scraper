@@ -1,12 +1,12 @@
 {
   "rates": {
     "bcv": {
-      "usd": "932,09",
-      "eur": "1012,29",
-      "fechaValor": "Miércoles, 02 Diciembre 2026"
+      "usd": "934,30",
+      "eur": "1014,66",
+      "fechaValor": "Jueves, 03 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1066,89"
+      "usdt": "1075,54"
     },
     "kontigo": {
       "usd": "N/A"
@@ -15,21 +15,21 @@
   "news": [
     {
       "source": "Banca y Negocios",
-      "title": "Inflación acumula alza de 258,23% en 11 meses y subió 306,83% interanual",
-      "link": "https://www.bancaynegocios.com/inflacion-acumula-alza-de-258coma23-porciento-en-11-meses-y-subio-306coma83-porciento-interanual/",
-      "image": "https://www.bancaynegocios.com/wp-content/uploads/2024/01/BCV-sede.jpg"
+      "title": "Producción animal en Venezuela creció más de 5% en los primeros diez meses de 2026",
+      "link": "https://www.bancaynegocios.com/produccion-animal-en-venezuela-crecio-mas-de-5-porciento-en-los-primeros-diez-meses-de-2026/",
+      "image": "https://www.bancaynegocios.com/wp-content/uploads/2025/05/ganado.jpeg"
     },
     {
       "source": "Infobae",
-      "title": "Sin brindar detalles, Delcy Rodríguez prometió más indultos para presos políticos en Venezuela",
-      "link": "https://www.infobae.com/venezuela/2026/12/02/sin-brindar-detalles-delcy-rodriguez-prometio-mas-indultos-para-presos-politicos-en-venezuela/",
-      "image": "https://www.infobae.com/resizer/v2/335YY3UWL5CRVOZFUOTUPYKNHI.JPG?auth=dc1e56a9c866431c889f9a6a37a699a7594d0d32806bb307b49dc274256fb615&smart=true&width=350&height=197&quality=85"
+      "title": "La Corte Penal Internacional confirmó avances en la causa por presuntos crímenes de lesa humanidad en Venezuela",
+      "link": "https://www.infobae.com/venezuela/2026/12/03/la-corte-penal-internacional-confirmo-avances-en-la-causa-por-presuntos-crimenes-de-lesa-humanidad-en-venezuela/",
+      "image": "https://www.infobae.com/resizer/v2/DS5SW3Q6EJFEDBEJKDLY6HEOQI.png?auth=0ee7095f9af985839b9fd203e4eea89f7dc0aa5df35e0fda021cad07fe49a451&smart=true&width=350&height=197&quality=85"
     },
     {
       "source": "Noticia al Día",
-      "title": "Boxeadores de San Francisco rinden emotivo tributo a Betulio González en su gimnasio antes de su última morada",
-      "link": "https://noticialdia.com/al-dia/boxeadores-de-san-francisco-rinden-emotivo-tributo-a-betulio-gonzalez-en-su-gimnasio-antes-de-su-ultima-morada/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/v-efe-42.webp?x74346"
+      "title": "Delcy Rodríguez anuncia plan maestro con empresa estadounidense MasTec para recuperar el sistema eléctrico",
+      "link": "https://noticialdia.com/principal/delcy-rodriguez-anuncia-plan-maestro-con-empresa-estadounidense-mastec-para-recuperar-el-sistema-electrico/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/Diseno-sin-titulo_20261202_221558_0000.webp?x56337"
     },
     {
       "source": "CNN en Español",
@@ -39,28 +39,28 @@
     },
     {
       "source": "Noticias Venevisión",
-      "title": "María Corina Machado afirma que sin elecciones el país tendrá dificultades para atraer inversión extranjera",
-      "link": "https://noticiasvenevision.com/noticias/politica/maria-corina-machado-afirma-que-sin-elecciones-el-pais-tendra-dificultades-para-atraer-inversion-extranjera",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/venezuela-machado-lider-513b9b.webp"
+      "title": "AN debatirá este 3 de diciembre el programa “Venezuela Renace” y la autorización de un crédito adicional",
+      "link": "https://noticiasvenevision.com/noticias/politica/an-debatira-este-3-de-diciembre-el-programa-venezuela-renace-y-la-autorizacion-de-un-credito-adicional",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/asamblea-nacional-1-32ce68.jpg"
     },
     {
       "source": "Noticiero Digital",
-      "title": "FALLECIÓ WARREN BUFFETT, EL MULTIMILLONARIO QUE REVOLUCIONÓ EL MUNDO DE LAS INVERSIONES",
-      "link": "https://noticierodigital.com/2026/12/fallecio-warren-buffett-el-multimillonario-que-revoluciono-el-mundo-de-las-inversiones/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/warren-buffett-627x376.jpg"
+      "title": "CONSECOMERCIO PROPUSO EXCLUIR DEL IGTF LAS COMPRAS COTIDIANAS DE BAJO MONTO",
+      "link": "https://noticierodigital.com/2026/12/consecomercio-propuso-excluir-del-igtf-las-compras-cotidianas-de-bajo-monto/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/Consecomercio-Jose-Gregorio-Rodriguez-627x376.jpg"
     },
     {
       "source": "La Verdad",
-      "title": "Registran casi 1.600 muertes por sida cada día en el mundo durante 2025",
-      "link": "https://laverdad.com/registran-casi-1-600-muertes-por-sida-cada-dia-en-el-mundo-durante-2025/",
-      "image": "https://laverdad.com/wp-content/uploads/2026/12/Dia-Mundial-de-la-Lucha-contra-el-Sida.jpg"
+      "title": "Imputan al expresidente paraguayo Santiago Peña y a su esposa por enriquecimiento ilícito",
+      "link": "https://laverdad.com/imputan-al-expresidente-paraguayo-santiago-pena-y-a-su-esposa-por-enriquecimiento-ilicito/",
+      "image": "https://laverdad.com/wp-content/uploads/2026/12/Santiago-Pena-presidente-Paraguay-y-esposa.jpg"
     },
     {
       "source": "Diario Versión Final",
-      "title": "Warren Buffett, un gigante de las finanzas que falleció a los 96 años",
-      "link": "https://diarioversionfinal.com/mundo/warren-buffett-un-gigante-de-las-finanzas-que-fallecio-a-los-96-anos/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/i6AWaZ9i-image-750x430.jpg"
+      "title": "Haití retoma control de su principal hospital tras expulsar a bandas armadas",
+      "link": "https://diarioversionfinal.com/mundo/haiti-retoma-control-de-su-principal-hospital-tras-expulsar-a-bandas-armadas/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/XzPG00ut-image-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-02T04:01:10.629Z"
+  "lastUpdate": "2026-12-03T04:37:36.539Z"
 }
