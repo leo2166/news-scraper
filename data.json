@@ -1,12 +1,12 @@
 {
   "rates": {
     "bcv": {
-      "usd": "935,48",
-      "eur": "1012,07",
-      "fechaValor": "Viernes, 04 Diciembre 2026"
+      "usd": "936,35",
+      "eur": "1013,25",
+      "fechaValor": "Lunes, 07 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1082,00"
+      "usdt": "1031,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -15,21 +15,21 @@
   "news": [
     {
       "source": "Banca y Negocios",
-      "title": "AN aprueba al Ejecutivo crédito adicional de 8,2 billones de bolívares para compromisos laborales y seguridad social",
-      "link": "https://www.bancaynegocios.com/an-aprueba-al-ejecutivo-credito-adicional-de-8coma2-billones-de-bolivares-para-compromisos-laborales-y-seguridad-social/",
-      "image": "https://www.bancaynegocios.com/wp-content/uploads/2023/07/ASAMBLEA-NACIONAL-NUEVA.jpg"
+      "title": "Incrementó más de 5% en bolívares: Pagan el \"Bono Único Familiar\" de diciembre (+detalles)",
+      "link": "https://www.bancaynegocios.com/incremento-mas-de-5-porciento-en-bolivares-pagan-el-bono-unico-familiar-de-diciembre-detalles/",
+      "image": "https://www.bancaynegocios.com/wp-content/uploads/2025/11/WhatsApp-Image-2025-11-28-at-5.44.35-PM-1-e1785966653382.jpeg"
     },
     {
       "source": "Infobae",
-      "title": "Así fue el emotivo reencuentro de Edmundo González Urrutia con su hija tras dos años de exilio en España",
-      "link": "https://www.infobae.com/venezuela/2026/12/04/asi-fue-el-emotivo-reencuentro-de-edmundo-gonzalez-urrutia-con-su-hija-tras-dos-anos-de-exilio-en-espana/",
-      "image": "https://www.infobae.com/resizer/v2/BS6VT5OJDBGUDA4V25QTG5SRNQ.JPG?auth=da656421a406abfc00324b534cae2a0db50805a5a6b677d9b28b0ca5c7194627&smart=true&width=350&height=197&quality=85"
+      "title": "Venezuela: comunidades indígenas temen que sus territorios se conviertan en “teatros de guerra”",
+      "link": "https://www.infobae.com/venezuela/2026/12/04/venezuela-comunidades-indigenas-temen-que-sus-territorios-se-conviertan-en-teatros-de-guerra/",
+      "image": "https://www.infobae.com/resizer/v2/A2M7V2B6EBGAXNGTMR2JFDLJN4.jpg?auth=4e6afa4bb55d48da4d1c702b6ad57eceabd191c8d088d3379cd97cbc3f1d82f0&smart=true&width=350&height=197&quality=85"
     },
     {
       "source": "Noticia al Día",
-      "title": "Seguridad Ciudadana activa medida de protección para los derechos de dos niños expuestos en Ciudad Losada",
-      "link": "https://noticialdia.com/al-dia/seguridad-ciudadana-activa-medida-de-proteccion-para-los-derechos-de-dos-ninos-expuestos-en-ciudad-losada/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/Plantilla-kelly-2026-12-04T094042.177.webp?x56337"
+      "title": "El Zulia tiene potencial para superar el millón de barriles diarios de crudo mediante el aprovechamiento del gas y la energía solar",
+      "link": "https://noticialdia.com/al-dia/el-zulia-tiene-potencial-para-superar-el-millon-de-barriles-diarios-de-crudo-mediante-el-aprovechamiento-del-gas-y-la-energia-solar/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/Diseno-sin-titulo_20261204_180841_0000.webp?x56337"
     },
     {
       "source": "CNN en Español",
@@ -39,28 +39,28 @@
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Dinorah Figuera celebra el regreso a Venezuela de Edmundo González Urrutia",
-      "link": "https://noticiasvenevision.com/noticias/politica/dinorah-figuera-celebra-el-regreso-a-venezuela-de-edmundo-gonzalez-urrutia",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/ltimahora--noticiasvenevision-post-video-85-1d6d6a.jpg"
+      "title": "Tomás Guanipa consigna 100 nuevas impugnaciones contra aspirantes al TSJ a 24 horas del cierre del lapso",
+      "link": "https://noticiasvenevision.com/noticias/politica/tomas-guanipa-consigna-100-nuevas-impugnaciones-contra-aspirantes-al-tsj-a-24-horas-del-cierre-del-lapso",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/de6326bdb916153e52f2993bb9afa4f191eb074cw-cac27a.jpg"
     },
     {
       "source": "Noticiero Digital",
-      "title": "DELSA SOLÓRZANO: «BIENVENIDO A TU TIERRA, QUERIDO EDMUNDO»",
-      "link": "https://noticierodigital.com/2026/12/delsa-solorzano-bienvenido-a-tu-tierra-querido-edmundo/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2024/07/delsa-edmundo-maria-corina.jpg"
+      "title": "DHELIZ ÁLVAREZ ESTARÁ AL FRENTE DE MARCA PAÍS PARA PROMOVER EL TURISMO DE VENEZUELA",
+      "link": "https://noticierodigital.com/2026/12/dheliz-alvarez-estara-al-frente-de-marca-pais-para-promover-el-turismo-de-venezuela/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/Dheliz-Alvarez-627x376.jpg"
     },
     {
       "source": "La Verdad",
-      "title": "EE. UU. imputa a 13 miembros de banda vinculada al “Tren de Aragua”",
-      "link": "https://laverdad.com/ee-uu-imputa-a-13-miembros-de-banda-vinculada-al-tren-de-aragua/",
-      "image": "https://laverdad.com/wp-content/uploads/2026/06/Departamento-de-Estado-de-EE.-UU.jpg"
+      "title": "Condenan a 6 meses de prisión a John Bolton por retener información clasificada",
+      "link": "https://laverdad.com/condenan-a-6-meses-de-prision-a-john-bolton-por-retener-informacion-clasificada/",
+      "image": "https://laverdad.com/wp-content/uploads/2026/12/John-Bolton.jpg"
     },
     {
       "source": "Diario Versión Final",
-      "title": "Importaciones de crudo venezolano en España alcanzan su mayor nivel en 24 años",
-      "link": "https://diarioversionfinal.com/mundo/importaciones-de-crudo-venezolano-en-espana-alcanzan-su-mayor-nivel-en-24-anos/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/images-98.jpg"
+      "title": "Más de 11.000 migrantes venezolanos abandonan Chile desde enero",
+      "link": "https://diarioversionfinal.com/mundo/mas-de-11-000-migrantes-venezolanos-abandonan-chile-desde-enero/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2024/05/chile-venezolanos-deportados-730x430.webp"
     }
   ],
-  "lastUpdate": "2026-12-04T14:23:31.305Z"
+  "lastUpdate": "2026-12-04T22:20:44.089Z"
 }
