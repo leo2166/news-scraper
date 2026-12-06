@@ -6,7 +6,7 @@ window.DASHBOARD_DATA = {
       "fechaValor": "Lunes, 07 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1089,90"
+      "usdt": "1090,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -21,15 +21,15 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Infobae",
-      "title": "Delcy Rodríguez pidió por el fin de la violencia política tras los ataques chavistas a la caravana de María Corina Machado",
-      "link": "https://www.infobae.com/venezuela/2026/12/06/delcy-rodriguez-pidio-por-el-fin-de-la-violencia-politica-tras-los-ataques-chavistas-a-la-caravana-de-maria-corina-machado/",
-      "image": "https://www.infobae.com/resizer/v2/4JT6J6EI7FDZJDFJ5SU7HWDJLQ.jpg?auth=09e5e5f8aa8f00c3291ad09bb1dc13b09040dc5b7b5c8a63e622aaf5a74a1957&smart=true&width=350&height=197&quality=85"
+      "title": "El líder de Caracas Piensa Diferente denuncia que fue arrestado arbitrariamente por orden de Diosdado Cabello: “El jefe te mandó a detener”",
+      "link": "https://www.infobae.com/venezuela/2026/12/06/el-lider-de-caracas-piensa-diferente-denuncia-que-fue-arrestado-arbitrariamente-por-orden-de-diosdado-cabello-el-jefe-te-mando-a-detener/",
+      "image": "https://www.infobae.com/resizer/v2/KGTX6Q7G3ZAK3EGJ53WKYOCYKY.jpg?auth=73af2b4c77bb3b7a62bf0a77a67d1650bc857192f5d832d1f912b26e80ab85d9&smart=true&width=350&height=197&quality=85"
     },
     {
       "source": "Noticia al Día",
-      "title": "¡Remontada épica en el Nido! Aron Estrada deja en el terreno a Cardenales y las Águilas triunfan 7-6",
-      "link": "https://noticialdia.com/principal/remontada-epica-en-el-nido-aron-estrada-deja-en-el-terreno-a-cardenales-y-las-aguilas-triunfan-7-6/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/Diseno-sin-titulo_20261205_230444_0000.webp?x56337"
+      "title": "Entre lágrimas, versos y aplausos La Chinita regreso a su altar mayor en la Basílica",
+      "link": "https://noticialdia.com/?p=702751",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/ppp-cvhi.webp?x56337"
     },
     {
       "source": "CNN en Español",
@@ -45,9 +45,9 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticiero Digital",
-      "title": "PNB DETUVO A DOS MONJAS CARMELITAS POR PRESUNTO ABUSO SEXUAL CONTRA UN NIÑO EN ZULIA",
-      "link": "https://noticierodigital.com/2026/12/pnb-detuvo-a-dos-monjas-carmelitas-por-presunto-abuso-sexual-contra-un-nino-en-zulia/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/pnb-referencial-627x376.jpg"
+      "title": "«NO DEJEN QUE LES PASE A USTEDES LO QUE LE SUCEDIÓ A MADURO»: LA ADVERTENCIA DE LA CIA A CUBA",
+      "link": "https://noticierodigital.com/2026/12/no-dejen-que-les-pase-a-ustedes-lo-que-le-sucedio-a-maduro-la-advertencia-de-la-cia-a-cuba/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/john-ratcliffe-cia-eeuu-627x376.jpg"
     },
     {
       "source": "La Verdad",
@@ -57,10 +57,10 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Diario Versión Final",
-      "title": "Estados Unidos refuerza su presencia militar en Venezuela",
-      "link": "https://diarioversionfinal.com/mundo/estados-unidos-refuerza-su-presencia-militar-en-venezuela/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/11/b1d2578f9e5e77027e3889cf3039a8ce-750x430.jpg"
+      "title": "Trump calificó como un \"acto de justicia\" la ejecución de Nidal Hasan por el ataque en Fort Hood",
+      "link": "https://diarioversionfinal.com/mundo/trump-califico-como-un-acto-de-justicia-la-ejecucion-de-nidal-hasan-por-el-ataque-en-fort-hood/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/10/EWcOK99b-image-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-06T03:42:12.907Z"
+  "lastUpdate": "2026-12-06T12:55:21.784Z"
 };
