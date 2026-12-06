@@ -6,7 +6,7 @@ window.DASHBOARD_DATA = {
       "fechaValor": "Lunes, 07 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1088,00"
+      "usdt": "1089,90"
     },
     "kontigo": {
       "usd": "N/A"
@@ -21,15 +21,15 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Infobae",
-      "title": "María Corina Machado atribuyó los ataques chavistas en Guanare a los “estertores” de un “régimen criminal que se extingue”",
-      "link": "https://www.infobae.com/venezuela/2026/12/05/maria-corina-machado-atribuyo-los-ataques-chavistas-en-guanare-a-los-estertores-de-un-regimen-criminal-que-se-extingue/",
-      "image": "https://www.infobae.com/resizer/v2/UAQS4N6RL5CD5I6MEJ7P4J4JEE.JPG?auth=84f5e1b5731203055243fafe980d0b8fb32956e3851f685cb087d7e85f394705&smart=true&width=350&height=197&quality=85"
+      "title": "Delcy Rodríguez pidió por el fin de la violencia política tras los ataques chavistas a la caravana de María Corina Machado",
+      "link": "https://www.infobae.com/venezuela/2026/12/06/delcy-rodriguez-pidio-por-el-fin-de-la-violencia-politica-tras-los-ataques-chavistas-a-la-caravana-de-maria-corina-machado/",
+      "image": "https://www.infobae.com/resizer/v2/4JT6J6EI7FDZJDFJ5SU7HWDJLQ.jpg?auth=09e5e5f8aa8f00c3291ad09bb1dc13b09040dc5b7b5c8a63e622aaf5a74a1957&smart=true&width=350&height=197&quality=85"
     },
     {
       "source": "Noticia al Día",
-      "title": "A pocos días de Navidad y Año Nuevo: Marabinos abarrotan el Callejón de Los Pobres en busca de sus \"estrenos\"",
-      "link": "https://noticialdia.com/zulia/a-pocos-dias-de-navidad-y-ano-nuevo-marabinos-abarrotan-el-callejon-de-los-pobres-en-busca-de-sus-estrenos/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/9b7a50da-7463-4328-bfad-c4c3ce00a6b4-convertido-a-1024x720-1.webp?x56337"
+      "title": "¡Remontada épica en el Nido! Aron Estrada deja en el terreno a Cardenales y las Águilas triunfan 7-6",
+      "link": "https://noticialdia.com/principal/remontada-epica-en-el-nido-aron-estrada-deja-en-el-terreno-a-cardenales-y-las-aguilas-triunfan-7-6/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/Diseno-sin-titulo_20261205_230444_0000.webp?x56337"
     },
     {
       "source": "CNN en Español",
@@ -39,9 +39,9 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticias Venevisión",
-      "title": "María Corina Machado realizó una peregrinación al Santuario de la Virgen de Coromoto",
-      "link": "https://noticiasvenevision.com/noticias/politica/maria-corina-machado-realizo-una-peregrinacion-al-santuario-de-la-virgen-de-coromoto",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/whatsapp-image-2026-12-05-at-2.44.58-pm-3813e4.jpeg"
+      "title": "Vente Portuguesa rechaza incidentes ocurridos en el santuario de la Virgen de Coromoto",
+      "link": "https://noticiasvenevision.com/noticias/politica/vente-portuguesa-rechaza-incidentes-ocurridos-en-el-santuario-de-la-virgen-de-coromoto",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/gemini_generated_image_pakl65pakl65pakl-1-c49d9c.jpg"
     },
     {
       "source": "Noticiero Digital",
@@ -57,10 +57,10 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Diario Versión Final",
-      "title": "Gobierno colombiano lanza plan para rescatar a caficultores en crisis",
-      "link": "https://diarioversionfinal.com/mundo/gobierno-colombiano-lanza-plan-para-rescatar-a-caficultores-en-crisis/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/E29Kcm3r-image-750x430.jpg"
+      "title": "Estados Unidos refuerza su presencia militar en Venezuela",
+      "link": "https://diarioversionfinal.com/mundo/estados-unidos-refuerza-su-presencia-militar-en-venezuela/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/11/b1d2578f9e5e77027e3889cf3039a8ce-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-05T22:10:06.344Z"
+  "lastUpdate": "2026-12-06T03:42:12.907Z"
 };
