@@ -6,7 +6,7 @@ window.DASHBOARD_DATA = {
       "fechaValor": "Lunes, 07 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1090,00"
+      "usdt": "1085,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -15,9 +15,9 @@ window.DASHBOARD_DATA = {
   "news": [
     {
       "source": "Banca y Negocios",
-      "title": "Financiamiento vía BNPL en Venezuela se ubicó en 7 operaciones por segundo durante \"Black Friday\"",
-      "link": "https://www.bancaynegocios.com/financiamiento-via-bnpl-en-venezuela-se-ubico-en-7-operaciones-por-segundo-durante-black-friday/",
-      "image": "https://www.bancaynegocios.com/wp-content/uploads/2025/09/PagoMovilCelularVenezuela.jpg"
+      "title": "#Dato: ¿Cuánto debe gastar una persona para hacer 25 hallacas en Venezuela?",
+      "link": "https://www.bancaynegocios.com/dato-cuanto-debe-gastar-una-persona-para-hacer-25-hallacas-en-venezuela-2/",
+      "image": "https://www.bancaynegocios.com/wp-content/uploads/2022/11/HallacasVenezolanasNavidad.jpg"
     },
     {
       "source": "Infobae",
@@ -27,9 +27,9 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticia al Día",
-      "title": "Entre lágrimas, versos y aplausos La Chinita regreso a su altar mayor en la Basílica",
-      "link": "https://noticialdia.com/?p=702751",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/ppp-cvhi.webp?x56337"
+      "title": "¡EL NIDO FUE UNA SOLA FIESTA! Fanáticos de las Águilas pusieron a retumbar el estadio con gaita y pasión",
+      "link": "https://noticialdia.com/zulia/el-nido-fue-una-sola-fiesta-fanaticos-de-las-aguilas-pusieron-a-retumbar-el-estadio-con-gaita-y-pasion/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/Gemini_Generated_Image_5n5i895n5i895n5i.webp?x56337"
     },
     {
       "source": "CNN en Español",
@@ -39,28 +39,28 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Vente Portuguesa rechaza incidentes ocurridos en el santuario de la Virgen de Coromoto",
-      "link": "https://noticiasvenevision.com/noticias/politica/vente-portuguesa-rechaza-incidentes-ocurridos-en-el-santuario-de-la-virgen-de-coromoto",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/gemini_generated_image_pakl65pakl65pakl-1-c49d9c.jpg"
+      "title": "ONG Transparencia Venezuela: red de corrupción liderada por Nicolás Maduro tiene presencia en 73 países",
+      "link": "https://noticiasvenevision.com/noticias/politica/ong-transparencia-venezuela-red-de-corrupcion-liderada-por-nicolas-maduro-tiene-presencia-en-73-paises",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/pwpe4i2guzarxlqjwenjwupyye-2553ed.avif"
     },
     {
       "source": "Noticiero Digital",
-      "title": "«NO DEJEN QUE LES PASE A USTEDES LO QUE LE SUCEDIÓ A MADURO»: LA ADVERTENCIA DE LA CIA A CUBA",
-      "link": "https://noticierodigital.com/2026/12/no-dejen-que-les-pase-a-ustedes-lo-que-le-sucedio-a-maduro-la-advertencia-de-la-cia-a-cuba/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/john-ratcliffe-cia-eeuu-627x376.jpg"
+      "title": "JOVEN VENEZOLANO SALIÓ A COMPRAR UNA MOTOCICLETA Y TERMINÓ ASESINADO EN PERÚ",
+      "link": "https://noticierodigital.com/2026/12/joven-venezolano-salio-a-comprar-una-motocicleta-y-termino-asesinado-en-peru/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/asesinato-venezolano-peru-627x376.jpg"
     },
     {
       "source": "La Verdad",
-      "title": "Chile habilitará consulado móvil de Venezuela tras más de dos años sin atención",
-      "link": "https://laverdad.com/chile-habilitara-consulado-movil-de-venezuela-tras-mas-de-dos-anos-sin-atencion/",
-      "image": "https://laverdad.com/wp-content/uploads/2026/12/foto-cortesia-127263.jpg"
+      "title": "Venezuela extiende hasta el martes la atención del consulado móvil en Lima",
+      "link": "https://laverdad.com/venezuela-extiende-hasta-el-martes-la-atencion-del-consulado-movil-en-lima/",
+      "image": "https://laverdad.com/wp-content/uploads/2026/12/eu-2026-12-05t094732674jpg-73286.jpg"
     },
     {
       "source": "Diario Versión Final",
-      "title": "Trump calificó como un \"acto de justicia\" la ejecución de Nidal Hasan por el ataque en Fort Hood",
-      "link": "https://diarioversionfinal.com/mundo/trump-califico-como-un-acto-de-justicia-la-ejecucion-de-nidal-hasan-por-el-ataque-en-fort-hood/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/10/EWcOK99b-image-750x430.jpg"
+      "title": "Milei denuncia a Lula por proteger intereses ajenos en Mercosur",
+      "link": "https://diarioversionfinal.com/mundo/milei-denuncia-a-lula-por-proteger-intereses-ajenos-en-mercosur/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/8ldM4gsn-image-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-06T12:55:21.784Z"
+  "lastUpdate": "2026-12-06T21:05:27.119Z"
 };
