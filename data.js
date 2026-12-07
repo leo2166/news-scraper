@@ -6,7 +6,7 @@ window.DASHBOARD_DATA = {
       "fechaValor": "Lunes, 07 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1082,00"
+      "usdt": "1076,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -27,9 +27,9 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticia al Día",
-      "title": "Alcaldía de Maracaibo se activó en pleno para dejar limpia la ciudad",
-      "link": "https://noticialdia.com/zulia/alcaldia-de-maracaibo-se-activo-en-pleno-para-dejar-limpia-la-ciudad/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/PLANTILLA-WORDPRESS-81.webp?x56337"
+      "title": "Camioneta cae en fosa de obra vial y reaviva reclamos por falta de señalización en Lagunillas",
+      "link": "https://noticialdia.com/sucesos/camioneta-cae-en-fosa-de-obra-vial-y-reaviva-reclamos-por-falta-de-senalizacion-en-lagunillas/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/Plantilla-kelly-2026-12-07T102955.964.webp?x56337"
     },
     {
       "source": "CNN en Español",
@@ -45,22 +45,22 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticiero Digital",
-      "title": "JOVEN VENEZOLANO SALIÓ A COMPRAR UNA MOTOCICLETA Y TERMINÓ ASESINADO EN PERÚ",
-      "link": "https://noticierodigital.com/2026/12/joven-venezolano-salio-a-comprar-una-motocicleta-y-termino-asesinado-en-peru/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/asesinato-venezolano-peru-627x376.jpg"
+      "title": "ESPOSA DE SINDICALISTA DE FERROMINERA ABDUL HURTADO PIDE CONOCER SU PARADERO",
+      "link": "https://noticierodigital.com/2026/12/esposa-de-sindicalista-de-ferrominera-abdul-hurtado-pide-conocer-su-paradero/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/Anadir-un-titulo-7-627x376.png"
     },
     {
       "source": "La Verdad",
-      "title": "Venezuela extiende hasta el martes la atención del consulado móvil en Lima",
-      "link": "https://laverdad.com/venezuela-extiende-hasta-el-martes-la-atencion-del-consulado-movil-en-lima/",
-      "image": "https://laverdad.com/wp-content/uploads/2026/12/eu-2026-12-05t094732674jpg-73286.jpg"
+      "title": "Eisenkot comunica que formó gobierno y abre la vía a una investidura sin Netanyahu",
+      "link": "https://laverdad.com/eisenkot-comunica-que-formo-gobierno-y-abre-la-via-a-una-investidura-sin-netanyahu/",
+      "image": "https://laverdad.com/wp-content/uploads/2026/12/Gadi-Eisenkot.jpg"
     },
     {
       "source": "Diario Versión Final",
-      "title": "EE. UU. atacó otra presunta narcolancha en el Caribe y reportó dos muertos",
-      "link": "https://diarioversionfinal.com/mundo/ee-uu-ataco-otra-presunta-narcolancha-en-el-caribe-y-reporto-dos-muertos/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/comando-sur-ataque-lancha-caribe-5-diciembre-2026-750x430.jpg"
+      "title": "EE. UU. infiltra en Cuba a los agentes de la CIA que derrocaron a Maduro",
+      "link": "https://diarioversionfinal.com/mundo/ee-uu-infiltra-en-cuba-a-los-agentes-de-la-cia-que-derrocaron-a-maduro/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/images-2026-12-07T101328.787-640x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-07T03:00:57.359Z"
+  "lastUpdate": "2026-12-07T14:44:41.192Z"
 };
