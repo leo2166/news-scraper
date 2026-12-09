@@ -1,12 +1,12 @@
 window.DASHBOARD_DATA = {
   "rates": {
     "bcv": {
-      "usd": "936,96",
-      "eur": "1017,40",
-      "fechaValor": "Martes, 08 Diciembre 2026"
+      "usd": "937,35",
+      "eur": "1017,34",
+      "fechaValor": "Miércoles, 09 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1092,50"
+      "usdt": "1099,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -15,21 +15,21 @@ window.DASHBOARD_DATA = {
   "news": [
     {
       "source": "Banca y Negocios",
-      "title": "Gobierno y oposición aprueban que el BCV disponga del oro retenido en Inglaterra",
-      "link": "https://www.bancaynegocios.com/gobierno-y-oposicion-aprueban-que-el-bcv-disponga-del-oro-retenido-en-inglaterra/",
-      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/05/oro-comercializadora.jpg"
+      "title": "CAF aprueba financiamiento por US$55 millones para empresas venezolanas a través de Mercantil y Bancaribe",
+      "link": "https://www.bancaynegocios.com/caf-aprueba-financiamiento-por-us55-millones-para-empresas-venezolanas-a-traves-de-mercantil-y-bancaribe/",
+      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-8.02.55-PM.jpeg"
     },
     {
       "source": "Infobae",
-      "title": "El Gobierno y la oposición venezolana aprobaron que el Banco Central disponga del oro retenido en Inglaterra",
-      "link": "https://www.infobae.com/venezuela/2026/12/08/el-gobierno-y-la-oposicion-venezolana-aprobaron-que-el-banco-central-disponga-del-oro-retenido-en-inglaterra/",
-      "image": "https://www.infobae.com/resizer/v2/HGTYB3RRYVCPVD62CG7WJP4X74.JPG?auth=d464f6ac28735b2452dc8f3291ca1d0ca008660b28cd0f50fb3f0cfda51f0592&smart=true&width=350&height=197&quality=85"
+      "title": "Abatieron en Venezuela a alias “El Diente”, el cabecilla del Tren del Llano y uno de los criminales más buscados del país",
+      "link": "https://www.infobae.com/venezuela/2026/12/08/abatieron-en-venezuela-a-alias-el-diente-el-cabecilla-del-tren-del-llano-y-uno-de-los-criminales-mas-buscados-del-pais/",
+      "image": "https://www.infobae.com/resizer/v2/F23C5XFTMBDKDG7BDJPIVTLU34.png?auth=d664bc477876aec53d53f4df0b52e3856e8f3407e5a5d43b2b55276c6831eb97&smart=true&width=350&height=197&quality=85"
     },
     {
       "source": "Noticia al Día",
-      "title": "Se triplican las muertes por accidentes de tránsito en Venezuela desde 2022",
-      "link": "https://noticialdia.com/al-dia/se-triplican-las-muertes-por-accidentes-de-transito-en-venezuela-desde-2022/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/plantilla-erne-44.webp?x56337"
+      "title": "Funcionarios de la Cpbez resguardarán el Hogar San José de la Montaña tras incidente con adolescentes",
+      "link": "https://noticialdia.com/al-dia/funcionarios-de-la-cpbez-resguardaran-el-hogar-san-jose-de-la-montana-tras-incidente-con-adolescentes/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/Diseno-sin-titulo-6-3.webp?x56337"
     },
     {
       "source": "CNN en Español",
@@ -39,28 +39,28 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Comité de Postulaciones cierra fase de impugnaciones con 237 recursos consignados",
-      "link": "https://noticiasvenevision.com/noticias/politica/comite-de-postulaciones-cierra-fase-de-impugnaciones-con-237-recursos-consignados",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/images-25-c195b0.jpg"
+      "title": "Italia pide al Gobierno encargado que indulte  a presos políticos antes de Navidad",
+      "link": "https://noticiasvenevision.com/noticias/politica/italia-pide-al-gobierno-encargado-que-indulte-a-presos-politicos-antes-de-navidad",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/portada-19jpg-71794-1b6049.jpg"
     },
     {
       "source": "Noticiero Digital",
-      "title": "ACÉRCATE AL CCCT PARA ADQUIRIR TUS ENTRADAS PARA EL CONCIERTO DE SHAKIRA EL 15 DE ENERO",
-      "link": "https://noticierodigital.com/2026/12/acercate-al-ccct-para-adquirir-tus-entradas-para-el-concierto-de-shakira-el-15-de-enero/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/IMG-20261208-WA0024-627x376.jpg"
+      "title": "ABOGADO DEL MILITAR QUE APOSTÓ POR LA CAÍDA DE MADURO NEGÓ QUE UTILIZARA INFORMACIÓN CLASIFICADA",
+      "link": "https://noticierodigital.com/2026/12/abogado-del-militar-que-aposto-por-la-caida-de-maduro-nego-que-utilizara-informacion-clasificada/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/Gannon-Van-Dyke-627x376.jpg"
     },
     {
       "source": "La Verdad",
-      "title": "Inicia juicio de EE. UU. contra soldado que se lucró apostando sobre captura de Maduro",
-      "link": "https://laverdad.com/inicia-juicio-de-ee-uu-contra-soldado-que-se-lucro-apostando-sobre-captura-de-maduro/",
-      "image": "https://laverdad.com/wp-content/uploads/2026/12/Gannon-Ken-Van-Dyke.jpg"
+      "title": "Trump prevé un cambio político en Cuba “en los próximos dos años”",
+      "link": "https://laverdad.com/trump-preve-un-cambio-politico-en-cuba-en-los-proximos-dos-anos/",
+      "image": "https://laverdad.com/wp-content/uploads/2026/12/Donald-Trump.jpg"
     },
     {
       "source": "Diario Versión Final",
-      "title": "Reino Unido reitera que no puede intervenir en disputa por el oro venezolano retenido en Londres",
-      "link": "https://diarioversionfinal.com/mundo/reino-unido-reitera-que-no-puede-intervenir-en-disputa-por-el-oro-venezolano-retenido-en-londres/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/images-2026-12-08T112044.308.jpg"
+      "title": "Gobierno de Trump retiró de manera ilegal el TPS a los venezolanos, determina tribunal",
+      "link": "https://diarioversionfinal.com/mundo/gobierno-de-trump-retiro-de-manera-ilegal-el-tps-a-los-venezolanos-determina-tribunal/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/01/250523-TPS-venezuelans-se-414p-c1d8f8-750x430.webp"
     }
   ],
-  "lastUpdate": "2026-12-08T15:22:52.750Z"
+  "lastUpdate": "2026-12-09T01:40:51.939Z"
 };
