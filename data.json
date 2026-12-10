@@ -1,12 +1,12 @@
 {
   "rates": {
     "bcv": {
-      "usd": "938,40",
-      "eur": "1021,45",
-      "fechaValor": "Jueves, 10 Diciembre 2026"
+      "usd": "939,32",
+      "eur": "1014,04",
+      "fechaValor": "Viernes, 11 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1088,00"
+      "usdt": "1104,48"
     },
     "kontigo": {
       "usd": "N/A"
@@ -15,21 +15,21 @@
   "news": [
     {
       "source": "Banca y Negocios",
-      "title": "Reforma del IVA y amnistía tributaria pasan primera discusión en la AN: serán consultadas con sectores empresariales",
-      "link": "https://www.bancaynegocios.com/reforma-del-iva-y-amnistia-tributaria-pasan-primera-discusion-en-la-an-seran-consultadas-con-sectores-empresariales/",
-      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/03/AsambleaNacional.jpg"
+      "title": "TSJ avala prorrogar por 60 días vigencia del decreto de emergencia económica",
+      "link": "https://www.bancaynegocios.com/tsj-avala-prorrogar-por-60-dias-vigencia-del-decreto-de-emergencia-economica/",
+      "image": "https://www.bancaynegocios.com/wp-content/uploads/2023/12/TribunalSupremoDeJusticiaVenezuelaTSJ.jpg"
     },
     {
       "source": "Infobae",
-      "title": "Machado afirmó que Venezuela deberá garantizar los derechos de quienes los violaron durante tres décadas",
-      "link": "https://www.infobae.com/venezuela/2026/12/10/machado-afirmo-que-venezuela-debera-garantizar-los-derechos-de-quienes-los-violaron-durante-tres-decadas/",
-      "image": "https://www.infobae.com/resizer/v2/XPSG4CY7DBAN5OWMKOUVFQYQSU.JPG?auth=db054a248fd19c41eafa62c21033435d238b33e3333f53dfeab1239a1574fd82&smart=true&width=350&height=197&quality=85"
+      "title": "Asfixia presupuestaria y ataque a la autonomía afecta a las universidades de Venezuela",
+      "link": "https://www.infobae.com/venezuela/2026/12/10/asfixia-presupuestaria-y-ataque-a-la-autonomia-afecta-a-las-universidades-de-venezuela/",
+      "image": "https://www.infobae.com/resizer/v2/ZHRDIOEENNEYXFF6DCG4V3OQLQ.jpg?auth=a2eba968d445962e0ab3f7bb800f5ca0205bdda6a4d16388d0599e2274223ec5&smart=true&width=350&height=197&quality=85"
     },
     {
       "source": "Noticia al Día",
-      "title": "AN aprobó en primera discusión Ley de Remisión de Deudas Tributarias y Amnistía",
-      "link": "https://noticialdia.com/al-dia/an-aprobo-en-primera-discusion-ley-de-remision-de-deudas-tributarias-y-amnistia/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/download.webp?x15740"
+      "title": "Tembló en Caracas: Magnitud 4.9",
+      "link": "https://noticialdia.com/al-dia/temblo-en-caracas-magnitud-4-9/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/08/Diseno-sin-titulo-13-3.webp?x15740"
     },
     {
       "source": "CNN en Español",
@@ -39,28 +39,28 @@
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Venezuela expresa condolencias a Paraguay por las pérdidas humanas tras las recientes tormentas",
-      "link": "https://noticiasvenevision.com/noticias/politica/venezuela-expresa-condolencias-a-paraguay-por-las-perdidas-humanas-tras-las-recientes-tormentas",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/saveclip.app_952361806_18623657317070571_5385081111499673429_n-b8a539.jpg"
+      "title": "Edmundo González Urrutia solicita liberación de presos políticos",
+      "link": "https://noticiasvenevision.com/noticias/politica/edmundo-gonzalez-urrutia-solicita-liberacion-de-presos-politicos",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/ap24252132229318-b6ed17.jpg"
     },
     {
       "source": "Noticiero Digital",
-      "title": "LUIS FLORIDO PREVÉ ENTREGAR ESTE MES LA LISTA DE PRESELECCIONADOS PARA EL TSJ",
-      "link": "https://noticierodigital.com/2026/12/luis-florido-preve-entregar-este-mes-la-lista-de-preseleccionados-para-el-tsj/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2019/11/luis_florido_29nov2019.jpg"
+      "title": "SISMO DE MAGNITUD 4,3 SACUDIÓ LA GUAIRA Y SE SINTIÓ EN CARACAS ESTE 10 DE DICIEMBRE",
+      "link": "https://noticierodigital.com/2026/12/sismo-de-magnitud-43-sacudio-la-guaira-y-se-sintio-en-caracas-este-10-de-diciembre/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2020/06/sismo_venezuela.jpg"
     },
     {
       "source": "La Verdad",
-      "title": "Bombardeo militar en Antioquia deja al menos 10 muertos del Clan del Golfo",
-      "link": "https://laverdad.com/bombardeo-militar-en-antioquia-deja-al-menos-10-muertos-del-clan-del-golfo/",
-      "image": "https://laverdad.com/wp-content/uploads/2026/12/Bombardeo-militar-en-Antioquia-deja-al-menos-10-muertos-del-Clan-del-Golfo.jpg"
+      "title": "La jueza sudafricana Navanethem “Navi” Pillay recibe el Nobel de la Paz",
+      "link": "https://laverdad.com/la-jueza-sudafricana-navanethem-navi-pillay-recibe-el-nobel-de-paz/",
+      "image": "https://laverdad.com/wp-content/uploads/2026/12/Nobel-de-la-Paz.jpg"
     },
     {
       "source": "Diario Versión Final",
-      "title": "Intentan atacar con un dron a De La Espriella y matan a una mujer en Nariño",
-      "link": "https://diarioversionfinal.com/mundo/intentan-atacar-con-un-dron-a-de-la-espriella-y-matan-a-una-mujer-en-narino/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/De-La-Espriella-09-12-2026-750x430.jpg"
+      "title": "Más de 257.000 niños fueron separados de sus padres por detenciones migratorias en EE. UU.",
+      "link": "https://diarioversionfinal.com/mundo/mas-de-257-000-ninos-fueron-separados-de-sus-padres-por-detenciones-migratorias-en-ee-uu/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/images-2026-12-10T164311.032-678x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-10T05:29:51.014Z"
+  "lastUpdate": "2026-12-10T22:00:35.174Z"
 }
