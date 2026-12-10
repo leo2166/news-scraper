@@ -1,12 +1,12 @@
 window.DASHBOARD_DATA = {
   "rates": {
     "bcv": {
-      "usd": "937,35",
-      "eur": "1017,34",
-      "fechaValor": "Miércoles, 09 Diciembre 2026"
+      "usd": "938,40",
+      "eur": "1021,45",
+      "fechaValor": "Jueves, 10 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1097,00"
+      "usdt": "1088,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -15,21 +15,21 @@ window.DASHBOARD_DATA = {
   "news": [
     {
       "source": "Banca y Negocios",
-      "title": "CAF aprueba financiamiento por US$55 millones para empresas venezolanas a través de Mercantil y Bancaribe",
-      "link": "https://www.bancaynegocios.com/caf-aprueba-financiamiento-por-us55-millones-para-empresas-venezolanas-a-traves-de-mercantil-y-bancaribe/",
-      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-8.02.55-PM.jpeg"
+      "title": "Reforma del IVA y amnistía tributaria pasan primera discusión en la AN: serán consultadas con sectores empresariales",
+      "link": "https://www.bancaynegocios.com/reforma-del-iva-y-amnistia-tributaria-pasan-primera-discusion-en-la-an-seran-consultadas-con-sectores-empresariales/",
+      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/03/AsambleaNacional.jpg"
     },
     {
       "source": "Infobae",
-      "title": "La Asamblea Nacional de Venezuela recibió 237 impugnaciones a los aspirantes al Tribunal Supremo de Justicia",
-      "link": "https://www.infobae.com/venezuela/2026/12/09/la-asamblea-nacional-de-venezuela-recibio-237-impugnaciones-a-los-aspirantes-al-tribunal-supremo-de-justicia/",
-      "image": "https://www.infobae.com/resizer/v2/V5ZIXTBZQVBBFBCEOICCBP36QI.JPG?auth=a7a217789105868f7355a1f42d8591993af0f66fff4732e833322d707c79b7c9&smart=true&width=350&height=197&quality=85"
+      "title": "Machado afirmó que Venezuela deberá garantizar los derechos de quienes los violaron durante tres décadas",
+      "link": "https://www.infobae.com/venezuela/2026/12/10/machado-afirmo-que-venezuela-debera-garantizar-los-derechos-de-quienes-los-violaron-durante-tres-decadas/",
+      "image": "https://www.infobae.com/resizer/v2/XPSG4CY7DBAN5OWMKOUVFQYQSU.JPG?auth=db054a248fd19c41eafa62c21033435d238b33e3333f53dfeab1239a1574fd82&smart=true&width=350&height=197&quality=85"
     },
     {
       "source": "Noticia al Día",
-      "title": "Maracaibo rinde homenaje póstumo al periodista y creador Alexis Blanco en el Teatro Baralt",
-      "link": "https://noticialdia.com/principal/maracaibo-rinde-homenaje-postumo-al-periodista-y-creador-alexis-blanco-en-el-teatro-baralt/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/plantilla-erne-66.webp?x56337"
+      "title": "AN aprobó en primera discusión Ley de Remisión de Deudas Tributarias y Amnistía",
+      "link": "https://noticialdia.com/al-dia/an-aprobo-en-primera-discusion-ley-de-remision-de-deudas-tributarias-y-amnistia/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/download.webp?x15740"
     },
     {
       "source": "CNN en Español",
@@ -39,28 +39,28 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Venezuela y CAF revisan agenda de cooperación bilateral y multilateral",
-      "link": "https://noticiasvenevision.com/noticias/politica/venezuela-y-caf-revisan-agenda-de-cooperacion-bilateral-y-multilateral",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/4956633096040156296-14b1b2.jpg"
+      "title": "Venezuela expresa condolencias a Paraguay por las pérdidas humanas tras las recientes tormentas",
+      "link": "https://noticiasvenevision.com/noticias/politica/venezuela-expresa-condolencias-a-paraguay-por-las-perdidas-humanas-tras-las-recientes-tormentas",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/saveclip.app_952361806_18623657317070571_5385081111499673429_n-b8a539.jpg"
     },
     {
       "source": "Noticiero Digital",
-      "title": "EMBAJADOR MANUEL VADELL: «QUEREMOS TENER A BRASIL COMO SOCIO EN ESTA RECUPERACIÓN»",
-      "link": "https://noticierodigital.com/2026/12/embajador-manuel-vadell-queremos-tener-a-brasil-como-socio-en-esta-recuperacion/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/Anadir-un-titulo-1-3-627x376.png"
+      "title": "LUIS FLORIDO PREVÉ ENTREGAR ESTE MES LA LISTA DE PRESELECCIONADOS PARA EL TSJ",
+      "link": "https://noticierodigital.com/2026/12/luis-florido-preve-entregar-este-mes-la-lista-de-preseleccionados-para-el-tsj/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2019/11/luis_florido_29nov2019.jpg"
     },
     {
       "source": "La Verdad",
-      "title": "Trump prevé un cambio político en Cuba “en los próximos dos años”",
-      "link": "https://laverdad.com/trump-preve-un-cambio-politico-en-cuba-en-los-proximos-dos-anos/",
-      "image": "https://laverdad.com/wp-content/uploads/2026/12/Donald-Trump.jpg"
+      "title": "Bombardeo militar en Antioquia deja al menos 10 muertos del Clan del Golfo",
+      "link": "https://laverdad.com/bombardeo-militar-en-antioquia-deja-al-menos-10-muertos-del-clan-del-golfo/",
+      "image": "https://laverdad.com/wp-content/uploads/2026/12/Bombardeo-militar-en-Antioquia-deja-al-menos-10-muertos-del-Clan-del-Golfo.jpg"
     },
     {
       "source": "Diario Versión Final",
-      "title": "Militar acusado de apostar sobre captura de Maduro niega uso de información secreta",
-      "link": "https://diarioversionfinal.com/mundo/militar-acusado-de-apostar-sobre-captura-de-maduro-niega-uso-de-informacion-secreta/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/images-2026-12-09T092458.259-675x430.jpg"
+      "title": "Intentan atacar con un dron a De La Espriella y matan a una mujer en Nariño",
+      "link": "https://diarioversionfinal.com/mundo/intentan-atacar-con-un-dron-a-de-la-espriella-y-matan-a-una-mujer-en-narino/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/De-La-Espriella-09-12-2026-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-09T14:20:21.986Z"
+  "lastUpdate": "2026-12-10T05:29:51.014Z"
 };
