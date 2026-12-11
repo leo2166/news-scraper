@@ -6,7 +6,7 @@
       "fechaValor": "Viernes, 11 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1104,48"
+      "usdt": "1097,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -15,21 +15,21 @@
   "news": [
     {
       "source": "Banca y Negocios",
-      "title": "TSJ avala prorrogar por 60 días vigencia del decreto de emergencia económica",
-      "link": "https://www.bancaynegocios.com/tsj-avala-prorrogar-por-60-dias-vigencia-del-decreto-de-emergencia-economica/",
-      "image": "https://www.bancaynegocios.com/wp-content/uploads/2023/12/TribunalSupremoDeJusticiaVenezuelaTSJ.jpg"
+      "title": "Gobierno presentó Presupuesto 2027 de Bs.25,98 billones con aumento interanual de 417%",
+      "link": "https://www.bancaynegocios.com/gobierno-presento-presupuesto-2027-de-bs-25coma98-billones-con-aumento-interanual-de-417-porciento/",
+      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/12/CALIXTO-ORTEGA-VICEPRESIDENTE-DE-ECONOMIA.jpg"
     },
     {
       "source": "Infobae",
-      "title": "Asfixia presupuestaria y ataque a la autonomía afecta a las universidades de Venezuela",
-      "link": "https://www.infobae.com/venezuela/2026/12/10/asfixia-presupuestaria-y-ataque-a-la-autonomia-afecta-a-las-universidades-de-venezuela/",
-      "image": "https://www.infobae.com/resizer/v2/ZHRDIOEENNEYXFF6DCG4V3OQLQ.jpg?auth=a2eba968d445962e0ab3f7bb800f5ca0205bdda6a4d16388d0599e2274223ec5&smart=true&width=350&height=197&quality=85"
+      "title": "Machado agradeció el apoyo de senadores de EEUU para celebrar elecciones en Venezuela en 2027",
+      "link": "https://www.infobae.com/venezuela/2026/12/11/machado-agradecio-el-apoyo-de-senadores-de-eeuu-para-celebrar-elecciones-en-venezuela-en-2027/",
+      "image": "https://www.infobae.com/resizer/v2/ESWKRVE7GNDVFFZYIT56ZVG2UA.JPG?auth=119aedda2b0b449b6540b07c052d66c9dfbc5d6bcbaf1329d250354459d0e165&smart=true&width=350&height=197&quality=85"
     },
     {
       "source": "Noticia al Día",
-      "title": "Tembló en Caracas: Magnitud 4.9",
-      "link": "https://noticialdia.com/al-dia/temblo-en-caracas-magnitud-4-9/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/08/Diseno-sin-titulo-13-3.webp?x15740"
+      "title": "Equipo del Colegio Salto Ángel de Maracaibo ganó el Mundial de Robótica 2026",
+      "link": "https://noticialdia.com/principal/equipo-del-colegio-salto-angel-de-maracaibo-gano-el-mundial-de-robotica-2026/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/Diseno-sin-titulo-7-4.webp?x15740"
     },
     {
       "source": "CNN en Español",
@@ -39,15 +39,15 @@
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Edmundo González Urrutia solicita liberación de presos políticos",
-      "link": "https://noticiasvenevision.com/noticias/politica/edmundo-gonzalez-urrutia-solicita-liberacion-de-presos-politicos",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/ap24252132229318-b6ed17.jpg"
+      "title": "Gobierno de EE. UU. pide a la Corte Suprema frenar reactivación del TPS para venezolanos",
+      "link": "https://noticiasvenevision.com/noticias/politica/gobierno-de-ee-uu-pide-a-la-corte-suprema-frenar-reactivacion-del-tps-para-venezolanos",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/pig---2026-12-10t210413.551-2af08a.jpg"
     },
     {
       "source": "Noticiero Digital",
-      "title": "SISMO DE MAGNITUD 4,3 SACUDIÓ LA GUAIRA Y SE SINTIÓ EN CARACAS ESTE 10 DE DICIEMBRE",
-      "link": "https://noticierodigital.com/2026/12/sismo-de-magnitud-43-sacudio-la-guaira-y-se-sintio-en-caracas-este-10-de-diciembre/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2020/06/sismo_venezuela.jpg"
+      "title": "EE. UU. EXTENDIÓ HASTA EL 22 DE ENERO DE 2027 LA PROTECCIÓN PARCIAL DE CITGO",
+      "link": "https://noticierodigital.com/2026/12/ee-uu-extendio-hasta-el-22-de-enero-de-2027-la-proteccion-parcial-de-citgo/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2023/01/ofac-an2015-10ene2023.jpg"
     },
     {
       "source": "La Verdad",
@@ -57,10 +57,10 @@
     },
     {
       "source": "Diario Versión Final",
-      "title": "Más de 257.000 niños fueron separados de sus padres por detenciones migratorias en EE. UU.",
-      "link": "https://diarioversionfinal.com/mundo/mas-de-257-000-ninos-fueron-separados-de-sus-padres-por-detenciones-migratorias-en-ee-uu/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/images-2026-12-10T164311.032-678x430.jpg"
+      "title": "Carro bomba en pleno en Kiev deja cuatro muertos y un herido",
+      "link": "https://diarioversionfinal.com/mundo/carro-bomba-en-pleno-en-kiev-deja-cuatro-muertos-y-un-herido/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/gRqWJFih-image-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-10T22:00:35.174Z"
+  "lastUpdate": "2026-12-11T11:30:19.880Z"
 }
