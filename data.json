@@ -6,7 +6,7 @@
       "fechaValor": "Martes, 15 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1090,00"
+      "usdt": "1098,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -27,9 +27,9 @@
     },
     {
       "source": "Noticia al Día",
-      "title": "Detenidas dos mujeres por protagonizar riña en el barrio Santa Rosa de Tierra",
-      "link": "https://noticialdia.com/sucesos/detenidas-dos-mujeres-por-protagonizar-rina-en-santa-rosa-de-tierra/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/Plantilla-kelly-2026-12-12T155730.853-1.webp?x15740"
+      "title": "Carabobo FC conquista su primera estrella y se corona campeón absoluto del fútbol venezolano",
+      "link": "https://noticialdia.com/deportes/carabobo-fc-conquista-su-primera-estrella-y-se-corona-campeon-absoluto-del-futbol-venezolano/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/20261212_213756_0000.webp?x15740"
     },
     {
       "source": "CNN en Español",
@@ -54,13 +54,7 @@
       "title": "EE. UU. mata a dos personas en ataque a “narcolancha” en el Pacífico oriental",
       "link": "https://laverdad.com/ee-uu-mata-a-dos-personas-en-ataque-a-narcolancha-en-el-pacifico-oriental/",
       "image": "https://laverdad.com/wp-content/uploads/2026/12/narcolancha-1.jpg"
-    },
-    {
-      "source": "Diario Versión Final",
-      "title": "León XIV considera visitar Colombia, Ecuador y Chile en gira sudamericana",
-      "link": "https://diarioversionfinal.com/mundo/leon-xiv-considera-visitar-colombia-ecuador-y-chile-en-gira-sudamericana/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/32IinNpq-image-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-12T21:39:54.672Z"
+  "lastUpdate": "2026-12-13T09:27:29.869Z"
 }
