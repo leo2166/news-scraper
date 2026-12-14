@@ -6,7 +6,7 @@
       "fechaValor": "Martes, 15 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1085,00"
+      "usdt": "1088,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -15,21 +15,21 @@
   "news": [
     {
       "source": "Banca y Negocios",
-      "title": "Maniglia afirma que quienes ganan menos de US$700 mensuales no tendrán que declarar IVA",
-      "link": "https://www.bancaynegocios.com/maniglia-afirma-que-quienes-ganan-menos-de-us700-mensuales-no-tendran-que-declarar-iva/",
-      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/11/ROMAN-MANIGLIA-SUPERINTENDENTE-SENIAT-NUEVA-011126.jpg"
+      "title": "Venezuela le sigue comprando más a China que a EEUU pese al relanzamiento de las relaciones comerciales",
+      "link": "https://www.bancaynegocios.com/venezuela-le-sigue-comprando-mas-a-china-que-a-eeuu-pese-al-relanzamiento-de-las-relaciones-comerciales/",
+      "image": "https://www.bancaynegocios.com/wp-content/uploads/2024/03/BGaDAcA-e1711714686265.jpg"
     },
     {
       "source": "Infobae",
-      "title": "Intimidaciones y un mensaje clandestino: revelan detalles de las condiciones de detención del argentino Germán Giuliani en Venezuela",
-      "link": "https://www.infobae.com/venezuela/2026/12/13/intimidaciones-y-un-mensaje-clandestino-revelan-detalles-de-las-condiciones-de-detencion-del-argentino-german-giuliani-en-venezuela/",
-      "image": "https://www.infobae.com/resizer/v2/7WIUZ5XPZZHGZENMSITTDZ334Y.jpeg?auth=8ef6bdc6098a15e93256c8c928fa401ccee90c7228eccf8045b9d8d3fdab76f8&smart=true&width=350&height=197&quality=85"
+      "title": "Ministro de Defensa de Venezuela señala que militares no dirigirán las empresas de servicios públicos",
+      "link": "https://www.infobae.com/venezuela/2026/12/14/ministro-de-defensa-de-venezuela-senala-que-militares-no-dirigiran-las-empresas-de-servicios-publicos/",
+      "image": "https://www.infobae.com/resizer/v2/OV6XD3SLYVCBTLGJ5W4OHOKN2A.jpeg?auth=06f6ea2d32dd87e2b76aeeb3a22f673fa588c91246d12febc658e17af63cd2ce&smart=true&width=350&height=197&quality=85"
     },
     {
       "source": "Noticia al Día",
-      "title": "Real Madrid cumple con goleada ante Osasuna y se mantiene como escolta del Barcelona en LaLiga",
-      "link": "https://noticialdia.com/deportes/real-madrid-cumple-con-goleada-ante-osasuna-y-se-mantiene-como-escolta-del-barcelona-en-laliga/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/IMG_20261213_191627.webp?x15740"
+      "title": "Italia venció a España y conquistó el título del Mundial Sub-17",
+      "link": "https://noticialdia.com/?p=706580",
+      "image": null
     },
     {
       "source": "CNN en Español",
@@ -39,22 +39,22 @@
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Leonardo Palacios: “Con la ley de amnistía fiscal la administración tributaria reconoce que se cometieron errores y abusos”",
-      "link": "https://noticiasvenevision.com/noticias/politica/leonardo-palacios-con-la-ley-de-amnistia-fiscal-la-administracion-tributaria-reconoce-que-se-cometieron-errores-y-abusos",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/img_3139.jpg-453e8c.jpeg"
+      "title": "Cayetana Álvarez de Toledo: «No puede haber transición sin la liberación inmediata de todos los presos políticos y elecciones presidenciales en 2027»",
+      "link": "https://noticiasvenevision.com/noticias/politica/cayetana-alvarez-de-toledo-no-puede-haber-transicion-sin-la-liberacion-inmediata-de-todos-los-presos-politicos-y-elecciones-presidenciales-en-2027",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/img_2937.jpg-cba4df.jpeg"
     },
     {
       "source": "Noticiero Digital",
-      "title": "CHACAO ANUNCIÓ DISPOSITIVO «NAVIDADES SEGURAS» CON DESPLIEGUE DE 1.000 FUNCIONARIOS",
-      "link": "https://noticierodigital.com/2026/12/chacao-anuncio-dispositivo-navidades-seguras-con-despliegue-de-1-000-funcionarios/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/Anadir-un-titulo-9-627x376.png"
+      "title": "CESTA NAVIDEÑA DE 19 PRODUCTOS SUPERA LOS 550 DÓLARES, SEGÚN CENDAS-FVM",
+      "link": "https://noticierodigital.com/2026/12/cesta-navidena-de-19-productos-supera-los-550-dolares-segun-cendas-fvm/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/Anadir-un-titulo-3-2-627x376.png"
     },
     {
       "source": "La Verdad",
-      "title": "Papa León XIV llama a vivir la Navidad con solidaridad y cercanía hacia quienes sufren",
-      "link": "https://laverdad.com/papa-leon-xiv-llama-a-vivir-la-navidad-con-solidaridad-y-cercania-hacia-quienes-sufren/",
-      "image": "https://laverdad.com/wp-content/uploads/2026/12/acca2788e6cbcf227e2851ca992a9cc1417b770b-scaled.jpg"
+      "title": "Al menos 13 asesinados y 22 heridos en ataque armado en el Cauca",
+      "link": "https://laverdad.com/al-menos-13-asesinados-y-22-heridos-en-ataque-armado-en-el-cauca/",
+      "image": "https://laverdad.com/wp-content/uploads/2026/12/Ataque-Cauca-Colombia.jpg"
     }
   ],
-  "lastUpdate": "2026-12-14T01:34:55.825Z"
+  "lastUpdate": "2026-12-14T16:55:45.788Z"
 }
