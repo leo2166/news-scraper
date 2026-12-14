@@ -6,7 +6,7 @@ window.DASHBOARD_DATA = {
       "fechaValor": "Martes, 15 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1098,00"
+      "usdt": "1085,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -15,21 +15,21 @@ window.DASHBOARD_DATA = {
   "news": [
     {
       "source": "Banca y Negocios",
-      "title": "Cavenez proyecta cerrar 2026 con más de 64.000 vehículos vendidos, la cifra más alta desde 2013",
-      "link": "https://www.bancaynegocios.com/cavenez-proyecta-cerrar-2026-con-mas-de-64000-vehiculos-vendidos-la-cifra-mas-alta-desde-2013/",
-      "image": "https://www.bancaynegocios.com/wp-content/uploads/2022/06/industria-automotriz-e1699655519691.jpg"
+      "title": "Maniglia afirma que quienes ganan menos de US$700 mensuales no tendrán que declarar IVA",
+      "link": "https://www.bancaynegocios.com/maniglia-afirma-que-quienes-ganan-menos-de-us700-mensuales-no-tendran-que-declarar-iva/",
+      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/11/ROMAN-MANIGLIA-SUPERINTENDENTE-SENIAT-NUEVA-011126.jpg"
     },
     {
       "source": "Infobae",
-      "title": "“¿De qué democracia hablan?”: el duro mensaje de Nahuel Gallo por la condena de 30 años de prisión a Germán Giuliani",
-      "link": "https://www.infobae.com/venezuela/2026/12/12/de-que-democracia-hablan-el-duro-mensaje-de-nahuel-gallo-por-la-condena-de-30-anos-de-prision-a-german-giuliani/",
-      "image": "https://www.infobae.com/resizer/v2/YLTIKZ2PSJANRKEBLIJPTBZRJU.png?auth=9f58a610ccb60028112636aa48430f1d682bcca33e034b0e264924f3395742dd&smart=true&width=350&height=197&quality=85"
+      "title": "Intimidaciones y un mensaje clandestino: revelan detalles de las condiciones de detención del argentino Germán Giuliani en Venezuela",
+      "link": "https://www.infobae.com/venezuela/2026/12/13/intimidaciones-y-un-mensaje-clandestino-revelan-detalles-de-las-condiciones-de-detencion-del-argentino-german-giuliani-en-venezuela/",
+      "image": "https://www.infobae.com/resizer/v2/7WIUZ5XPZZHGZENMSITTDZ334Y.jpeg?auth=8ef6bdc6098a15e93256c8c928fa401ccee90c7228eccf8045b9d8d3fdab76f8&smart=true&width=350&height=197&quality=85"
     },
     {
       "source": "Noticia al Día",
-      "title": "Carabobo FC conquista su primera estrella y se corona campeón absoluto del fútbol venezolano",
-      "link": "https://noticialdia.com/deportes/carabobo-fc-conquista-su-primera-estrella-y-se-corona-campeon-absoluto-del-futbol-venezolano/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/20261212_213756_0000.webp?x15740"
+      "title": "Real Madrid cumple con goleada ante Osasuna y se mantiene como escolta del Barcelona en LaLiga",
+      "link": "https://noticialdia.com/deportes/real-madrid-cumple-con-goleada-ante-osasuna-y-se-mantiene-como-escolta-del-barcelona-en-laliga/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/IMG_20261213_191627.webp?x15740"
     },
     {
       "source": "CNN en Español",
@@ -39,22 +39,22 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Edmundo González Urrutia: “La distancia geográfica no puede convertirse en una forma de exclusión política”",
-      "link": "https://noticiasvenevision.com/noticias/politica/edmundo-gonzalez-urrutia-la-distancia-geografica-no-puede-convertirse-en-una-forma-de-exclusion-politica",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/edmundo-gonzalez-be240b.webp"
+      "title": "Leonardo Palacios: “Con la ley de amnistía fiscal la administración tributaria reconoce que se cometieron errores y abusos”",
+      "link": "https://noticiasvenevision.com/noticias/politica/leonardo-palacios-con-la-ley-de-amnistia-fiscal-la-administracion-tributaria-reconoce-que-se-cometieron-errores-y-abusos",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/img_3139.jpg-453e8c.jpeg"
     },
     {
       "source": "Noticiero Digital",
-      "title": "DOS MUERTOS DEJA ATAQUE CONTRA UNA «NARCOLANCHA» EN EL PACÍFICO ORIENTAL ",
-      "link": "https://noticierodigital.com/2026/12/dos-muertos-deja-ataque-contra-una-narcolancha-en-el-pacifico-oriental/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2026/05/comando-sur-de-eeuu-ataque-narcolancha-627x376.jpg"
+      "title": "CHACAO ANUNCIÓ DISPOSITIVO «NAVIDADES SEGURAS» CON DESPLIEGUE DE 1.000 FUNCIONARIOS",
+      "link": "https://noticierodigital.com/2026/12/chacao-anuncio-dispositivo-navidades-seguras-con-despliegue-de-1-000-funcionarios/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/Anadir-un-titulo-9-627x376.png"
     },
     {
       "source": "La Verdad",
-      "title": "EE. UU. mata a dos personas en ataque a “narcolancha” en el Pacífico oriental",
-      "link": "https://laverdad.com/ee-uu-mata-a-dos-personas-en-ataque-a-narcolancha-en-el-pacifico-oriental/",
-      "image": "https://laverdad.com/wp-content/uploads/2026/12/narcolancha-1.jpg"
+      "title": "Papa León XIV llama a vivir la Navidad con solidaridad y cercanía hacia quienes sufren",
+      "link": "https://laverdad.com/papa-leon-xiv-llama-a-vivir-la-navidad-con-solidaridad-y-cercania-hacia-quienes-sufren/",
+      "image": "https://laverdad.com/wp-content/uploads/2026/12/acca2788e6cbcf227e2851ca992a9cc1417b770b-scaled.jpg"
     }
   ],
-  "lastUpdate": "2026-12-13T09:27:29.869Z"
+  "lastUpdate": "2026-12-14T01:34:55.825Z"
 };
