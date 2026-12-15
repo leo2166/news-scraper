@@ -6,7 +6,7 @@
       "fechaValor": "Martes, 15 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1088,00"
+      "usdt": "1066,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -15,21 +15,21 @@
   "news": [
     {
       "source": "Banca y Negocios",
-      "title": "Venezuela le sigue comprando más a China que a EEUU pese al relanzamiento de las relaciones comerciales",
-      "link": "https://www.bancaynegocios.com/venezuela-le-sigue-comprando-mas-a-china-que-a-eeuu-pese-al-relanzamiento-de-las-relaciones-comerciales/",
-      "image": "https://www.bancaynegocios.com/wp-content/uploads/2024/03/BGaDAcA-e1711714686265.jpg"
+      "title": "Asamblea Nacional y BCV evalúan incorporación progresiva de bonos al salario para 2027",
+      "link": "https://www.bancaynegocios.com/asamblea-nacional-y-bcv-evaluan-incorporacion-progresiva-de-bonos-al-salario-para-2027/",
+      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/03/bolivares-dolares.webp"
     },
     {
       "source": "Infobae",
-      "title": "Ministro de Defensa de Venezuela señala que militares no dirigirán las empresas de servicios públicos",
-      "link": "https://www.infobae.com/venezuela/2026/12/14/ministro-de-defensa-de-venezuela-senala-que-militares-no-dirigiran-las-empresas-de-servicios-publicos/",
-      "image": "https://www.infobae.com/resizer/v2/OV6XD3SLYVCBTLGJ5W4OHOKN2A.jpeg?auth=06f6ea2d32dd87e2b76aeeb3a22f673fa588c91246d12febc658e17af63cd2ce&smart=true&width=350&height=197&quality=85"
+      "title": "Indultos en Venezuela: María Corina Machado celebró la libertad de su asesor jurídico y se reunió con él",
+      "link": "https://www.infobae.com/venezuela/2026/12/15/indultos-en-venezuela-maria-corina-machado-celebro-la-libertad-de-su-asesor-juridico-y-se-reunio-con-el/",
+      "image": "https://www.infobae.com/resizer/v2/PPEJHRFMDZHLHCFHLCOR3IB544.jpg?auth=a579dab6f45e472bb62473c86f5a38a8e83ca75d6d4d106fbbc88468004336d8&smart=true&width=350&height=197&quality=85"
     },
     {
       "source": "Noticia al Día",
-      "title": "Italia venció a España y conquistó el título del Mundial Sub-17",
-      "link": "https://noticialdia.com/?p=706580",
-      "image": null
+      "title": "“Chiquito” volvió a los brazos de su hija y hoy su familia necesita de todos",
+      "link": "https://noticialdia.com/al-dia/chiquito-volvio-a-los-brazos-de-su-hija-y-hoy-su-familia-necesita-de-todos/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/IMG_7276.webp?x15740"
     },
     {
       "source": "CNN en Español",
@@ -39,22 +39,28 @@
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Cayetana Álvarez de Toledo: «No puede haber transición sin la liberación inmediata de todos los presos políticos y elecciones presidenciales en 2027»",
-      "link": "https://noticiasvenevision.com/noticias/politica/cayetana-alvarez-de-toledo-no-puede-haber-transicion-sin-la-liberacion-inmediata-de-todos-los-presos-politicos-y-elecciones-presidenciales-en-2027",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/img_2937.jpg-cba4df.jpeg"
+      "title": "Foro Penal publica lista de presos políticos liberados hasta esta madrugada",
+      "link": "https://noticiasvenevision.com/noticias/politica/foro-penal-publica-lista-de-presos-politicos-liberados-hasta-esta-madrugada",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/foro-penal-2-0a5936.jpg"
     },
     {
       "source": "Noticiero Digital",
-      "title": "CESTA NAVIDEÑA DE 19 PRODUCTOS SUPERA LOS 550 DÓLARES, SEGÚN CENDAS-FVM",
-      "link": "https://noticierodigital.com/2026/12/cesta-navidena-de-19-productos-supera-los-550-dolares-segun-cendas-fvm/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/Anadir-un-titulo-3-2-627x376.png"
+      "title": "MACHADO AGRADECE A EE. UU. TRAS CONOCERSE INDULTOS A PRESOS POLÍTICOS",
+      "link": "https://noticierodigital.com/2026/12/machado-agradece-a-ee-uu-tras-conocerse-indultos-a-presos-politicos/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2026/05/maria-corina-machado-venezuela-627x376.jpg"
     },
     {
       "source": "La Verdad",
-      "title": "Al menos 13 asesinados y 22 heridos en ataque armado en el Cauca",
-      "link": "https://laverdad.com/al-menos-13-asesinados-y-22-heridos-en-ataque-armado-en-el-cauca/",
-      "image": "https://laverdad.com/wp-content/uploads/2026/12/Ataque-Cauca-Colombia.jpg"
+      "title": "Ecuador sospecha que un implicado en el caso Villavicencio está en Venezuela o México",
+      "link": "https://laverdad.com/ecuador-sospecha-que-un-implicado-en-el-caso-villavicencio-esta-en-venezuela-o-mexico/",
+      "image": "https://laverdad.com/wp-content/uploads/2026/12/Ronny-Aleaga.jpg"
+    },
+    {
+      "source": "Diario Versión Final",
+      "title": "Revelan cómo Delcy Rodríguez negociaba con empresarios españoles: \"Pagamos 18.6 millones de dólares en cuentas en Rusia o en efectivo\"",
+      "link": "https://diarioversionfinal.com/mundo/revelan-como-delcy-rodriguez-negociaba-con-empresarios-espanoles-pagamos-18-6-millones-de-dolares-en-cuentas-en-rusia-o-en-efectivo/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/2WidBraJ-image-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-14T16:55:45.788Z"
+  "lastUpdate": "2026-12-15T13:10:24.334Z"
 }
