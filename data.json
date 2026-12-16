@@ -1,12 +1,12 @@
 {
   "rates": {
     "bcv": {
-      "usd": "939,76",
-      "eur": "1009,71",
-      "fechaValor": "Miércoles, 16 Diciembre 2026"
+      "usd": "939,92",
+      "eur": "1005,04",
+      "fechaValor": "Jueves, 17 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1045,00"
+      "usdt": "1051,99"
     },
     "kontigo": {
       "usd": "N/A"
@@ -15,21 +15,21 @@
   "news": [
     {
       "source": "Banca y Negocios",
-      "title": "Pagan bono \"Beca Universitaria\" de diciembre de 2026: Incrementó más de 2% en bolívares",
-      "link": "https://www.bancaynegocios.com/pagan-bono-beca-universitaria-de-diciembre-de-2026-incremento-mas-de-2-porciento-en-bolivares/",
-      "image": "https://www.bancaynegocios.com/wp-content/uploads/2024/10/bolivares2.jpg"
+      "title": "Ministerio de Transporte fija en Bs.260 el pasaje urbano por temporada decembrina, un incremento del 8,33%",
+      "link": "https://www.bancaynegocios.com/ministerio-de-transporte-fija-en-bs-260-el-pasaje-urbano-por-temporada-decembrina-un-incremento-del-8punto33-porciento/",
+      "image": "https://www.bancaynegocios.com/wp-content/uploads/2024/02/TRANSPORTE-PUBLICO-e1710890188125.jpg"
     },
     {
       "source": "Infobae",
-      "title": "Chavismo y oposición retoman el diálogo con la mira en la renovación del Tribunal Supremo de Justicia",
-      "link": "https://www.infobae.com/venezuela/2026/12/16/chavismo-y-oposicion-retoman-el-dialogo-con-la-mira-en-la-renovacion-del-tribunal-supremo-de-justicia/",
-      "image": "https://www.infobae.com/resizer/v2/HGTYB3RRYVCPVD62CG7WJP4X74.JPG?auth=d464f6ac28735b2452dc8f3291ca1d0ca008660b28cd0f50fb3f0cfda51f0592&smart=true&width=350&height=197&quality=85"
+      "title": "La Unión Europea valoró los indultos de Delcy Rodríguez y reclamó liberar a todos los presos políticos",
+      "link": "https://www.infobae.com/venezuela/2026/12/16/la-union-europea-valoro-los-indultos-de-delcy-rodriguez-y-reclamo-liberar-a-todos-los-presos-politicos/",
+      "image": "https://www.infobae.com/resizer/v2/GBWEK5Y3JFAN3N7BNNDHI3U4NI.JPG?auth=782ad1152442d3bc11fac2841cb724add8f6278f93db6c40b02eac44eca6f680&smart=true&width=350&height=197&quality=85"
     },
     {
       "source": "Noticia al Día",
-      "title": "Gobierno nacional firmará acuerdo con empresa española Repsol este 16-Dic",
-      "link": "https://noticialdia.com/principal/gobierno-nacional-firmara-acuerdo-con-empresa-espanola-repsol-este-16-dic/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/plantilla-erne-2026-12-16T132049.926.webp?x19188"
+      "title": "McTominay y Viery son expulsados tras protagonizar una pelea en la Copa Italia",
+      "link": "https://noticialdia.com/al-dia/mctominay-y-viery-son-expulsados-tras-protagonizar-una-pelea-en-la-copa-italia/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/Diseno-sin-titulo_20261216_193302_0000.webp?x19188"
     },
     {
       "source": "CNN en Español",
@@ -39,28 +39,28 @@
     },
     {
       "source": "Noticias Venevisión",
-      "title": "La Plataforma Unitaria Democrática pide la publicación del decreto de indulto y la lista de beneficiarios",
-      "link": "https://noticiasvenevision.com/noticias/politica/la-plataforma-unitaria-democratica-pide-la-publicacion-del-decreto-de-indulto-y-la-lista-de-beneficiarios",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/la-plataforma-unitaria-703-25e5e8.jpg"
+      "title": "Foro Penal confirma la excarcelación de 225 presos políticos tras anuncio de indulto",
+      "link": "https://noticiasvenevision.com/noticias/politica/foro-penal-confirma-la-excarcelacion-de-225-presos-politicos-tras-anuncio-de-indulto",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/images-2026-12-15t085648.115-13efb7.jpg"
     },
     {
       "source": "Noticiero Digital",
-      "title": "SECTOR ASEGURADOR SUPERÓ LOS $ 1.245 MILLONES EN PRIMAS AL CIERRE DE NOVIEMBRE DE 2026, REPORTÓ SUDEASEG",
-      "link": "https://noticierodigital.com/2026/12/sector-asegurador-supero-los-1-245-millones-en-primas-al-cierre-de-noviembre-de-2026-reporto-sudeaseg/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2022/02/seguro-medico-aseguradora-16feb2022.jpg"
+      "title": "FORO PENAL ELEVA A 229 LA CIFRA DE PRESOS POLÍTICOS LIBERADOS TRAS INDULTOS",
+      "link": "https://noticierodigital.com/2026/12/foro-penal-eleva-a-229-la-cifra-de-presos-politicos-liberados-tras-indultos/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2021/12/gonzalohimiob-presospoliticos-cartasdenegociacion-14dic2021.jpg"
     },
     {
       "source": "La Verdad",
-      "title": "Elevan a 15 los jóvenes asesinados en la masacre de Yarumales, en el Cauca",
-      "link": "https://laverdad.com/elevan-a-15-los-jovenes-asesinados-en-la-masacre-de-yarumales-en-el-cauca/",
-      "image": "https://laverdad.com/wp-content/uploads/2026/12/Masacre-Yarumales-Colombia-Cauca.jpg"
+      "title": "Repartidor venezolano baleado por agente de ICE en Texas se declara culpable de agresión",
+      "link": "https://laverdad.com/repartidor-venezolano-baleado-por-agente-de-ice-en-texas-se-declara-culpable-de-agresion/",
+      "image": "https://laverdad.com/wp-content/uploads/2026/09/Wilber-Garces-Perez.jpg"
     },
     {
       "source": "Diario Versión Final",
-      "title": "La Unión Europea e India firman un acuerdo comercial significativo",
-      "link": "https://diarioversionfinal.com/mundo/la-union-europea-e-india-firman-un-acuerdo-comercial-significativo/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/gvlzp6hI-image-750x430.jpg"
+      "title": "Rovi designa a Soraya Sáenz de Santamaría como consejera externa",
+      "link": "https://diarioversionfinal.com/mundo/rovi-designa-a-soraya-saenz-de-santamaria-como-consejera-externa/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/jOtoiOaH-image.jpg"
     }
   ],
-  "lastUpdate": "2026-12-16T17:48:05.877Z"
+  "lastUpdate": "2026-12-16T23:47:52.744Z"
 }
