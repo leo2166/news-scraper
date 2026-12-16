@@ -1,12 +1,12 @@
 window.DASHBOARD_DATA = {
   "rates": {
     "bcv": {
-      "usd": "939,56",
-      "eur": "1013,59",
-      "fechaValor": "Martes, 15 Diciembre 2026"
+      "usd": "939,76",
+      "eur": "1009,71",
+      "fechaValor": "Miércoles, 16 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1066,00"
+      "usdt": "1057,90"
     },
     "kontigo": {
       "usd": "N/A"
@@ -15,21 +15,21 @@ window.DASHBOARD_DATA = {
   "news": [
     {
       "source": "Banca y Negocios",
-      "title": "Asamblea Nacional y BCV evalúan incorporación progresiva de bonos al salario para 2027",
-      "link": "https://www.bancaynegocios.com/asamblea-nacional-y-bcv-evaluan-incorporacion-progresiva-de-bonos-al-salario-para-2027/",
-      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/03/bolivares-dolares.webp"
+      "title": "AN aprueba el Presupuesto del Estado y la Ley de Endeudamiento para el ejercicio 2027",
+      "link": "https://www.bancaynegocios.com/an-aprueba-el-presupuesto-del-estado-y-la-ley-de-endeudamiento-para-el-ejercicio-2027/",
+      "image": "https://www.bancaynegocios.com/wp-content/uploads/2023/07/ASAMBLEA-NACIONAL-NUEVA.jpg"
     },
     {
       "source": "Infobae",
-      "title": "Indultos en Venezuela: María Corina Machado celebró la libertad de su asesor jurídico y se reunió con él",
-      "link": "https://www.infobae.com/venezuela/2026/12/15/indultos-en-venezuela-maria-corina-machado-celebro-la-libertad-de-su-asesor-juridico-y-se-reunio-con-el/",
-      "image": "https://www.infobae.com/resizer/v2/PPEJHRFMDZHLHCFHLCOR3IB544.jpg?auth=a579dab6f45e472bb62473c86f5a38a8e83ca75d6d4d106fbbc88468004336d8&smart=true&width=350&height=197&quality=85"
+      "title": "Venezuela registró una nueva noche de excarcelaciones de presos políticos tras el indulto anunciado por Delcy Rodríguez",
+      "link": "https://www.infobae.com/venezuela/2026/12/16/venezuela-registro-una-nueva-noche-de-excarcelaciones-de-presos-politicos-tras-el-indulto-anunciado-por-delcy-rodriguez/",
+      "image": "https://www.infobae.com/resizer/v2/QKGPV2ZQD5DIHMV5UFCS6NSQP4.jpg?auth=1ed4029bc15105d32ad8d2f7846eb93d7be6d07eb7e0cbe6a520cda37fced5a1&smart=true&width=350&height=197&quality=85"
     },
     {
       "source": "Noticia al Día",
-      "title": "“Chiquito” volvió a los brazos de su hija y hoy su familia necesita de todos",
-      "link": "https://noticialdia.com/al-dia/chiquito-volvio-a-los-brazos-de-su-hija-y-hoy-su-familia-necesita-de-todos/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/IMG_7276.webp?x15740"
+      "title": "“No nos rendimos”: Jackson Chourio resalta la entrega colectiva y el respaldo de la afición en el Luis Aparicio \"El Grande\"",
+      "link": "https://noticialdia.com/al-dia/no-nos-rendimos-jackson-chourio-resalta-la-entrega-colectiva-y-el-respaldo-de-la-aficion-en-el-luis-aparicio-el-grande/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/20261215_233306_0000.webp?x15740"
     },
     {
       "source": "CNN en Español",
@@ -39,28 +39,28 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Foro Penal publica lista de presos políticos liberados hasta esta madrugada",
-      "link": "https://noticiasvenevision.com/noticias/politica/foro-penal-publica-lista-de-presos-politicos-liberados-hasta-esta-madrugada",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/foro-penal-2-0a5936.jpg"
+      "title": "Canciller Oliver Blanco afirma que indultos no responden a presiones externas",
+      "link": "https://noticiasvenevision.com/noticias/politica/canciller-oliver-blanco-afirma-que-indultos-no-responden-a-presiones-externas",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/captura-de-pantalla-2026-12-15-232055-43fb59.png"
     },
     {
       "source": "Noticiero Digital",
-      "title": "MACHADO AGRADECE A EE. UU. TRAS CONOCERSE INDULTOS A PRESOS POLÍTICOS",
-      "link": "https://noticierodigital.com/2026/12/machado-agradece-a-ee-uu-tras-conocerse-indultos-a-presos-politicos/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2026/05/maria-corina-machado-venezuela-627x376.jpg"
+      "title": "AN AVANZA EN LA REVISIÓN DE IMPUGNACIONES CONTRA ASPIRANTES A MAGISTRADOS DEL TSJ",
+      "link": "https://noticierodigital.com/2026/12/an-avanza-en-la-revision-de-impugnaciones-contra-aspirantes-a-magistrados-del-tsj/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/comite-de-postulaciones-judiciales-an-venezuela-tsj-627x376.jpg"
     },
     {
       "source": "La Verdad",
-      "title": "Ecuador sospecha que un implicado en el caso Villavicencio está en Venezuela o México",
-      "link": "https://laverdad.com/ecuador-sospecha-que-un-implicado-en-el-caso-villavicencio-esta-en-venezuela-o-mexico/",
-      "image": "https://laverdad.com/wp-content/uploads/2026/12/Ronny-Aleaga.jpg"
+      "title": "Elevan a 15 los jóvenes asesinados en la masacre de Yarumales, en el Cauca",
+      "link": "https://laverdad.com/elevan-a-15-los-jovenes-asesinados-en-la-masacre-de-yarumales-en-el-cauca/",
+      "image": "https://laverdad.com/wp-content/uploads/2026/12/Masacre-Yarumales-Colombia-Cauca.jpg"
     },
     {
       "source": "Diario Versión Final",
-      "title": "Revelan cómo Delcy Rodríguez negociaba con empresarios españoles: \"Pagamos 18.6 millones de dólares en cuentas en Rusia o en efectivo\"",
-      "link": "https://diarioversionfinal.com/mundo/revelan-como-delcy-rodriguez-negociaba-con-empresarios-espanoles-pagamos-18-6-millones-de-dolares-en-cuentas-en-rusia-o-en-efectivo/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/2WidBraJ-image-750x430.jpg"
+      "title": "Feijóo responde a Delcy: Lucha por la democracia y libertad en Venezuela no cesará",
+      "link": "https://diarioversionfinal.com/mundo/feijoo-responde-a-delcy-lucha-por-la-democracia-y-libertad-en-venezuela-no-cesara/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/aWrEFdCs-image-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-15T13:10:24.334Z"
+  "lastUpdate": "2026-12-16T06:54:21.119Z"
 };
