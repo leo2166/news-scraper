@@ -6,7 +6,7 @@ window.DASHBOARD_DATA = {
       "fechaValor": "Jueves, 17 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1056,89"
+      "usdt": "1030,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -15,21 +15,21 @@ window.DASHBOARD_DATA = {
   "news": [
     {
       "source": "Banca y Negocios",
-      "title": "Ministerio de Transporte fija en Bs.260 el pasaje urbano por temporada decembrina, un incremento del 8,33%",
-      "link": "https://www.bancaynegocios.com/ministerio-de-transporte-fija-en-bs-260-el-pasaje-urbano-por-temporada-decembrina-un-incremento-del-8punto33-porciento/",
-      "image": "https://www.bancaynegocios.com/wp-content/uploads/2024/02/TRANSPORTE-PUBLICO-e1710890188125.jpg"
+      "title": "SVIAA propone movilizar a 24.000 ingenieros para levantar un censo agrícola nacional en 2027",
+      "link": "https://www.bancaynegocios.com/sviaa-propone-movilizar-a-24-000-ingenieros-para-levantar-un-censo-agricola-nacional-en-2027/",
+      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/02/agroindustria.jpg"
     },
     {
       "source": "Infobae",
-      "title": "La Unión Europea valoró los indultos de Delcy Rodríguez y reclamó liberar a todos los presos políticos",
-      "link": "https://www.infobae.com/venezuela/2026/12/16/la-union-europea-valoro-los-indultos-de-delcy-rodriguez-y-reclamo-liberar-a-todos-los-presos-politicos/",
-      "image": "https://www.infobae.com/resizer/v2/GBWEK5Y3JFAN3N7BNNDHI3U4NI.JPG?auth=782ad1152442d3bc11fac2841cb724add8f6278f93db6c40b02eac44eca6f680&smart=true&width=350&height=197&quality=85"
+      "title": "Venezuela: aprueban un presupuesto que consolida el control discrecional de los recursos",
+      "link": "https://www.infobae.com/venezuela/2026/12/17/venezuela-aprueban-un-presupuesto-que-consolida-el-control-discrecional-de-los-recursos/",
+      "image": "https://www.infobae.com/resizer/v2/YZKSRSQ7RFEQTOSL6HCEX26NOQ.jpg?auth=05d5210a07b0b0480c909f9acbf788ff766f1b7abc17f46b12e7100bde0742fd&smart=true&width=350&height=197&quality=85"
     },
     {
       "source": "Noticia al Día",
-      "title": "Águilas del Zulia barre a Tigres de Aragua en Maracaibo y mantiene la esperanza viva",
-      "link": "https://noticialdia.com/principal/aguilas-del-zulia-barre-a-tigres-de-aragua-en-maracaibo-y-mantiene-la-esperanza-viva/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/Diseno-sin-titulo_20261216_230903_0000.webp?x19188"
+      "title": "MLB y el sindicato de jugadores vuelven a la mesa en medio del cierre patronal con el tope salarial como traba",
+      "link": "https://noticialdia.com/al-dia/mlb-y-el-sindicato-de-jugadores-vuelven-a-la-mesa-en-medio-del-cierre-patronal-con-el-tope-salarial-como-traba/",
+      "image": null
     },
     {
       "source": "CNN en Español",
@@ -45,22 +45,22 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticiero Digital",
-      "title": "PJ PIDIÓ QUE LAS LIBERACIONES CONTINÚEN HASTA QUE NO QUEDE UN SOLO PRESO POLÍTICO",
-      "link": "https://noticierodigital.com/2026/12/pj-pidio-que-las-liberaciones-continuen-hasta-que-no-quede-un-solo-preso-politico/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2025/02/primero_justicia_16dic-1-627x376.jpg"
+      "title": "COLOMBIA: VENEZOLANA FUE RAPTADA Y ACRIBILLADA; DEJÓ 4 HIJOS HUÉRFANOS",
+      "link": "https://noticierodigital.com/2026/12/colombia-venezolana-fue-raptada-y-acribillada-dejo-4-hijos-huerfanos/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/venezolanaasesinadaenMedellin-627x376.avif"
     },
     {
       "source": "La Verdad",
-      "title": "Repartidor venezolano baleado por agente de ICE en Texas se declara culpable de agresión",
-      "link": "https://laverdad.com/repartidor-venezolano-baleado-por-agente-de-ice-en-texas-se-declara-culpable-de-agresion/",
-      "image": "https://laverdad.com/wp-content/uploads/2026/09/Wilber-Garces-Perez.jpg"
+      "title": "De la Espriella ofrece recompensa de $1,13 millones por alias “Gabino”, histórico jefe del ELN",
+      "link": "https://laverdad.com/de-la-espriella-ofrece-recompensa-de-113-millones-por-alias-gabino-historico-jefe-del-eln/",
+      "image": "https://laverdad.com/wp-content/uploads/2026/12/Alias-Gabino-ELN.jpg"
     },
     {
       "source": "Diario Versión Final",
-      "title": "La RAE elige \"vivienda\" como palabra del año 2026",
-      "link": "https://diarioversionfinal.com/mundo/la-rae-elige-vivienda-como-palabra-del-ano-2026/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/HM4x0I7R-image-750x430.jpg"
+      "title": "Gadi Eisenkot se reunirá con Donald Trump en medio de tensiones por Irán",
+      "link": "https://diarioversionfinal.com/mundo/gadi-eisenkot-se-reunira-con-donald-trump-en-medio-de-tensiones-por-iran/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/images-2026-12-17T133341.503.jpg"
     }
   ],
-  "lastUpdate": "2026-12-17T11:28:00.433Z"
+  "lastUpdate": "2026-12-17T17:42:32.437Z"
 };
