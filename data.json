@@ -1,12 +1,12 @@
 {
   "rates": {
     "bcv": {
-      "usd": "940,77",
-      "eur": "1006,78",
-      "fechaValor": "Viernes, 18 Diciembre 2026"
+      "usd": "947,40",
+      "eur": "1011,45",
+      "fechaValor": "Lunes, 21 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1045,00"
+      "usdt": "1091,23"
     },
     "kontigo": {
       "usd": "N/A"
@@ -27,9 +27,9 @@
     },
     {
       "source": "Noticia al Día",
-      "title": "Pillaron a conductor echándose un ‘camarón’ abrazado a su Old Parr en plena Bella Vista",
-      "link": "https://noticialdia.com/?p=708555",
-      "image": null
+      "title": "Un calor intenso es el primer invitado a la fiesta decembrina de los maracuchos",
+      "link": "https://noticialdia.com/al-dia/un-calor-intenso-es-el-primer-invitado-a-la-fiesta-decembrina-de-los-maracuchos/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/v-efe-2-5.webp?x19188"
     },
     {
       "source": "CNN en Español",
@@ -39,28 +39,28 @@
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Comité de Postulaciones Judiciales excluye 128 aspirantes al TSJ",
-      "link": "https://noticiasvenevision.com/noticias/politica/comite-de-postulaciones-judiciales-excluye-128-aspirantes-al-tsj",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/tsj-1-182293-1d1fbb.jpg"
+      "title": "Audiencia Nacional de España archiva provisionalmente investigación por presunto blanqueo contra Alejandro Betancourt",
+      "link": "https://noticiasvenevision.com/noticias/politica/audiencia-nacional-de-espana-archiva-provisionalmente-investigacion-por-presunto-blanqueo-contra-alejandro-betancourt",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/2026-12-18t190419z_2_lynxnpembh1v7_rtroptp_4_venezuela-oil-nabep-8d9536.webp"
     },
     {
       "source": "Noticiero Digital",
-      "title": "JUSTIN TIMBERLAKE AFIRMA HABER SUFRIDO ABUSOS EN SU INFANCIA",
-      "link": "https://noticierodigital.com/2026/12/justin-timberlake-afirma-haber-sufrido-abusos-en-su-infancia/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/justintimberlake-627x376.jpg"
+      "title": "DECLARARON CULPABLE DE FRAUDE AL SOLDADO DE EE. UU. QUE APOSTÓ POR LA CAÍDA DE MADURO",
+      "link": "https://noticierodigital.com/2026/12/declararon-culpable-de-fraude-al-soldado-de-ee-uu-que-aposto-por-la-caida-de-maduro/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/Gannon-Ken-Van-Dyke-627x376.jpg"
     },
     {
       "source": "La Verdad",
-      "title": "María Elvira Salazar pide a Marco Rubio quitar restricción de visas a Cuba y Venezuela",
-      "link": "https://laverdad.com/maria-elvira-salazar-pide-a-marco-rubio-quitar-restriccion-de-visas-a-cuba-y-venezuela/",
-      "image": "https://laverdad.com/wp-content/uploads/2026/12/Maria-Elvira-Salazar-1.jpg"
+      "title": "Árbol navideño recuerda a las víctimas de la tragedia de Jet Set",
+      "link": "https://laverdad.com/arbol-navideno-recuerda-a-las-victimas-de-la-tragedia-de-jet-set/",
+      "image": "https://laverdad.com/wp-content/uploads/2026/12/Jet-Set-Arbol-navideno.jpg"
     },
     {
       "source": "Diario Versión Final",
-      "title": "Renfe Viajeros sufre ciberataque que compromete datos de usuarios",
-      "link": "https://diarioversionfinal.com/mundo/renfe-viajeros-sufre-ciberataque-que-compromete-datos-de-usuarios/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/dlhqMlhj-image-750x430.jpg"
+      "title": "EE. UU. planificaría una posible operación militar en Cuba",
+      "link": "https://diarioversionfinal.com/mundo/ee-uu-planificaria-una-posible-operacion-militar-en-cuba/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/Cuba-18-12-2026-750x430.webp"
     }
   ],
-  "lastUpdate": "2026-12-18T19:30:54.147Z"
+  "lastUpdate": "2026-12-18T23:22:34.423Z"
 }
