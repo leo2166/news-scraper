@@ -6,7 +6,7 @@ window.DASHBOARD_DATA = {
       "fechaValor": "Viernes, 18 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1070,00"
+      "usdt": "1078,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -21,15 +21,15 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Infobae",
-      "title": "Entre el polvo y el silencio: la angustiosa búsqueda de sobrevivientes tras los sismos en Venezuela",
-      "link": "https://www.infobae.com/venezuela/2026/12/18/entre-el-polvo-y-el-silencio-la-angustiosa-busqueda-de-sobrevivientes-tras-los-sismos-en-venezuela/",
-      "image": "https://www.infobae.com/resizer/v2/D7FTXA53RNHNVKOIAHBDLEKZOM.JPG?auth=dc61c7b3bbe7576a6903852fc7ce26cf7511c0c61533a1c9c14bd4688a772ccf&smart=true&width=350&height=197&quality=85"
+      "title": "Estados Unidos removió de la lista de sanciones a la hija de Diosdado Cabello, figura clave del chavismo en Venezuela",
+      "link": "https://www.infobae.com/venezuela/2026/12/18/estados-unidos-removio-de-la-lista-de-sanciones-a-la-hija-de-diosdado-cabello-figura-clave-del-chavismo-en-venezuela/",
+      "image": "https://www.infobae.com/resizer/v2/D4PYZ536LRHHZIK4NVVIUO7WDU.jpg?auth=6ab44c7f495874ea2419b13d1ad6f81efd0d09424e0d0d33830d65d1827f853a&smart=true&width=350&height=197&quality=85"
     },
     {
       "source": "Noticia al Día",
-      "title": "Real Madrid supera al Ávila con un equipo alternativo y avanza a octavos de la Copa del Rey",
-      "link": "https://noticialdia.com/deportes/real-madrid-supera-al-avila-con-un-equipo-alternativo-y-avanza-a-octavos-de-la-copa-del-rey/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/Diseno-sin-titulo_20261217_182626_0000.webp?x19188"
+      "title": "Incendio forestal en Bailadores amenaza caseríos y sistema de agua blanca: Piden apoyo aéreo",
+      "link": "https://noticialdia.com/al-dia/incendio-forestal-en-bailadores-amenaza-caserios-y-sistema-de-agua-blanca-piden-apoyo-aereo/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/v-efe-78.webp?x19188"
     },
     {
       "source": "CNN en Español",
@@ -39,15 +39,15 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Delcy Rodríguez destaca anuncio de indulto en acto por los 20 años del PSUV y llama a la reconciliación",
-      "link": "https://noticiasvenevision.com/noticias/politica/delcy-rodriguez-destaca-anuncio-de-indulto-en-acto-por-los-20-anos-del-psuv-y-llama-a-la-reconciliacion",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/delcy-rodriguez-afirma-que-lo-importante-es--crear-conciencia-sobre-el-perdon-73877-b8f7fc.jpg"
+      "title": "Plataforma Unitaria confirma 271 liberaciones de presos políticos y exige publicación del decreto de indulto",
+      "link": "https://noticiasvenevision.com/noticias/politica/plataforma-unitaria-confirma-271-liberaciones-de-presos-politicos-y-exige-publicacion-del-decreto-de-indulto",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/gemini_generated_image_a83e0c710fe0d6dc-0e91ca.jpeg"
     },
     {
       "source": "Noticiero Digital",
-      "title": "CORPOELEC FIRMÓ NUEVO ACUERDO CON EMPRESA TURCA PARA INCORPORAR 200 MEGAVATIOS AL SEN",
-      "link": "https://noticierodigital.com/2026/12/corpoelec-firmo-nuevo-acuerdo-con-empresa-turca-para-incorporar-200-megavatios-al-sen/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/corpoelec-Karpowership-627x376.jpg"
+      "title": "ALCALDÍA DE CARACAS AMPLÍA LA INSTALACIÓN DE CÁMARAS DE VIDEOVIGILANCIA EN PRINCIPALES AVENIDAS",
+      "link": "https://noticierodigital.com/2026/12/alcaldia-de-caracas-amplia-la-instalacion-de-camaras-de-videovigilancia-en-principales-avenidas/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/sistema-de-videovigilancia-caracas-627x376.jpg"
     },
     {
       "source": "La Verdad",
@@ -57,10 +57,10 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Diario Versión Final",
-      "title": "Congreso de EE. UU. anula veto de Trump sobre ley de archivos de Epstein",
-      "link": "https://diarioversionfinal.com/mundo/congreso-de-ee-uu-anula-veto-de-trump-sobre-ley-de-archivos-de-epstein/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/IgnPKJDq-image-750x430.jpg"
+      "title": "Presos el alcalde de Sincelejo y funcionarios por corrupción en contratación",
+      "link": "https://diarioversionfinal.com/mundo/presos-el-alcalde-de-sincelejo-y-funcionarios-por-corrupcion-en-contratacion/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/lMbu9Uo6-image-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-18T01:14:35.772Z"
+  "lastUpdate": "2026-12-18T07:48:08.745Z"
 };
