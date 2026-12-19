@@ -6,7 +6,7 @@ window.DASHBOARD_DATA = {
       "fechaValor": "Lunes, 21 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1099,80"
+      "usdt": "1098,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -15,9 +15,9 @@ window.DASHBOARD_DATA = {
   "news": [
     {
       "source": "Banca y Negocios",
-      "title": "Industria del café en Venezuela proyecta cerrar 2026 con 3,8 millones de plantas sembradas",
-      "link": "https://www.bancaynegocios.com/industria-del-cafe-en-venezuela-proyecta-cerrar-2026-con-3punto8-millones-de-plantas-sembradas/",
-      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/03/Cafe-Venezuela.jpg"
+      "title": "Culmina Plan Nacional de Caracterización Bovina con Barinas a la cabeza del rebaño nacional",
+      "link": "https://www.bancaynegocios.com/culmina-plan-nacional-de-caracterizacion-bovina-con-barinas-a-la-cabeza-del-rebano-nacional/",
+      "image": "https://www.bancaynegocios.com/wp-content/uploads/2025/05/ganado.jpeg"
     },
     {
       "source": "Infobae",
@@ -27,9 +27,9 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticia al Día",
-      "title": "Indultada adolescente de 17 años después de un año de proceso judicial: En la misma gaceta también aparece su hermana quien había sido detenida en Maracaibo",
-      "link": "https://noticialdia.com/al-dia/indultada-adolescente-de-17-anos-despues-de-un-ano-de-proceso-judicial-en-la-misma-gaceta-tambien-aparece-su-hermana-quien-habia-sido-detenida-en-maracaibo/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/PLANTILLA-WORDPRESS-2026-12-19T110729.591.webp?x19188"
+      "title": "Autoridades de San Francisco instan a cumplir decretos y ordenanzas enmarcados en el plan Venezuela Renace",
+      "link": "https://noticialdia.com/al-dia/autoridades-de-san-francisco-instan-a-cumplir-decretos-y-ordenanzas-enmarcados-en-el-plan-venezuela-renace/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/v-efe-21-1.webp?x19188"
     },
     {
       "source": "CNN en Español",
@@ -39,15 +39,15 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Amnistía Internacional pide extender las órdenes de la CPI a toda la cadena de mando en Venezuela",
-      "link": "https://noticiasvenevision.com/noticias/politica/amnistia-internacional-pide-extender-las-ordenes-de-la-cpi-a-toda-la-cadena-de-mando-en-venezuela",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/amnistia_internacional-6b0ead.jpg"
+      "title": "Edmundo González Urrutia cuestiona patrón de anuncios sobre indultos y silencios tras excarcelaciones",
+      "link": "https://noticiasvenevision.com/noticias/politica/edmundo-gonzalez-urrutia-cuestiona-patron-de-anuncios-sobre-indultos-y-silencios-tras-excarcelaciones",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/48515302-77159728-generated-thumbnail-25e968.jpg"
     },
     {
       "source": "Noticiero Digital",
-      "title": "A CASI 6 MESES DE TERREMOTOS EN LA GUAIRA: RECUPERAN CUERPO DE UNA MUJER EN RESIDENCIAS BELO HORIZONTE",
-      "link": "https://noticierodigital.com/2026/12/a-casi-6-meses-de-terremotos-en-la-guaira-recuperan-cuerpo-de-una-mujer-en-residencias-belo-horizonte/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/Gemini_Generated_Image_23f46dd94b7f8759-627x376.jpeg"
+      "title": "Venganza y traición: esclarecen crimen de oficial de la PNB enterrado en Cabudare",
+      "link": "https://noticierodigital.com/2026/12/venganza-y-traicion-esclarecen-crimen-de-oficial-de-la-pnb-enterrado-en-cabudare/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2025/07/Diseno-sin-titulo-1-3-627x376.jpg"
     },
     {
       "source": "La Verdad",
@@ -57,10 +57,10 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Diario Versión Final",
-      "title": "Juez español archiva investigación por blanqueo de capitales contra Alejandro Betancourt",
-      "link": "https://diarioversionfinal.com/mundo/juez-espanol-archiva-investigacion-por-blanqueo-de-capitales-contra-alejandro-betancourt/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/mh28pKZ8-image-750x430.jpg"
+      "title": "Tribunal Supremo español readmite a trabajadora despedida por violencia de género",
+      "link": "https://diarioversionfinal.com/mundo/tribunal-supremo-espanol-readmite-a-trabajadora-despedida-por-violencia-de-genero/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/P2rXaeg1-image-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-19T15:41:28.885Z"
+  "lastUpdate": "2026-12-19T19:32:22.313Z"
 };
