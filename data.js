@@ -6,7 +6,7 @@ window.DASHBOARD_DATA = {
       "fechaValor": "Lunes, 21 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1100,00"
+      "usdt": "1103,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -21,15 +21,15 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Infobae",
-      "title": "El Parlamento de Venezuela descartó a 128 candidatos para la renovación del Tribunal Supremo en medio de la transición política",
-      "link": "https://www.infobae.com/venezuela/2026/12/19/el-parlamento-de-venezuela-descarto-a-128-candidatos-para-la-renovacion-del-tribunal-supremo-en-medio-de-la-transicion-politica/",
-      "image": "https://www.infobae.com/resizer/v2/UW4AYY2T2RGN3HJI6YKL5JIE64.JPG?auth=cbb167d29a451d39109dbd22dd945c53167388ba80c7599d95d3b88cd49e2054&smart=true&width=350&height=197&quality=85"
+      "title": "Un tribunal de EEUU reconoció la inmunidad soberana a Delcy Rodríguez y desestimó demandas en su contra",
+      "link": "https://www.infobae.com/venezuela/2026/12/19/un-tribunal-de-eeuu-reconocio-la-inmunidad-soberana-a-delcy-rodriguez-y-desestimo-demandas-en-su-contra/",
+      "image": "https://www.infobae.com/resizer/v2/Z7WJSJZ4HJHRTFZTFEKQAOSDBI.jpg?auth=d8db3d80526b6285b0ebfc40c7b4014f00fda59f06ce64193decb96e798b0608&smart=true&width=350&height=197&quality=85"
     },
     {
       "source": "Noticia al Día",
-      "title": "¡Fiesta en \"El Grande\"! Águilas vence parcialmente a Magallanes y hace vibrar el nido",
-      "link": "https://noticialdia.com/al-dia/fiesta-en-el-grande-aguilas-vence-parcialmente-a-magallanes-y-hace-vibrar-el-nido/",
-      "image": null
+      "title": "Leones del Caracas asegura su boleto al Round Robin tras vencer a Tigres de Aragua en un festival de batazos",
+      "link": "https://noticialdia.com/al-dia/leones-del-caracas-asegura-su-boleto-al-round-robin-tras-vencer-a-tigres-de-aragua-en-un-festival-de-batazos/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/Diseno-sin-titulo_20261219_022219_0000.webp?x19188"
     },
     {
       "source": "CNN en Español",
@@ -57,10 +57,10 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Diario Versión Final",
-      "title": "Un muerto y cuatro heridos en ataque con granada en Bogotá",
-      "link": "https://diarioversionfinal.com/mundo/un-muerto-y-cuatro-heridos-en-ataque-con-granada-en-bogota/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/SmyNWTDL-image-750x430.jpg"
+      "title": "Hezbollah critica decisión del Consejo de Seguridad sobre tropas de la ONU en Líbano",
+      "link": "https://diarioversionfinal.com/mundo/hezbollah-critica-decision-del-consejo-de-seguridad-sobre-tropas-de-la-onu-en-libano/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/6u5zxvst-image-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-19T04:03:12.314Z"
+  "lastUpdate": "2026-12-19T10:28:38.422Z"
 };
