@@ -6,7 +6,7 @@ window.DASHBOARD_DATA = {
       "fechaValor": "Lunes, 21 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1091,23"
+      "usdt": "1100,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -21,15 +21,15 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Infobae",
-      "title": "ONG piden mayor transparencia en el proceso de liberación de los presos políticos en Venezuela",
-      "link": "https://www.infobae.com/venezuela/2026/12/18/ong-piden-mayor-transparencia-en-el-proceso-de-liberacion-de-los-presos-politicos-en-venezuela/",
-      "image": "https://www.infobae.com/resizer/v2/AHA6JJJ2NRGCVHO43QUZGY6QJQ.jpg?auth=d957788ce3cb66ff2a15edd516f709acd857645d5bf1271a7acf5a473f25b751&smart=true&width=350&height=197&quality=85"
+      "title": "El Parlamento de Venezuela descartó a 128 candidatos para la renovación del Tribunal Supremo en medio de la transición política",
+      "link": "https://www.infobae.com/venezuela/2026/12/19/el-parlamento-de-venezuela-descarto-a-128-candidatos-para-la-renovacion-del-tribunal-supremo-en-medio-de-la-transicion-politica/",
+      "image": "https://www.infobae.com/resizer/v2/UW4AYY2T2RGN3HJI6YKL5JIE64.JPG?auth=cbb167d29a451d39109dbd22dd945c53167388ba80c7599d95d3b88cd49e2054&smart=true&width=350&height=197&quality=85"
     },
     {
       "source": "Noticia al Día",
-      "title": "Un calor intenso es el primer invitado a la fiesta decembrina de los maracuchos",
-      "link": "https://noticialdia.com/al-dia/un-calor-intenso-es-el-primer-invitado-a-la-fiesta-decembrina-de-los-maracuchos/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/v-efe-2-5.webp?x19188"
+      "title": "¡Fiesta en \"El Grande\"! Águilas vence parcialmente a Magallanes y hace vibrar el nido",
+      "link": "https://noticialdia.com/al-dia/fiesta-en-el-grande-aguilas-vence-parcialmente-a-magallanes-y-hace-vibrar-el-nido/",
+      "image": null
     },
     {
       "source": "CNN en Español",
@@ -39,15 +39,15 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Audiencia Nacional de España archiva provisionalmente investigación por presunto blanqueo contra Alejandro Betancourt",
-      "link": "https://noticiasvenevision.com/noticias/politica/audiencia-nacional-de-espana-archiva-provisionalmente-investigacion-por-presunto-blanqueo-contra-alejandro-betancourt",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/2026-12-18t190419z_2_lynxnpembh1v7_rtroptp_4_venezuela-oil-nabep-8d9536.webp"
+      "title": "Jueza Federal de Miami desestima demanda civil contra Delcy Rodríguez tras reconocerle inmunidad soberana",
+      "link": "https://noticiasvenevision.com/noticias/politica/jueza-federal-de-miami-desestima-demanda-civil-contra-delcy-rodriguez-tras-reconocerle-inmunidad-soberana",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/mfdvzatdx65rvj32-7069a7.jpg"
     },
     {
       "source": "Noticiero Digital",
-      "title": "DECLARARON CULPABLE DE FRAUDE AL SOLDADO DE EE. UU. QUE APOSTÓ POR LA CAÍDA DE MADURO",
-      "link": "https://noticierodigital.com/2026/12/declararon-culpable-de-fraude-al-soldado-de-ee-uu-que-aposto-por-la-caida-de-maduro/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/Gannon-Ken-Van-Dyke-627x376.jpg"
+      "title": "NABEP FORTALECERÁ SUS OPERACIONES PETROLERAS EN VENEZUELA CON UNA NUEVA OFICINA EN TEXAS",
+      "link": "https://noticierodigital.com/2026/12/nabep-fortalecera-sus-operaciones-petroleras-en-venezuela-con-una-nueva-oficina-en-texas/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2026/11/nabep-venezuela-627x376.jpg"
     },
     {
       "source": "La Verdad",
@@ -57,10 +57,10 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Diario Versión Final",
-      "title": "EE. UU. planificaría una posible operación militar en Cuba",
-      "link": "https://diarioversionfinal.com/mundo/ee-uu-planificaria-una-posible-operacion-militar-en-cuba/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/Cuba-18-12-2026-750x430.webp"
+      "title": "Un muerto y cuatro heridos en ataque con granada en Bogotá",
+      "link": "https://diarioversionfinal.com/mundo/un-muerto-y-cuatro-heridos-en-ataque-con-granada-en-bogota/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/SmyNWTDL-image-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-18T23:22:34.423Z"
+  "lastUpdate": "2026-12-19T04:03:12.314Z"
 };
