@@ -15,9 +15,9 @@ window.DASHBOARD_DATA = {
   "news": [
     {
       "source": "Banca y Negocios",
-      "title": "Culmina Plan Nacional de Caracterización Bovina con Barinas a la cabeza del rebaño nacional",
-      "link": "https://www.bancaynegocios.com/culmina-plan-nacional-de-caracterizacion-bovina-con-barinas-a-la-cabeza-del-rebano-nacional/",
-      "image": "https://www.bancaynegocios.com/wp-content/uploads/2025/05/ganado.jpeg"
+      "title": "Cavecom-e prevé la formalización de 3 millones de emprendedores tras las reformas tributarias",
+      "link": "https://www.bancaynegocios.com/cavecom-e-preve-la-formalizacion-de-3-millones-de-emprendedores-tras-las-reformas-tributarias/",
+      "image": "https://www.bancaynegocios.com/wp-content/uploads/2020/09/EMPRENDER-INFORME.jpg"
     },
     {
       "source": "Infobae",
@@ -27,9 +27,9 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticia al Día",
-      "title": "Autoridades de San Francisco instan a cumplir decretos y ordenanzas enmarcados en el plan Venezuela Renace",
-      "link": "https://noticialdia.com/al-dia/autoridades-de-san-francisco-instan-a-cumplir-decretos-y-ordenanzas-enmarcados-en-el-plan-venezuela-renace/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/v-efe-21-1.webp?x19188"
+      "title": "Alcalde Di Martino impulsa incentivos fiscales: Sedemat alista descuentos en enero para contribuyentes",
+      "link": "https://noticialdia.com/al-dia/alcalde-di-martino-impulsa-incentivos-fiscales-sedemat-alista-descuentos-en-enero-para-contribuyentes/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/v-efe-24-1.webp?x19188"
     },
     {
       "source": "CNN en Español",
@@ -39,28 +39,28 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Edmundo González Urrutia cuestiona patrón de anuncios sobre indultos y silencios tras excarcelaciones",
-      "link": "https://noticiasvenevision.com/noticias/politica/edmundo-gonzalez-urrutia-cuestiona-patron-de-anuncios-sobre-indultos-y-silencios-tras-excarcelaciones",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/48515302-77159728-generated-thumbnail-25e968.jpg"
+      "title": "Delegación de la AN 2015 se reúne con expresos políticos y familiares de detenidos",
+      "link": "https://noticiasvenevision.com/noticias/politica/delegacion-de-la-an-2015-se-reune-con-expresos-politicos-y-familiares-de-detenidos",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/whatsapp-image-2026-12-19-at-3.52.26-pm-b06b59.jpeg"
     },
     {
       "source": "Noticiero Digital",
-      "title": "Venganza y traición: esclarecen crimen de oficial de la PNB enterrado en Cabudare",
-      "link": "https://noticierodigital.com/2026/12/venganza-y-traicion-esclarecen-crimen-de-oficial-de-la-pnb-enterrado-en-cabudare/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2025/07/Diseno-sin-titulo-1-3-627x376.jpg"
+      "title": "AN 2015 SE REUNIÓ CON EX PRESOS POLÍTICOS RECIENTEMENTE LIBERADOS",
+      "link": "https://noticierodigital.com/2026/12/an-2015-se-reunio-con-ex-presos-politicos-recientemente-liberados/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/IMG-20261219-WA0114-627x376.jpg"
     },
     {
       "source": "La Verdad",
-      "title": "Declaran culpable de fraude electrónico a soldado que apostó sobre la captura de Maduro",
-      "link": "https://laverdad.com/declaran-culpable-de-fraude-electronico-a-soldado-que-aposto-sobre-la-captura-de-maduro/",
-      "image": "https://laverdad.com/wp-content/uploads/2026/12/reuters_6b170548-1796670792.jpg"
+      "title": "Luigi Mangione es condenado a 35 años por el asesinato del CEO de UnitedHealthcare",
+      "link": "https://laverdad.com/luigi-mangione-es-condenado-a-35-anos-por-el-asesinato-del-ceo-de-unitedhealthcare/",
+      "image": "https://laverdad.com/wp-content/uploads/2026/12/c9305ea0abd1b519c2092849f96e1d9d2e141f19-scaled.jpg"
     },
     {
       "source": "Diario Versión Final",
-      "title": "Tribunal Supremo español readmite a trabajadora despedida por violencia de género",
-      "link": "https://diarioversionfinal.com/mundo/tribunal-supremo-espanol-readmite-a-trabajadora-despedida-por-violencia-de-genero/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/P2rXaeg1-image-750x430.jpg"
+      "title": "Oposición critica facultades extraordinarias del presidente De la Espriella",
+      "link": "https://diarioversionfinal.com/mundo/oposicion-critica-facultades-extraordinarias-del-presidente-de-la-espriella/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/n26860mb-image-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-19T19:32:22.313Z"
+  "lastUpdate": "2026-12-19T22:48:11.159Z"
 };
