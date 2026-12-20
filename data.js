@@ -27,9 +27,9 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticia al Día",
-      "title": "Alcalde Di Martino impulsa incentivos fiscales: Sedemat alista descuentos en enero para contribuyentes",
-      "link": "https://noticialdia.com/al-dia/alcalde-di-martino-impulsa-incentivos-fiscales-sedemat-alista-descuentos-en-enero-para-contribuyentes/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/v-efe-24-1.webp?x19188"
+      "title": "Gustavo Dudamel anuncia que pronto hará gaita con los niños de Gaiteros de Corazón",
+      "link": "https://noticialdia.com/al-dia/gustavo-dudamel-anuncia-que-pronto-hara-gaita-con-los-ninos-de-gaiteros-de-corazon/",
+      "image": null
     },
     {
       "source": "CNN en Español",
@@ -39,9 +39,9 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Delegación de la AN 2015 se reúne con expresos políticos y familiares de detenidos",
-      "link": "https://noticiasvenevision.com/noticias/politica/delegacion-de-la-an-2015-se-reune-con-expresos-politicos-y-familiares-de-detenidos",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/whatsapp-image-2026-12-19-at-3.52.26-pm-b06b59.jpeg"
+      "title": "Jueza de Nueva York ordena proteger información clasificada en el juicio contra Nicolás Maduro y Cilia Flores",
+      "link": "https://noticiasvenevision.com/noticias/politica/jueza-de-nueva-york-ordena-proteger-informacion-clasificada-en-el-juicio-contra-nicolas-maduro-y-cilia-flores",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/37658b338e9f6009918ed3caa613bdb6c3e1c5c7-fb83f6.jpg"
     },
     {
       "source": "Noticiero Digital",
@@ -62,5 +62,5 @@ window.DASHBOARD_DATA = {
       "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/n26860mb-image-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-19T22:48:11.159Z"
+  "lastUpdate": "2026-12-20T01:42:12.667Z"
 };
