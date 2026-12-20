@@ -15,9 +15,9 @@ window.DASHBOARD_DATA = {
   "news": [
     {
       "source": "Banca y Negocios",
-      "title": "Delcy Rodríguez selló alianza con la empresa GKSD Investment Holding: Impulsarán proyectos de inversión en diversas áreas",
-      "link": "https://www.bancaynegocios.com/delcy-rodriguez-sello-alianza-con-la-empresa-gksd-investment-holding-impulsaran-proyectos-de-inversion-en-diversas-areas/",
-      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/12/DelcyEmpresaItalianaSaludInfraestructura.jpg"
+      "title": "#Atentos: IVSS pagará este #21Dic pensión correspondiente a enero de 2027 y el segundo mes de aguinaldo",
+      "link": "https://www.bancaynegocios.com/atentos-ivss-pagara-este-21dic-pension-correspondiente-a-enero-de-2027-y-el-segundo-mes-de-aguinaldo/",
+      "image": "https://www.bancaynegocios.com/wp-content/uploads/2018/09/pensionados-e1694203223372.jpg"
     },
     {
       "source": "Infobae",
@@ -27,9 +27,9 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticia al Día",
-      "title": "Cooper Flagg se despide de los 19 años con una exhibición histórica de 48 puntos ante los Bulls",
-      "link": "https://noticialdia.com/deportes/cooper-flagg-se-despide-de-los-19-anos-con-una-exhibicion-historica-de-48-puntos-ante-los-bulls/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/20261220_094435_0000.webp?x19188"
+      "title": "Comisión Legislativa de 2015 se reúne con familiares de personas detenidas por motivos políticos",
+      "link": "https://noticialdia.com/?p=709189",
+      "image": null
     },
     {
       "source": "CNN en Español",
@@ -39,15 +39,15 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Jueza de Nueva York ordena proteger información clasificada en el juicio contra Nicolás Maduro y Cilia Flores",
-      "link": "https://noticiasvenevision.com/noticias/politica/jueza-de-nueva-york-ordena-proteger-informacion-clasificada-en-el-juicio-contra-nicolas-maduro-y-cilia-flores",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/37658b338e9f6009918ed3caa613bdb6c3e1c5c7-fb83f6.jpg"
+      "title": "Diputado Luis Florido anuncia cierre del comité y próxima entrega de lista al Poder Ciudadano",
+      "link": "https://noticiasvenevision.com/noticias/politica/diputado-luis-florido-anuncia-cierre-del-comite-y-proxima-entrega-de-lista-al-poder-ciudadano",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/luis-florido-3712-dcab2a-53b6ad.jpg"
     },
     {
       "source": "Noticiero Digital",
-      "title": "TRAS DOBLETE SÍSMICO: GOBIERNO PLANEA CONSTRUIR 2.000 VIVIENDAS CON APOYO DE LA ITALIANA GKSD",
-      "link": "https://noticierodigital.com/2026/12/tras-doblete-sismico-gobierno-planea-construir-2-000-viviendas-con-apoyo-de-la-italiana-gksd/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/delcyROdriguez-20dic-627x376.jpg"
+      "title": "PERKINS ROCHA: «TENGO ESPERANZA DE QUE AMANECEREMOS EL 2027 CON UN NUEVO TSJ»",
+      "link": "https://noticierodigital.com/2026/12/perkins-rocha-tengo-esperanza-de-que-amaneceremos-el-2027-con-un-nuevo-tsj/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2021/10/perkins-rocha-foto-archivo-19oct2021.jpg"
     },
     {
       "source": "La Verdad",
@@ -57,10 +57,10 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Diario Versión Final",
-      "title": "Vicepresidente Vance enfrenta protestas en evento de jóvenes conservadores",
-      "link": "https://diarioversionfinal.com/mundo/vicepresidente-vance-enfrenta-protestas-en-evento-de-jovenes-conservadores/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/7DfE2HSf-image-750x430.jpg"
+      "title": "Rubio advierte a Maduro: \"No puedes convertirte en un capo de la droga y salirte con la tuya\"",
+      "link": "https://diarioversionfinal.com/mundo/rubio-advierte-a-maduro-no-puedes-convertirte-en-un-capo-de-la-droga-y-salirte-con-la-tuya/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/09/images-13-678x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-20T14:06:30.946Z"
+  "lastUpdate": "2026-12-20T19:05:22.857Z"
 };
