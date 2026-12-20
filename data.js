@@ -27,9 +27,9 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticia al Día",
-      "title": "Comisión Legislativa de 2015 se reúne con familiares de personas detenidas por motivos políticos",
-      "link": "https://noticialdia.com/?p=709189",
-      "image": null
+      "title": "Real Madrid venció al Deportivo de La Coruña con doblete de Mbappé y sigue firme como escolta en LaLiga",
+      "link": "https://noticialdia.com/al-dia/real-madrid-vencio-al-deportivo-de-la-coruna-con-doblete-de-mbappe-y-sigue-firme-como-escolta-en-laliga/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/20261220_184831_0000.webp?x19188"
     },
     {
       "source": "CNN en Español",
@@ -45,9 +45,9 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticiero Digital",
-      "title": "PERKINS ROCHA: «TENGO ESPERANZA DE QUE AMANECEREMOS EL 2027 CON UN NUEVO TSJ»",
-      "link": "https://noticierodigital.com/2026/12/perkins-rocha-tengo-esperanza-de-que-amaneceremos-el-2027-con-un-nuevo-tsj/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2021/10/perkins-rocha-foto-archivo-19oct2021.jpg"
+      "title": "OCHO MUERTOS Y SIETE HERIDOS DEJA NUEVO ATAQUE EN COLOMBIA",
+      "link": "https://noticierodigital.com/2026/12/ocho-muertos-y-siete-heridos-deja-nuevo-ataque-en-colombia/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/80222622_803-575x376.webp"
     },
     {
       "source": "La Verdad",
@@ -62,5 +62,5 @@ window.DASHBOARD_DATA = {
       "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/09/images-13-678x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-20T19:05:22.857Z"
+  "lastUpdate": "2026-12-20T23:05:57.424Z"
 };
