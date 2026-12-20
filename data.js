@@ -6,7 +6,7 @@ window.DASHBOARD_DATA = {
       "fechaValor": "Lunes, 21 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1098,00"
+      "usdt": "1100,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -21,15 +21,15 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Infobae",
-      "title": "Un juez federal de Miami le reconoció inmunidad soberana a Delcy Rodríguez",
-      "link": "https://www.infobae.com/estados-unidos/2026/12/19/un-juez-federal-de-miami-le-reconocio-inmunidad-soberana-a-delcy-rodriguez-mientras-maduro-la-reclama-engrilletado-en-nueva-york/",
-      "image": "https://www.infobae.com/resizer/v2/SXFJBLCMFRCHPNPDNEBQJDCGZU.jpg?auth=d41c9c84f04e4664c57d6191c8a6561e6ccbe61300319fc4ee1ecea6f3567c7b&smart=true&width=350&height=197&quality=85"
+      "title": "Una ONG venezolana registró que una familia necesitó más de 700 dólares para acceder a la canasta alimentaria",
+      "link": "https://www.infobae.com/venezuela/2026/12/20/una-ong-venezolana-registro-que-una-familia-necesito-766-dolares-para-acceder-a-la-canasta-alimentaria/",
+      "image": "https://www.infobae.com/resizer/v2/NXWPIBNBFJFRHEZ6YVFUONA3DQ.JPG?auth=fa3333a636b3a80e9801f100b3eaaca451257dfc495d00ddf22f89e4776296ea&smart=true&width=350&height=197&quality=85"
     },
     {
       "source": "Noticia al Día",
-      "title": "Gustavo Dudamel anuncia que pronto hará gaita con los niños de Gaiteros de Corazón",
-      "link": "https://noticialdia.com/al-dia/gustavo-dudamel-anuncia-que-pronto-hara-gaita-con-los-ninos-de-gaiteros-de-corazon/",
-      "image": null
+      "title": "Cardenales derrotó a Leones y selló su undécima clasificación consecutiva al Round Robin",
+      "link": "https://noticialdia.com/deportes/cardenales-derroto-a-leones-y-sello-su-undecima-clasificacion-consecutiva-al-round-robin/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/Diseno-sin-titulo_20261220_020202_0000.webp?x19188"
     },
     {
       "source": "CNN en Español",
@@ -57,10 +57,10 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Diario Versión Final",
-      "title": "Oposición critica facultades extraordinarias del presidente De la Espriella",
-      "link": "https://diarioversionfinal.com/mundo/oposicion-critica-facultades-extraordinarias-del-presidente-de-la-espriella/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/n26860mb-image-750x430.jpg"
+      "title": "Gustavo Petro critica aumento de la tasa de interés por el Banco de la República",
+      "link": "https://diarioversionfinal.com/mundo/gustavo-petro-critica-aumento-de-la-tasa-de-interes-por-el-banco-de-la-republica/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/E0qYiD5G-image-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-20T01:42:12.667Z"
+  "lastUpdate": "2026-12-20T07:39:34.651Z"
 };
