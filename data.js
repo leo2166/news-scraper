@@ -6,7 +6,7 @@ window.DASHBOARD_DATA = {
       "fechaValor": "Martes, 22 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1088,00"
+      "usdt": "1080,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -15,9 +15,9 @@ window.DASHBOARD_DATA = {
   "news": [
     {
       "source": "Banca y Negocios",
-      "title": "Pagan el \"Ingreso Integral\" de diciembre a pensionados: aumentó 4,33% en bolívares",
-      "link": "https://www.bancaynegocios.com/pagan-el-ingreso-integral-de-diciembre-a-pensionados-aumento-4punto33-porciento-en-bolivares/",
-      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/03/bolivares-dolares.webp"
+      "title": "Asamblea Nacional aprueba por unanimidad paquete de reformas tributarias",
+      "link": "https://www.bancaynegocios.com/asamblea-nacional-aprueba-por-unanimidad-paquete-de-reformas-tributarias/",
+      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-5.25.08-PM.jpeg"
     },
     {
       "source": "Infobae",
@@ -27,9 +27,9 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticia al Día",
-      "title": "Gobernador Luis Caldera reinaugura el Pdval Tipo 1 Fuerte Marapara atender a más de 18 mil 500 familias en el municipio Mara",
-      "link": "https://noticialdia.com/zulia/gobernador-luis-caldera-reinaugura-el-pdval-tipo-1-fuerte-marapara-atender-a-mas-de-18-mil-500-familias-en-el-municipio-mara/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/plantilla-erne-2026-12-21T171201.428.webp?x19188"
+      "title": "AN sancionó reforma del Código Orgánico Tributario y la remite al Ejecutivo para su promulgación",
+      "link": "https://noticialdia.com/al-dia/an-sanciono-reforma-del-codigo-organico-tributario-y-la-remite-al-ejecutivo-para-su-promulgacion/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/v-efe-95.webp?x19188"
     },
     {
       "source": "CNN en Español",
@@ -39,9 +39,9 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Defensoría del Pueblo pidió en la ONU unir esfuerzos estatales por refugiados y retornados",
-      "link": "https://noticiasvenevision.com/noticias/politica/defensoria-del-pueblo-pidio-en-la-onu-unir-esfuerzos-estatales-por-refugiados-y-retornados",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/egl---acnur-11de92.JPG"
+      "title": "Dinorah Figuera se refiere a las elecciones en Venezuela  y al nuevo TSJ",
+      "link": "https://noticiasvenevision.com/noticias/politica/dinorah-figuera-se-refiere-a-las-elecciones-en-venezuela-y-al-nuevo-tsj",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/plantillas-post-ori-23-034cd0.png"
     },
     {
       "source": "Noticiero Digital",
@@ -57,10 +57,10 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Diario Versión Final",
-      "title": "Programa 3 Para Todos llega al streaming chileno con Braulio Jatar, Víctor Higuera y Raúl Semprún",
-      "link": "https://diarioversionfinal.com/mundo/programa-3-para-todos-llega-al-streaming-chileno-con-braulio-jatar-victor-higuera-y-raul-semprun/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/Raul-Jatar-Higuera-21-12-2026-750x430.jpeg"
+      "title": "Coalición por Venezuela pide en Ginebra que cualquier retorno de venezolanos sea voluntario y con garantías",
+      "link": "https://diarioversionfinal.com/mundo/coalicion-por-venezuela-pide-en-ginebra-que-cualquier-retorno-de-venezolanos-sea-voluntario-y-con-garantias/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/Coalicioin-por-Venezuela--750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-21T21:28:35.146Z"
+  "lastUpdate": "2026-12-22T03:01:51.883Z"
 };
