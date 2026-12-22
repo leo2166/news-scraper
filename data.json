@@ -1,9 +1,9 @@
 {
   "rates": {
     "bcv": {
-      "usd": "948,46",
-      "eur": "1015,21",
-      "fechaValor": "Martes, 22 Diciembre 2026"
+      "usd": "948,97",
+      "eur": "1015,76",
+      "fechaValor": "Miércoles, 23 Diciembre 2026"
     },
     "binance": {
       "usdt": "1087,00"
@@ -21,15 +21,15 @@
     },
     {
       "source": "Infobae",
-      "title": "Opacidad, abandono y promesas rotas: un informe analizó la el Gobierno a 6 meses del doble terremoto en Venezuela",
+      "title": "Opacidad, abandono y promesas rotas: un informe analizó la repuesta del Gobierno a 6 meses del doble terremoto en Venezuela",
       "link": "https://www.infobae.com/venezuela/2026/12/22/opacidad-abandono-y-promesas-rotas-un-informe-analizo-la-el-gobierno-a-6-meses-del-doble-terremoto-en-venezuela/",
       "image": "https://www.infobae.com/resizer/v2/QO5GQWVH5BF3POKTQJAQPSVHBM.jpg?auth=28fd34f02b4315492f500ea31aeb909ee61fb5d9f91a7163489f173160632572&smart=true&width=350&height=197&quality=85"
     },
     {
       "source": "Noticia al Día",
-      "title": "¡A gozar en el Pozón del Saladillo!: Se estima que ocho mil personas asistan a su rumba decembrina el 24-D",
-      "link": "https://noticialdia.com/al-dia/a-gozar-en-el-pozon-del-saladillo-se-estima-que-ocho-mil-personas-asistan-a-su-rumba-decembrina-el-24-d/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/Diseno-sin-titulo-2026-12-22T141310.983.webp?x19188"
+      "title": "Entre lágrimas: así reaccionaron las hijas de Maradona al fallo condenatorio",
+      "link": "https://noticialdia.com/al-dia/entre-lagrimas-asi-reaccionaron-las-hijas-de-maradona-al-fallo-condenatorio/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/Diseno-sin-titulo_20261222_173349_0000.webp?x19188"
     },
     {
       "source": "CNN en Español",
@@ -39,9 +39,9 @@
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Foro Penal registra 1562 presos políticos liberados en 2026",
-      "link": "https://noticiasvenevision.com/noticias/politica/foro-penal-registra-1562-presos-politicos-liberados-en-2026",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/a37976991e099a63d7e576f7602fbd19499feb99-860x574-1-730x524-2c5388.jpg"
+      "title": "Relatora de la ONU insta a publicar los listados de las personas elegidas para el TSJ",
+      "link": "https://noticiasvenevision.com/noticias/politica/relatora-de-la-onu-insta-a-publicar-los-listados-de-las-personas-elegidas-para-el-tsj",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/margaret-satterthwaite-onu-08fd79.jpg"
     },
     {
       "source": "Noticiero Digital",
@@ -51,16 +51,16 @@
     },
     {
       "source": "La Verdad",
-      "title": "Colombia deporta a 80 venezolanos “por comportamientos contrarios a la seguridad y la convivencia ciudadana”",
-      "link": "https://laverdad.com/colombia-deporta-a-80-venezolanos-por-comportamientos-contrarios-a-la-seguridad-y-la-convivencia-ciudadana/",
-      "image": "https://laverdad.com/wp-content/uploads/2026/12/venezolanos-deportados.jpg"
+      "title": "Ejército estadounidense realiza ejercicios militares cerca de Cuba",
+      "link": "https://laverdad.com/ejercito-estadounidense-realiza-ejercicios-militares-cerca-de-cuba/",
+      "image": "https://laverdad.com/wp-content/uploads/2026/12/EE.UU_.-realiza-ejercicios-militares-cerca-de-Cuba-en-medio-de-la-tension-bilateral.jpg"
     },
     {
       "source": "Diario Versión Final",
-      "title": "Equipo médico de Maradona recibe condenas de hasta 10 años por homicidio",
-      "link": "https://diarioversionfinal.com/mundo/equipo-medico-de-maradona-recibe-condenas-de-hasta-10-anos-por-homicidio/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/SVmxNl57-image-750x430.jpg"
+      "title": "Ucrania sacude a Putin y vuelve a atacar el estratégico puente de Crimea",
+      "link": "https://diarioversionfinal.com/mundo/ucrania-sacude-a-putin-y-vuelve-a-atacar-el-estrategico-puente-de-crimea/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/Puente-Crimea-22-12-2026-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-22T18:49:02.308Z"
+  "lastUpdate": "2026-12-22T23:40:31.246Z"
 }
