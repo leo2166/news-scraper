@@ -6,7 +6,7 @@ window.DASHBOARD_DATA = {
       "fechaValor": "Miércoles, 23 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1084,00"
+      "usdt": "1075,54"
     },
     "kontigo": {
       "usd": "N/A"
@@ -21,15 +21,15 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Infobae",
-      "title": "Opacidad, abandono y promesas rotas: un informe analizó la repuesta del Gobierno a 6 meses del doble terremoto en Venezuela",
-      "link": "https://www.infobae.com/venezuela/2026/12/22/opacidad-abandono-y-promesas-rotas-un-informe-analizo-la-el-gobierno-a-6-meses-del-doble-terremoto-en-venezuela/",
-      "image": "https://www.infobae.com/resizer/v2/QO5GQWVH5BF3POKTQJAQPSVHBM.jpg?auth=28fd34f02b4315492f500ea31aeb909ee61fb5d9f91a7163489f173160632572&smart=true&width=350&height=197&quality=85"
+      "title": "191 militares fueron indultados en Venezuela, dos de ellos murieron bajo custodia",
+      "link": "https://www.infobae.com/venezuela/2026/12/23/191-militares-fueron-indultados-en-venezuela-dos-de-ellos-murieron-bajo-custodia/",
+      "image": "https://www.infobae.com/resizer/v2/XKIWBG3CF5CNXPY5TYXR3D7HKM.jpg?auth=dbaec8e43104dc6841af8623212a19e340b6a9b090d69be7856aa100e258823f&smart=true&width=350&height=197&quality=85"
     },
     {
       "source": "Noticia al Día",
       "title": "¡Escoba rapaz en Valencia! Águilas del Zulia aplasta a Navegantes del Magallanes y suma siete triunfos al hilo",
-      "link": "https://noticialdia.com/?p=710191",
-      "image": null
+      "link": "https://noticialdia.com/principal/escoba-rapaz-en-valencia-aguilas-del-zulia-aplasta-a-navegantes-del-magallanes-y-suma-siete-triunfos-al-hilo/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/Diseno-sin-titulo_20261222_234539_0000.webp?x19188"
     },
     {
       "source": "CNN en Español",
@@ -62,5 +62,5 @@ window.DASHBOARD_DATA = {
       "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/DNbmzzQm-image-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-23T04:57:55.427Z"
+  "lastUpdate": "2026-12-23T12:05:02.158Z"
 };
