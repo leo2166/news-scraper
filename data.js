@@ -1,12 +1,12 @@
 window.DASHBOARD_DATA = {
   "rates": {
     "bcv": {
-      "usd": "948,97",
-      "eur": "1015,76",
-      "fechaValor": "Miércoles, 23 Diciembre 2026"
+      "usd": "949,22",
+      "eur": "1012,83",
+      "fechaValor": "Lunes, 28 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1073,54"
+      "usdt": "1075,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -27,9 +27,9 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticia al Día",
-      "title": "INTT reporta ataque cibernético en su plataforma, pero garantiza la seguridad de los datos",
-      "link": "https://noticialdia.com/al-dia/intt-reporta-ataque-cibernetico-en-su-plataforma-pero-garantiza-la-seguridad-de-los-datos/",
-      "image": null
+      "title": "Largas colas de vehículos se registran en estaciones de servicio de Maracaibo en la víspera de Nochebuena",
+      "link": "https://noticialdia.com/al-dia/largas-colas-de-vehiculos-se-registran-en-estaciones-de-servicio-de-maracaibo-en-la-vispera-de-nochebuena/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/Diseno-sin-titulo_20261223_193747_0000.webp?x19188"
     },
     {
       "source": "CNN en Español",
@@ -45,15 +45,15 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticiero Digital",
-      "title": "IMPSA PROYECTA INCORPORAR 2.640 MEGAVATIOS AL SISTEMA ELÉCTRICO VENEZOLANO",
-      "link": "https://noticierodigital.com/2026/12/impsa-proyecta-incorporar-2-640-megavatios-al-sistema-electrico-venezolano/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/Jorge-Salcedo-presidente-de-IMPSA-627x376.jpg"
+      "title": "FEDENAGA CONDICIONÓ EL ABASTECIMIENTO DE CARNE Y LECHE A MEDIDAS URGENTES ANTE EL NIÑO",
+      "link": "https://noticierodigital.com/2026/12/fedenaga-advirtio-sobre-los-efectos-de-el-nino-en-la-produccion-ganadera-venezolana-durante-2027/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/fedenaga-jose-labrador-627x376.jpg"
     },
     {
       "source": "La Verdad",
-      "title": "Liberan al repartidor venezolano baleado por agente de ICE en Texas",
-      "link": "https://laverdad.com/liberan-al-repartidor-venezolano-baleado-por-agente-de-ice-en-texas/",
-      "image": "https://laverdad.com/wp-content/uploads/2026/12/Wilber-Graces-disparo-agente-ICE-1.jpg"
+      "title": "OEA pide liberar todos los presos políticos en Venezuela, Cuba y Nicaragua por Navidad",
+      "link": "https://laverdad.com/oea-pide-liberar-todos-los-presos-politicos-en-venezuela-cuba-y-nicaragua-por-navidad/",
+      "image": "https://laverdad.com/wp-content/uploads/2026/12/presos-politicos-2.jpg"
     },
     {
       "source": "Diario Versión Final",
@@ -62,5 +62,5 @@ window.DASHBOARD_DATA = {
       "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/Estrecho-Ormuz-23-12-2026.avif"
     }
   ],
-  "lastUpdate": "2026-12-23T19:28:11.333Z"
+  "lastUpdate": "2026-12-23T23:58:12.557Z"
 };
