@@ -27,9 +27,9 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticia al Día",
-      "title": "Templos católicos de Maracaibo celebrarán misas de Nochebuena entre las 5:00 p. m. y las 8:00 p. m.",
-      "link": "https://noticialdia.com/cultura/templos-catolicos-de-maracaibo-celebraran-misas-de-nochebuena-entre-las-500-p-m-y-las-800-p-m/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/plantilla-erne-2026-12-24T153942.946.webp?x19188"
+      "title": "Multitudinario reencuentro zuliano desborda El Pozón del Saladillo en vísperas de Nochebuena",
+      "link": "https://noticialdia.com/principal/multitudinario-reencuentro-zuliano-desborda-el-pozon-del-saladillo-en-visperas-de-nochebuena/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/a8aa98e6-aa98-48fe-87c9-eec2d4a4e911.webp?x19188"
     },
     {
       "source": "CNN en Español",
@@ -39,9 +39,9 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Delcy Rodríguez entrega más de 8.900 viviendas a familias afectadas por el doble terremoto",
-      "link": "https://noticiasvenevision.com/noticias/politica/delcy-rodriguez-entrega-mas-de-8900-viviendas-a-familias-afectadas-por-el-doble-terremoto",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/img_1444-scaled-25bc3b.jpg"
+      "title": "Presidenta (E) Delcy Rodríguez emite llamado de prevención vial durante las festividades decembrinas",
+      "link": "https://noticiasvenevision.com/noticias/politica/presidenta-e-delcy-rodriguez-emite-llamado-de-prevencion-vial-durante-las-festividades-decembrinas",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/images-5128cf.jpg"
     },
     {
       "source": "Noticiero Digital",
@@ -62,5 +62,5 @@ window.DASHBOARD_DATA = {
       "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/WFtwb6r7-image-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-24T19:47:38.924Z"
+  "lastUpdate": "2026-12-24T23:55:54.617Z"
 };
