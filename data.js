@@ -6,7 +6,7 @@ window.DASHBOARD_DATA = {
       "fechaValor": "Lunes, 28 Diciembre 2026"
     },
     "binance": {
-      "usdt": "945,28"
+      "usdt": "1070,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -21,15 +21,15 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Infobae",
-      "title": "A seis meses de los terremotos en Venezuela, familias siguen buscando a 65 niños desaparecidos",
-      "link": "https://www.infobae.com/venezuela/2026/12/23/a-seis-meses-de-los-terremotos-en-venezuela-familias-siguen-buscando-a-65-ninos-desaparecidos/",
-      "image": "https://www.infobae.com/resizer/v2/HCCJISKGENAV5N7OOXY3YPQLFA.jpg?auth=4dd34de3de057117f636456d546d81a5139dafcc36515b3db616ee076d052c86&smart=true&width=350&height=197&quality=85"
+      "title": "Venezuela: un estudio estimó que casi 35 mil personas murieron en La Guaira por los dos terremotos",
+      "link": "https://www.infobae.com/venezuela/2026/12/24/venezuela-un-estudio-estimo-que-casi-35-mil-personas-murieron-en-la-guaira-por-los-dos-terremotos/",
+      "image": "https://www.infobae.com/resizer/v2/F7NWYPK4Q5D6RJAJ3QRE65RK3Q.jpg?auth=22e8583dceabed902c7fbd97cd300a343f0c4d2128fd037715ac8a4df59911d9&smart=true&width=350&height=197&quality=85"
     },
     {
       "source": "Noticia al Día",
-      "title": "¡Todo listo para la Nochebuena! Maracaibo y toda Venezuela se visten de luz, gaita y tradición",
-      "link": "https://noticialdia.com/principal/todo-listo-para-la-nochebuena-maracaibo-y-toda-venezuela-se-visten-de-luz-gaita-y-tradicion/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/plantilla-erne-2026-12-24T090704.025.webp?x19188"
+      "title": "Templos católicos de Maracaibo celebrarán misas de Nochebuena entre las 5:00 p. m. y las 8:00 p. m.",
+      "link": "https://noticialdia.com/cultura/templos-catolicos-de-maracaibo-celebraran-misas-de-nochebuena-entre-las-500-p-m-y-las-800-p-m/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/plantilla-erne-2026-12-24T153942.946.webp?x19188"
     },
     {
       "source": "CNN en Español",
@@ -39,15 +39,15 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Delsa Solórzano exige a las autoridades informar sobre acciones tras órdenes de la CPI contra Granko Arteaga y Hernández Dala",
-      "link": "https://noticiasvenevision.com/noticias/politica/delsa-solorzano-exige-respuestas-sobre-el-caso-granko-arteaga-y-hernandez-dala",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/images-1-adeedd.jpg"
+      "title": "Delcy Rodríguez entrega más de 8.900 viviendas a familias afectadas por el doble terremoto",
+      "link": "https://noticiasvenevision.com/noticias/politica/delcy-rodriguez-entrega-mas-de-8900-viviendas-a-familias-afectadas-por-el-doble-terremoto",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/img_1444-scaled-25bc3b.jpg"
     },
     {
       "source": "Noticiero Digital",
-      "title": "FEDENAGA CONDICIONÓ EL ABASTECIMIENTO DE CARNE Y LECHE A MEDIDAS URGENTES ANTE EL NIÑO",
-      "link": "https://noticierodigital.com/2026/12/fedenaga-advirtio-sobre-los-efectos-de-el-nino-en-la-produccion-ganadera-venezolana-durante-2027/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/fedenaga-jose-labrador-627x376.jpg"
+      "title": "JOHN BARRETT RATIFICÓ LA APUESTA DE EE. UU. POR EL PLAN DE TRES FASES PARA VENEZUELA",
+      "link": "https://noticierodigital.com/2026/12/john-barrett-ratifico-la-apuesta-de-ee-uu-por-el-plan-de-tres-fases-para-venezuela/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/john-barrett-eeuu-venezuela-627x376.jpg"
     },
     {
       "source": "La Verdad",
@@ -57,10 +57,10 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Diario Versión Final",
-      "title": "Rusia advierte a EE. UU. sobre el bloqueo a Cuba",
-      "link": "https://diarioversionfinal.com/mundo/rusia-advierte-a-ee-uu-sobre-el-bloqueo-a-cuba/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/8wEZkwxN-image-750x430.jpg"
+      "title": "Trump minimiza posibilidad de intervención militar en Cuba",
+      "link": "https://diarioversionfinal.com/mundo/trump-minimiza-posibilidad-de-intervencion-militar-en-cuba/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/WFtwb6r7-image-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-24T13:20:08.852Z"
+  "lastUpdate": "2026-12-24T19:47:38.924Z"
 };
