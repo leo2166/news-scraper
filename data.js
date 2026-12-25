@@ -15,21 +15,21 @@ window.DASHBOARD_DATA = {
   "news": [
     {
       "source": "Banca y Negocios",
-      "title": "Aumentó más de 6% en bolívares: Pagan \"Bono de Corresponsabilidad y Formación\" de diciembre a docentes (+detalles)",
-      "link": "https://www.bancaynegocios.com/aumento-mas-de-6-porciento-en-bolivares-pagan-bono-de-corresponsabilidad-y-formacion-de-diciembre-a-docentes-detalles/",
-      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/03/bolivares-dolares.webp"
+      "title": "Delcy Rodríguez proyecta duplicar la economía en cinco años durante su mensaje de Navidad",
+      "link": "https://www.bancaynegocios.com/delcy-rodriguez-proyecta-duplicar-la-economia-en-cinco-anos-durante-su-mensaje-de-navidad/",
+      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-25-at-11.18.09-AM.jpeg"
     },
     {
       "source": "Infobae",
-      "title": "Estados Unidos llamó a fortalecer la relación con Venezuela en 2027 y avanzar con plan de tres fases para el país",
-      "link": "https://www.infobae.com/estados-unidos/2026/12/25/estados-unidos-llamo-a-fortalecer-la-relacion-con-venezuela-en-2027-y-avanzar-con-plan-de-tres-fases-para-el-pais/",
-      "image": "https://www.infobae.com/resizer/v2/5FSC6XASXBEG5MQKTSXQ3BQP5M.jpg?auth=5864c8d81dd3b772925a0e60166f1b9b7392d562879c9d09c5ba55b432a19eef&smart=true&width=350&height=197&quality=85"
+      "title": "El general que advirtió sobre el militarismo en la Fuerza Armada y propone refundar la doctrina de la institución",
+      "link": "https://www.infobae.com/venezuela/2026/12/25/el-general-que-advirtio-sobre-el-militarismo-en-la-fuerza-armada-y-propone-refundar-la-doctrina-de-la-institucion/",
+      "image": "https://www.infobae.com/resizer/v2/AIMWN4DMMVGENJ3FI4R5EGGT6E.JPG?auth=286bc043957c320f5db6ec702adad32c5eb9292fa357d2ae1c0dc3352d5be11a&smart=true&width=350&height=197&quality=85"
     },
     {
       "source": "Noticia al Día",
-      "title": "Desprendimiento de un conductor en la subestación Cuatricentenario dejó sin luz a la Costa Occidental del Lago y Corpoelec ejecuta maniobras para restablecer el servicio",
-      "link": "https://noticialdia.com/al-dia/desprendimiento-de-un-conductor-en-la-subestacion-cuatricentenario-dejo-sin-luz-a-la-costa-occidental-del-lago-y-corpoelec-ejecuta-maniobras-para-restablecer-el-servicio/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/IMG_7606.webp?x19188"
+      "title": "Fundación Regala una Sonrisa lleva alegría, salud y atención a más de 300 niños de Villa Luna con «Cambia Platos por Sonrisas 2026»",
+      "link": "https://noticialdia.com/al-dia/fundacion-regala-una-sonrisa-lleva-alegria-salud-y-atencion-a-mas-de-300-ninos-de-villa-luna-con-cambia-platos-por-sonrisas-2026/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/v-efe-66-4.webp?x19188"
     },
     {
       "source": "CNN en Español",
@@ -45,9 +45,9 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticiero Digital",
-      "title": "JOHN BARRETT RATIFICÓ LA APUESTA DE EE. UU. POR EL PLAN DE TRES FASES PARA VENEZUELA",
-      "link": "https://noticierodigital.com/2026/12/john-barrett-ratifico-la-apuesta-de-ee-uu-por-el-plan-de-tres-fases-para-venezuela/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/john-barrett-eeuu-venezuela-627x376.jpg"
+      "title": "SECTOR JUGUETERO VENEZOLANO PROYECTA DUPLICAR SU RITMO DE CRECIMIENTO EN 2027",
+      "link": "https://noticierodigital.com/2026/12/sector-juguetero-venezolano-proyecta-duplicar-su-ritmo-de-crecimiento-en-2027/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/tiendas-juguetes-venezuela-627x376.jpg"
     },
     {
       "source": "La Verdad",
@@ -57,10 +57,10 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Diario Versión Final",
-      "title": "Trump minimiza posibilidad de intervención militar en Cuba",
-      "link": "https://diarioversionfinal.com/mundo/trump-minimiza-posibilidad-de-intervencion-militar-en-cuba/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/WFtwb6r7-image-750x430.jpg"
+      "title": "El Papa León XIV advierte en Navidad sobre los riesgos de la inteligencia artificial",
+      "link": "https://diarioversionfinal.com/mundo/el-papa-leon-xiv-advierte-en-navidad-sobre-los-riesgos-de-la-inteligencia-artificial/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/Xqd4aKBt-image-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-25T11:57:50.414Z"
+  "lastUpdate": "2026-12-25T18:34:03.640Z"
 };
