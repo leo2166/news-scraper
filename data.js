@@ -21,15 +21,15 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Infobae",
-      "title": "Venezuela: un estudio estimó que casi 35 mil personas murieron en La Guaira por los dos terremotos",
-      "link": "https://www.infobae.com/venezuela/2026/12/24/venezuela-un-estudio-estimo-que-casi-35-mil-personas-murieron-en-la-guaira-por-los-dos-terremotos/",
-      "image": "https://www.infobae.com/resizer/v2/F7NWYPK4Q5D6RJAJ3QRE65RK3Q.jpg?auth=22e8583dceabed902c7fbd97cd300a343f0c4d2128fd037715ac8a4df59911d9&smart=true&width=350&height=197&quality=85"
+      "title": "Venezuela vivió una Nochebuena en medio de un apagón masivo y protestas por el colapso del sistema eléctrico",
+      "link": "https://www.infobae.com/venezuela/2026/12/25/venezuela-vivio-una-nochebuena-en-medio-de-un-apagon-masivo-y-protestas-por-el-colapso-del-sistema-electrico/",
+      "image": "https://www.infobae.com/resizer/v2/WX74SX67WZE5VGHB7EUUZCLMEM.jpg?auth=741f79eb609fa668f1efebc626b1fafae31b316f786f76d4dfdbf0bf49ec4da9&smart=true&width=350&height=197&quality=85"
     },
     {
       "source": "Noticia al Día",
-      "title": "Multitudinario reencuentro zuliano desborda El Pozón del Saladillo en vísperas de Nochebuena",
-      "link": "https://noticialdia.com/principal/multitudinario-reencuentro-zuliano-desborda-el-pozon-del-saladillo-en-visperas-de-nochebuena/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/a8aa98e6-aa98-48fe-87c9-eec2d4a4e911.webp?x19188"
+      "title": "Desprendimiento de un conductor en la subestación Cuatricentenario dejó sin luz a la Costa Occidental del Lago y Corpoelec ejecuta maniobras para restablecer el servicio",
+      "link": "https://noticialdia.com/al-dia/desprendimiento-de-un-conductor-en-la-subestacion-cuatricentenario-dejo-sin-luz-a-la-costa-occidental-del-lago-y-corpoelec-ejecuta-maniobras-para-restablecer-el-servicio/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/IMG_7606.webp?x19188"
     },
     {
       "source": "CNN en Español",
@@ -39,9 +39,9 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Presidenta (E) Delcy Rodríguez emite llamado de prevención vial durante las festividades decembrinas",
-      "link": "https://noticiasvenevision.com/noticias/politica/presidenta-e-delcy-rodriguez-emite-llamado-de-prevencion-vial-durante-las-festividades-decembrinas",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/images-5128cf.jpg"
+      "title": "Presidenta (E) Delcy Rodríguez afirma que la economía venezolana está en expansión y proyecta duplicar su tamaño en cinco años",
+      "link": "https://noticiasvenevision.com/noticias/politica/presidenta-e-delcy-rodriguez-afirma-que-la-economia-venezolana-esta-en-expansion-y-proyecta-duplicar-su-tamano-en-cinco-anos",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/delcy-mensaje-navideno-f3c2c9.webp"
     },
     {
       "source": "Noticiero Digital",
@@ -62,5 +62,5 @@ window.DASHBOARD_DATA = {
       "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/WFtwb6r7-image-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-24T23:55:54.617Z"
+  "lastUpdate": "2026-12-25T04:54:16.796Z"
 };
