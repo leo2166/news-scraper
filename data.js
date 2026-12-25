@@ -27,9 +27,9 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticia al Día",
-      "title": "Fundación Regala una Sonrisa lleva alegría, salud y atención a más de 300 niños de Villa Luna con «Cambia Platos por Sonrisas 2026»",
-      "link": "https://noticialdia.com/al-dia/fundacion-regala-una-sonrisa-lleva-alegria-salud-y-atencion-a-mas-de-300-ninos-de-villa-luna-con-cambia-platos-por-sonrisas-2026/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/v-efe-66-4.webp?x19188"
+      "title": "Diciembre moviliza a los venezolanos por todo el país, solo desde Maracaibo se han trasladado 870 mil viajeros en lo que va de mes",
+      "link": "https://noticialdia.com/nacionales/diciembre-moviliza-a-los-venezolanos-por-todo-el-pais-solo-desde-maracaibo-se-han-trasladado-870-mil-viajeros-en-lo-que-va-de-mes/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/Diseno-sin-titulo-2026-12-25T164850.515.webp?x19188"
     },
     {
       "source": "CNN en Español",
@@ -39,9 +39,9 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Presidenta (E) Delcy Rodríguez afirma que la economía venezolana está en expansión y proyecta duplicar su tamaño en cinco años",
-      "link": "https://noticiasvenevision.com/noticias/politica/presidenta-e-delcy-rodriguez-afirma-que-la-economia-venezolana-esta-en-expansion-y-proyecta-duplicar-su-tamano-en-cinco-anos",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/delcy-mensaje-navideno-f3c2c9.webp"
+      "title": "Edmundo González aboga por una Venezuela en libertad en su mensaje navideño",
+      "link": "https://noticiasvenevision.com/noticias/politica/edmundo-gonzalez-aboga-por-una-venezuela-en-libertad-en-su-mensaje-navideno",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/hauwhgpwoaa-zul-d73516.jpg"
     },
     {
       "source": "Noticiero Digital",
@@ -57,10 +57,10 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Diario Versión Final",
-      "title": "El Papa León XIV advierte en Navidad sobre los riesgos de la inteligencia artificial",
-      "link": "https://diarioversionfinal.com/mundo/el-papa-leon-xiv-advierte-en-navidad-sobre-los-riesgos-de-la-inteligencia-artificial/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/Xqd4aKBt-image-750x430.jpg"
+      "title": "Primer ministro israelí convoca Consejo de Seguridad Nacional ante violencia",
+      "link": "https://diarioversionfinal.com/mundo/primer-ministro-israeli-convoca-consejo-de-seguridad-nacional-ante-violencia/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/VCDaRjdp-image-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-25T18:34:03.640Z"
+  "lastUpdate": "2026-12-25T23:19:47.710Z"
 };
