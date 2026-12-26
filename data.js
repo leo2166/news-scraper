@@ -6,7 +6,7 @@ window.DASHBOARD_DATA = {
       "fechaValor": "Lunes, 28 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1023,40"
+      "usdt": "1070,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -15,9 +15,9 @@ window.DASHBOARD_DATA = {
   "news": [
     {
       "source": "Banca y Negocios",
-      "title": "Delcy Rodríguez proyecta duplicar la economía en cinco años durante su mensaje de Navidad",
-      "link": "https://www.bancaynegocios.com/delcy-rodriguez-proyecta-duplicar-la-economia-en-cinco-anos-durante-su-mensaje-de-navidad/",
-      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-25-at-11.18.09-AM.jpeg"
+      "title": "Economista recomienda limitar hasta 20% del ingreso familiar el crédito en aplicaciones BNPL",
+      "link": "https://www.bancaynegocios.com/economista-recomienda-limitar-hasta-20-del-ingreso-familiar-el-credito-en-aplicaciones-bnpl/",
+      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/12/BNPL-DEF.jpg"
     },
     {
       "source": "Infobae",
@@ -27,9 +27,9 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticia al Día",
-      "title": "Inameh anuncia lluvia en Maracaibo y otros estados la tarde de este 26-Dic",
-      "link": "https://noticialdia.com/principal/inameh-anuncia-lluvia-en-maracaibo-y-otros-estados-la-tarde-de-este-26-dic/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/plantilla-erne-2026-12-26T123123.329.webp?x19188"
+      "title": "Alcaldía de San Francisco impulsa plan integral de recuperación de plazas, parques y corredores viales",
+      "link": "https://noticialdia.com/al-dia/alcaldia-de-san-francisco-impulsa-plan-integral-de-recuperacion-de-plazas-parques-y-corredores-viales/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/plantilla-erne-2026-12-26T165104.540.webp?x19188"
     },
     {
       "source": "CNN en Español",
@@ -45,9 +45,9 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticiero Digital",
-      "title": "EMPRESA COLOMBIANA PLANEA OFRECER ALQUILER DE CARROS SIN TARJETA DE CRÉDITO EN VENEZUELA",
-      "link": "https://noticierodigital.com/2026/12/empresa-colombiana-planea-ofrecer-alquiler-de-carros-sin-tarjeta-de-credito-en-venezuela/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2025/03/carros-chinos-venezuela-627x376.jpg"
+      "title": "DELCY RODRÍGUEZ AFIRMA QUE HAN OTORGADO 27.000 SOLUCIONES HABITACIONALES TRAS LOS TERREMOTOS",
+      "link": "https://noticierodigital.com/2026/12/delcy-rodriguez-afirma-que-han-otorgado-27-000-soluciones-habitacionales-tras-los-terremotos/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/delcy-rodriguez-venezuela-5-627x376.jpg"
     },
     {
       "source": "La Verdad",
@@ -57,10 +57,10 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Diario Versión Final",
-      "title": "Al menos 17 muertos en Ecuador por deslizamientos de tierra: estragos en Perú y Paraguay por lluvias",
-      "link": "https://diarioversionfinal.com/mundo/al-menos-17-muertos-en-ecuador-por-deslizamientos-de-tierra-estragos-en-peru-y-paraguay-por-lluvias/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/MvYoEE7i-image-750x430.jpg"
+      "title": "Congreso de EE. UU. lanza una advertencia a Trump ante sus amenazas de intervenir en Cuba",
+      "link": "https://diarioversionfinal.com/mundo/congreso-de-ee-uu-lanza-una-advertencia-a-trump-ante-sus-amenazas-de-intervenir-en-cuba/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/iVkQuvU1-image-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-26T17:24:17.019Z"
+  "lastUpdate": "2026-12-26T21:26:53.474Z"
 };
