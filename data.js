@@ -62,5 +62,5 @@ window.DASHBOARD_DATA = {
       "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-26-at-1.08.57-AM-750x430.jpeg"
     }
   ],
-  "lastUpdate": "2026-12-26T04:48:27.621Z"
+  "lastUpdate": "2026-12-26T11:28:02.173Z"
 };
