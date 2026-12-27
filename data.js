@@ -6,7 +6,7 @@ window.DASHBOARD_DATA = {
       "fechaValor": "Lunes, 28 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1070,00"
+      "usdt": "1110,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -15,21 +15,21 @@ window.DASHBOARD_DATA = {
   "news": [
     {
       "source": "Banca y Negocios",
-      "title": "Economista recomienda limitar hasta 20% del ingreso familiar el crédito en aplicaciones BNPL",
-      "link": "https://www.bancaynegocios.com/economista-recomienda-limitar-hasta-20-del-ingreso-familiar-el-credito-en-aplicaciones-bnpl/",
-      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/12/BNPL-DEF.jpg"
+      "title": "#Claves La economía venezolana en 2026: los hitos de una reconfiguración aún incierta",
+      "link": "https://www.bancaynegocios.com/claves-la-economia-venezolana-en-2026-los-hitos-de-una-reconfiguracion-aun-incierta/",
+      "image": "https://www.bancaynegocios.com/wp-content/uploads/2024/07/venezuela-economia.jpg"
     },
     {
       "source": "Infobae",
-      "title": "El general que advirtió sobre el militarismo en la Fuerza Armada y propone refundar la doctrina de la institución",
-      "link": "https://www.infobae.com/venezuela/2026/12/25/el-general-que-advirtio-sobre-el-militarismo-en-la-fuerza-armada-y-propone-refundar-la-doctrina-de-la-institucion/",
-      "image": "https://www.infobae.com/resizer/v2/AIMWN4DMMVGENJ3FI4R5EGGT6E.JPG?auth=286bc043957c320f5db6ec702adad32c5eb9292fa357d2ae1c0dc3352d5be11a&smart=true&width=350&height=197&quality=85"
+      "title": "Un imperio de 25 empresas: el negocio de la FANB que ocultó el ministro de Defensa de Venezuela en su reciente anuncio",
+      "link": "https://www.infobae.com/venezuela/2026/12/27/un-imperio-de-25-empresas-el-negocio-de-la-fanb-que-oculto-el-ministro-de-defensa-de-venezuela-en-su-reciente-anuncio/",
+      "image": "https://www.infobae.com/resizer/v2/YKZOCSAV2ZB5FFH7AONEJSU3TM.jpg?auth=9f3c9f830085c63dbc6155c18ebd2eec799f78424a35386d9abcb6c91ae047db&smart=true&width=350&height=197&quality=85"
     },
     {
       "source": "Noticia al Día",
-      "title": "San Benito de Palermo: la historia detrás de una tradición zuliana",
-      "link": "https://noticialdia.com/zulia/san-benito-de-palermo-la-historia-detras-de-una-tradicion-zuliana/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/PLANTILLA-WORDPRESS-2026-12-26T183228.107.webp?x19188"
+      "title": "Gobernador Luis Caldera y presidenta Delcy Rodríguez entregaron 431 viviendas en cinco urbanismos del Zulia",
+      "link": "https://noticialdia.com/?p=711850",
+      "image": null
     },
     {
       "source": "CNN en Español",
@@ -45,9 +45,9 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticiero Digital",
-      "title": "DELCY RODRÍGUEZ AFIRMA QUE HAN OTORGADO 27.000 SOLUCIONES HABITACIONALES TRAS LOS TERREMOTOS",
-      "link": "https://noticierodigital.com/2026/12/delcy-rodriguez-afirma-que-han-otorgado-27-000-soluciones-habitacionales-tras-los-terremotos/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/delcy-rodriguez-venezuela-5-627x376.jpg"
+      "title": "ALEJANDRO GRISANTI PROPONE UNA HOJA DE RUTA PARA LLEVAR EL SALARIO MÍNIMO A 300 DÓLARES",
+      "link": "https://noticierodigital.com/2026/12/alejandro-grisanti-propone-una-hoja-de-ruta-para-llevar-el-salario-minimo-a-300-dolares/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/alejandro-grisanti-627x376.jpg"
     },
     {
       "source": "La Verdad",
@@ -57,10 +57,10 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Diario Versión Final",
-      "title": "Congreso de EE. UU. lanza una advertencia a Trump ante sus amenazas de intervenir en Cuba",
-      "link": "https://diarioversionfinal.com/mundo/congreso-de-ee-uu-lanza-una-advertencia-a-trump-ante-sus-amenazas-de-intervenir-en-cuba/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/iVkQuvU1-image-750x430.jpg"
+      "title": "Alex Saab habría vendido a su socio Walid El Hage para su captura en Florida",
+      "link": "https://diarioversionfinal.com/mundo/alex-saab-habria-vendido-a-su-socio-walid-el-hage-para-su-captura-en-florida/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/Walid-Saab-27-12-2026-750x430.webp"
     }
   ],
-  "lastUpdate": "2026-12-27T08:17:09.282Z"
+  "lastUpdate": "2026-12-27T15:53:31.183Z"
 };
