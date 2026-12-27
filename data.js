@@ -27,9 +27,9 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticia al Día",
-      "title": "Maracaibo se paraliza: marea naranja abarrota \"El Grande\" para el duelo entre Águilas y Leones",
-      "link": "https://noticialdia.com/al-dia/maracaibo-se-paraliza-marea-naranja-abarrota-el-grande-para-el-duelo-entre-aguilas-y-leones/",
-      "image": null
+      "title": "San Benito de Palermo: la historia detrás de una tradición zuliana",
+      "link": "https://noticialdia.com/zulia/san-benito-de-palermo-la-historia-detras-de-una-tradicion-zuliana/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/PLANTILLA-WORDPRESS-2026-12-26T183228.107.webp?x19188"
     },
     {
       "source": "CNN en Español",
@@ -39,9 +39,9 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Ministerio de Transporte gestiona nuevas rutas aéreas desde Italia, México y EE.UU. para inicios de 2027",
-      "link": "https://noticiasvenevision.com/noticias/politica/ministerio-de-transporte-gestiona-nuevas-rutas-aereas-desde-italia-mexico-y-eeuu-para-inicios-de-2027",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/captura-de-pantalla-2026-12-26-181442-46b817.png"
+      "title": "Williams Dávila exige justicia transicional tras órdenes de arresto contra exfuncionarios de la DGCIM",
+      "link": "https://noticiasvenevision.com/noticias/politica/williams-davila-exige-justicia-transicional-tras-ordenes-de-arresto-contra-exfuncionarios-de-la-dgcim",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/cre_-_comissao_de_relacoes_exteriores_e_defesa_nacional_24963262050-a0e594.jpg"
     },
     {
       "source": "Noticiero Digital",
@@ -62,5 +62,5 @@ window.DASHBOARD_DATA = {
       "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/iVkQuvU1-image-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-27T01:12:51.401Z"
+  "lastUpdate": "2026-12-27T08:17:09.282Z"
 };
