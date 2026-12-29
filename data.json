@@ -1,12 +1,12 @@
 {
   "rates": {
     "bcv": {
-      "usd": "949,22",
-      "eur": "1012,83",
-      "fechaValor": "Lunes, 28 Diciembre 2026"
+      "usd": "950,05",
+      "eur": "1013,56",
+      "fechaValor": "Martes, 29 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1105,00"
+      "usdt": "1100,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -15,39 +15,39 @@
   "news": [
     {
       "source": "Banca y Negocios",
-      "title": "#Claves La economía venezolana en 2026: los hitos de una reconfiguración aún incierta",
-      "link": "https://www.bancaynegocios.com/claves-la-economia-venezolana-en-2026-los-hitos-de-una-reconfiguracion-aun-incierta/",
-      "image": "https://www.bancaynegocios.com/wp-content/uploads/2024/07/venezuela-economia.jpg"
+      "title": "Presidenta Delcy Rodríguez puso el ejecútese a las leyes que reforman el sistema tributario",
+      "link": "https://www.bancaynegocios.com/presidenta-delcy-rodriguez-puso-el-ejecutese-a-las-leyes-que-reforman-el-sistema-tributario/",
+      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/07/DelcyRodriguezFirmaReglamentoLeyHidrocarburo.jpg"
     },
     {
       "source": "Infobae",
-      "title": "Comienza la cuenta regresiva para la renovación del Tribunal Supremo de Justicia de Venezuela",
-      "link": "https://www.infobae.com/venezuela/2026/12/28/comienza-la-cuenta-regresiva-para-la-renovacion-del-tribunal-supremo-de-justicia-de-venezuela/",
-      "image": "https://www.infobae.com/resizer/v2/X5AKQBP4WRHE5CQHQ73EROTAAM?auth=fe27aeb3c05d2772d73d7753586295753742883406f97a303a0ccaa014f50d2a&smart=true&width=350&height=197&quality=85"
+      "title": "María Corina Machado respaldó el operativo de EEUU en Cuba y afirmó que la libertad de la isla es un “imperativo moral”",
+      "link": "https://www.infobae.com/venezuela/2026/12/29/maria-corina-machado-respaldo-el-oeprativo-de-eeuu-en-cuba-y-afirmo-que-la-libertad-de-la-isla-es-un-imperativo-moral/",
+      "image": "https://www.infobae.com/resizer/v2/QZ3SRPSUOZHGRMKKK527XQIIXY.JPG?auth=e01b12b2ef286267172f60eb4bce5024cb36484ec34dde78aa5fbebfb97f48e0&smart=true&width=350&height=197&quality=85"
     },
     {
       "source": "Noticia al Día",
-      "title": "Extravían cartera con documentos del Dr. Rogelio Molero en las inmediaciones de Lago Mall",
-      "link": "https://noticialdia.com/zulia/servicio-publico/extravian-cartera-con-documentos-del-dr-rogelio-molero-en-las-inmediaciones-de-lago-mall/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/plantilla-erne-2026-12-28T142157.401.webp?x19188"
+      "title": "Comisión Presidencial refuerza vigilancia hidroclimática ante pico de El Niño previsto para enero de 2027",
+      "link": "https://noticialdia.com/al-dia/comision-presidencial-refuerza-vigilancia-hidroclimatica-ante-pico-de-el-nino-previsto-para-enero-de-2027/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/v-efe-2026-12-28T210315.563.webp?x19188"
     },
     {
       "source": "CNN en Español",
-      "title": "Trump afirma que Cuba representaba una \"amenaza directa\" para EE.UU.",
+      "title": "Trump advierte a Cuba: EE.UU. podría ir “hasta el final”",
       "link": "https://cnnespanol.cnn.com/2026/12/28/mundo/live-news/estados-unidos-lanza-un-ataque-contra-cuba-live-trax",
-      "image": "https://media.cnn.com/api/v1/images/stellar/prod/2026-12-28t115915z-1207415703-rc2zgpa0fp3g-rtrmadp-3-cuba-crisis-usa-20261228132825912.jpg?c=16x9&q=h_270,w_480,c_fill"
+      "image": "https://media.cnn.com/api/v1/images/stellar/prod/basecubana.jpg?c=16x9&q=h_720,w_1280,c_fill"
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Líderes políticos venezolanos se pronuncian tras operación militar de Estados Unidos contra Cuba",
-      "link": "https://noticiasvenevision.com/noticias/politica/lideres-politicos-venezolanos-se-pronuncian-tras-operacion-militar-de-estados-unidos-contra-cuba",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/eeuu-planifica-una-posible-operacion-militar-en-cuba-segun-fuentes-73950-4c2c23.jpg"
+      "title": "Familiares de presos políticos se reúnen con Dinorah Figuera para exigir la liberación de más de 100 detenidos antes de Año Nuevo",
+      "link": "https://noticiasvenevision.com/noticias/politica/familiares-de-presos-politicos-se-reunen-con-dinorah-figuera-para-exigir-la-liberacion-de-mas-de-100-detenidos-antes-de-ano-nuevo",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/encuentro---familiares-activistas-y-expresos-polticos-no-cesan--el-reencuentro-debe-ser-de-tod-3-8d12af.png"
     },
     {
       "source": "Noticiero Digital",
-      "title": "EDMUNDO GONZÁLEZ TRAS ATAQUE DE EE .UU. A CUBA: «DEBERÍAMOS PENSAR EN LOS CUBANOS»",
-      "link": "https://noticierodigital.com/2026/12/edmundo-gonzalez-tras-ataque-de-ee-uu-a-cuba-deberiamos-pensar-en-los-cubanos/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2025/01/edmundo-gonzalez-2422-627x376.jpg"
+      "title": "DINORAH FIGUERA VALORÓ EL «GRAN ESFUERZO» DE TRUMP POR «CAMBIOS SUSTANCIALES» EN CUBA",
+      "link": "https://noticierodigital.com/2026/12/dinorah-figuera-valoro-el-gran-esfuerzo-de-trump-por-cambios-sustanciales-en-cuba/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2026/10/dinorah-figuera-627x376.jpg"
     },
     {
       "source": "La Verdad",
@@ -57,10 +57,10 @@
     },
     {
       "source": "Diario Versión Final",
-      "title": "El Papa León XIV adopta un perro chow chow llamado Max",
-      "link": "https://diarioversionfinal.com/mundo/el-papa-leon-xiv-adopta-un-perro-chow-chow-llamado-max/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/MAX-750x430.jpeg"
+      "title": "Putin reconoce responsabilidad por misil ruso en espacio aéreo finlandés",
+      "link": "https://diarioversionfinal.com/mundo/putin-reconoce-responsabilidad-por-misil-ruso-en-espacio-aereo-finlandes/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/04/Putin-09-04-2026-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-28T18:38:14.806Z"
+  "lastUpdate": "2026-12-29T02:11:40.886Z"
 }
