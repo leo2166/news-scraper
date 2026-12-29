@@ -6,7 +6,7 @@ window.DASHBOARD_DATA = {
       "fechaValor": "Martes, 29 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1101,00"
+      "usdt": "1105,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -21,46 +21,46 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Infobae",
-      "title": "María Corina Machado respaldó el operativo de EEUU en Cuba y afirmó que la libertad de la isla es un “imperativo moral”",
-      "link": "https://www.infobae.com/venezuela/2026/12/29/maria-corina-machado-respaldo-el-oeprativo-de-eeuu-en-cuba-y-afirmo-que-la-libertad-de-la-isla-es-un-imperativo-moral/",
-      "image": "https://www.infobae.com/resizer/v2/QZ3SRPSUOZHGRMKKK527XQIIXY.JPG?auth=e01b12b2ef286267172f60eb4bce5024cb36484ec34dde78aa5fbebfb97f48e0&smart=true&width=350&height=197&quality=85"
+      "title": "Diputado indígena entregó a la Fiscalía la lista de 55 presos, entre políticos y comunes: pidió indulto o excarcelación",
+      "link": "https://www.infobae.com/venezuela/2026/12/29/diputado-indigena-entrego-a-la-fiscalia-la-lista-de-55-presos-entre-politicos-y-comunes-pidio-indulto-o-excarcelacion/",
+      "image": "https://www.infobae.com/resizer/v2/CZS72TESEVDM7HBK6XEGAFBM7E.png?auth=3870068cca782f9609d85ebceb61f44d6702521f2c39d4d71e868d8dfabcecb8&smart=true&width=350&height=197&quality=85"
     },
     {
       "source": "Noticia al Día",
-      "title": "Comisión Presidencial refuerza vigilancia hidroclimática ante pico de El Niño previsto para enero de 2027",
-      "link": "https://noticialdia.com/al-dia/comision-presidencial-refuerza-vigilancia-hidroclimatica-ante-pico-de-el-nino-previsto-para-enero-de-2027/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/v-efe-2026-12-28T210315.563.webp?x19188"
+      "title": "Alcaldía de Maracaibo suma 150 techos rehabilitados en diversas parroquias",
+      "link": "https://noticialdia.com/?p=712940",
+      "image": null
     },
     {
       "source": "CNN en Español",
-      "title": "Trump advierte a Cuba: EE.UU. podría ir “hasta el final”",
-      "link": "https://cnnespanol.cnn.com/2026/12/28/mundo/live-news/estados-unidos-lanza-un-ataque-contra-cuba-live-trax",
-      "image": "https://media.cnn.com/api/v1/images/stellar/prod/c-2026-12-28t154524z-555309946-rc23hpa8k9rv-rtrmadp-3-usa-trump-20261229061951171.jpg?c=16x9&q=h_720,w_1280,c_fill"
+      "title": "Legal Terms and Privacy",
+      "link": "https://cnnespanol.cnn.com/terms",
+      "image": "https://www.cnn.com/media/sites/cnn/cnn.svg"
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Familiares de presos políticos se reúnen con Dinorah Figuera para exigir la liberación de más de 100 detenidos antes de Año Nuevo",
-      "link": "https://noticiasvenevision.com/noticias/politica/familiares-de-presos-politicos-se-reunen-con-dinorah-figuera-para-exigir-la-liberacion-de-mas-de-100-detenidos-antes-de-ano-nuevo",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/encuentro---familiares-activistas-y-expresos-polticos-no-cesan--el-reencuentro-debe-ser-de-tod-3-8d12af.png"
+      "title": "Diputado Luis Florido reporta 1.343 postulaciones y cerca de 1.000 entrevistas en el proceso de renovación judicial",
+      "link": "https://noticiasvenevision.com/noticias/politica/diputado-luis-florido-reporta-1343-postulaciones-y-cerca-de-1000-entrevistas-en-el-proceso-de-renovacion-judicial",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/luis-florido-3712-dcab2a-c96fd7.jpg"
     },
     {
       "source": "Noticiero Digital",
-      "title": "DINORAH FIGUERA VALORÓ EL «GRAN ESFUERZO» DE TRUMP POR «CAMBIOS SUSTANCIALES» EN CUBA",
-      "link": "https://noticierodigital.com/2026/12/dinorah-figuera-valoro-el-gran-esfuerzo-de-trump-por-cambios-sustanciales-en-cuba/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2026/10/dinorah-figuera-627x376.jpg"
+      "title": "«EL RÉGIMEN CUBANO ESTÁ EN UN CALLEJÓN SIN SALIDA», AFIRMÓ EXPERTO DE CRISIS GROUP",
+      "link": "https://noticierodigital.com/2026/12/el-regimen-cubano-esta-en-un-callejon-sin-salida-afirmo-experto-de-crisis-group/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2020/09/miguel-diaz-canel-21sep2020.jpg"
     },
     {
       "source": "La Verdad",
-      "title": "Difunden imágenes de la destrucción causada por el ataque de EE. UU. en Cuba",
-      "link": "https://laverdad.com/difunden-imagenes-de-la-destruccion-causada-por-el-ataque-de-ee-uu-en-cuba/",
-      "image": "https://laverdad.com/wp-content/uploads/2026/12/Cuba-imagenes-ataque.jpg"
+      "title": "Detienen en Colombia a 14 presuntos miembros de facción del “Tren de Aragua”: 7 son venezolanos",
+      "link": "https://laverdad.com/detienen-en-colombia-a-14-presuntos-miembros-de-faccion-del-tren-de-aragua-7-son-venezolanos/",
+      "image": "https://laverdad.com/wp-content/uploads/2026/12/Detenidos-Colombia-faccion-Tren-de-Aragua.jpg"
     },
     {
       "source": "Diario Versión Final",
-      "title": "Putin reconoce responsabilidad por misil ruso en espacio aéreo finlandés",
-      "link": "https://diarioversionfinal.com/mundo/putin-reconoce-responsabilidad-por-misil-ruso-en-espacio-aereo-finlandes/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/04/Putin-09-04-2026-750x430.jpg"
+      "title": "\"Esa gente no tiene piedad\": custodio herido relata el bombardeo estadounidense en Cuba",
+      "link": "https://diarioversionfinal.com/mundo/esa-gente-no-tiene-piedad-custodio-herido-relata-el-bombardeo-estadounidense-en-cuba/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/P4gIwX4J-image-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-29T10:29:43.102Z"
+  "lastUpdate": "2026-12-29T18:32:12.033Z"
 };
