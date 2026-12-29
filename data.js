@@ -6,7 +6,7 @@ window.DASHBOARD_DATA = {
       "fechaValor": "Martes, 29 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1100,00"
+      "usdt": "1101,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -35,7 +35,7 @@ window.DASHBOARD_DATA = {
       "source": "CNN en Español",
       "title": "Trump advierte a Cuba: EE.UU. podría ir “hasta el final”",
       "link": "https://cnnespanol.cnn.com/2026/12/28/mundo/live-news/estados-unidos-lanza-un-ataque-contra-cuba-live-trax",
-      "image": "https://media.cnn.com/api/v1/images/stellar/prod/basecubana.jpg?c=16x9&q=h_720,w_1280,c_fill"
+      "image": "https://media.cnn.com/api/v1/images/stellar/prod/c-2026-12-28t154524z-555309946-rc23hpa8k9rv-rtrmadp-3-usa-trump-20261229061951171.jpg?c=16x9&q=h_720,w_1280,c_fill"
     },
     {
       "source": "Noticias Venevisión",
@@ -62,5 +62,5 @@ window.DASHBOARD_DATA = {
       "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/04/Putin-09-04-2026-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-29T02:11:40.886Z"
+  "lastUpdate": "2026-12-29T10:29:43.102Z"
 };
