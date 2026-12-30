@@ -6,7 +6,7 @@ window.DASHBOARD_DATA = {
       "fechaValor": "Miércoles, 30 Diciembre 2026"
     },
     "binance": {
-      "usdt": "1105,31"
+      "usdt": "1108,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -15,21 +15,21 @@ window.DASHBOARD_DATA = {
   "news": [
     {
       "source": "Banca y Negocios",
-      "title": "Presidenta Delcy Rodríguez puso el ejecútese a las leyes que reforman el sistema tributario",
-      "link": "https://www.bancaynegocios.com/presidenta-delcy-rodriguez-puso-el-ejecutese-a-las-leyes-que-reforman-el-sistema-tributario/",
-      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/07/DelcyRodriguezFirmaReglamentoLeyHidrocarburo.jpg"
+      "title": "#Claves: Los cambios más relevantes del Código Orgánico Tributario publicado en Gaceta Oficial",
+      "link": "https://www.bancaynegocios.com/claves-los-cambios-mas-relevantes-del-codigo-organico-tributario-publicado-en-gaceta-oficial/",
+      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/03/DECRETOS-GACETA-OFICIAL.jpg"
     },
     {
       "source": "Infobae",
-      "title": "Aerolínea venezolana cancela dos vuelos entre Valencia y La Habana",
-      "link": "https://www.infobae.com/cuba/2026/12/30/aerolinea-venezolana-cancela-dos-vuelos-entre-valencia-y-la-habana/",
-      "image": "https://www.infobae.com/resizer/v2/7WHX2CDP3BAWND5CVW2BWW3XJE.jpg?auth=f82d13e46dd8ce000a198d98526051d62a58372669e7d207232b9a9e0ef1746c&smart=true&width=350&height=197&quality=85"
+      "title": "Fedecámaras destaca que acuerdo con la UE servirá para estabilizar y modernizar la economía de Venezuela",
+      "link": "https://www.infobae.com/venezuela/2026/12/30/fedecamaras-destaca-que-acuerdo-con-la-ue-servira-para-estabilizar-y-modernizar-la-economia-de-venezuela/",
+      "image": "https://www.infobae.com/resizer/v2/XAOQOCGRT5BK7PBFHII25BTXPM.JPG?auth=b805ff34559f01a88f41c824d8d6d3387b43ab599a569ab2a046e35b0a31a9c8&smart=true&width=350&height=197&quality=85"
     },
     {
       "source": "Noticia al Día",
-      "title": "Promulgan Ley de Remisión de Deudas Tributarias y Amnistía Fiscal en Gaceta Oficial",
-      "link": "https://noticialdia.com/al-dia/promulgan-ley-de-remision-de-deudas-tributarias-y-amnistia-fiscal-en-gaceta-oficial/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/08/Diseno-sin-titulo-14-5.webp?x19188"
+      "title": "Castilletes: Un destino para soltar, sanar y cerrar el año con \"broche de oro\"",
+      "link": "https://noticialdia.com/zulia/castilletes-un-destino-para-soltar-sanar-y-cerrar-el-ano-con-broche-de-oro/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/IMG_20261219_123346_207-scaled.webp?x19188"
     },
     {
       "source": "CNN en Español",
@@ -39,28 +39,28 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Yván Gil informó sobre prórroga del horario laboral especial en la Administración Pública por el fenómeno El Niño",
-      "link": "https://noticiasvenevision.com/noticias/politica/yvan-gil-informo-sobre-prorroga-del-horario-laboral-especial-en-la-administracion-publica-por-el-fenomeno-el-nino",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/images-2-0855d4.jpg"
+      "title": "CIDH otorga medidas cautelares a Robinson Pirela Aguirre y a su núcleo familiar en Venezuela",
+      "link": "https://noticiasvenevision.com/noticias/politica/cidh-otorga-medidas-cautelares-a-robinson-pirela-aguirre-y-a-su-nucleo-familiar-en-venezuela",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/logo_cidh-2-e1777513965905-6eb7c5.jpg"
     },
     {
       "source": "Noticiero Digital",
-      "title": "EE. UU. IMPUTA A OTRO EMPRESARIO VENEZOLANO POR DESVÍO MILLONARIO EN NEGOCIOS DEL CLAP",
-      "link": "https://noticierodigital.com/2026/12/ee-uu-imputa-a-otro-empresario-venezolano-por-desvio-millonario-en-negocios-del-clap/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2025/05/departamento-de-estado-de-eeuu-627x376.jpg"
+      "title": "ASIGNAN «BONO CULTORES POPULARES» EQUIVALENTE A 49 DÓLARES",
+      "link": "https://noticierodigital.com/2026/12/asignan-bono-cultores-populares-equivalente-a-49-dolares/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2022/12/bonos-sistemapatria-19dic2022.jpg"
     },
     {
       "source": "La Verdad",
-      "title": "Detienen en Colombia a 14 presuntos miembros de facción del “Tren de Aragua”: 7 son venezolanos",
-      "link": "https://laverdad.com/detienen-en-colombia-a-14-presuntos-miembros-de-faccion-del-tren-de-aragua-7-son-venezolanos/",
-      "image": "https://laverdad.com/wp-content/uploads/2026/12/Detenidos-Colombia-faccion-Tren-de-Aragua.jpg"
+      "title": "Díaz-Canel insiste: No estamos dispuestos a “rendirnos, arrodillarnos” ante EE. UU.",
+      "link": "https://laverdad.com/diaz-canel-insiste-no-estamos-dispuestos-a-rendirnos-arrodillarnos-ante-ee-uu/",
+      "image": "https://laverdad.com/wp-content/uploads/2026/12/MIguel-Diaz-Canel.jpg"
     },
     {
       "source": "Diario Versión Final",
-      "title": "Rubio advirtió a \"Raulito\", nieto de Raúl Castro, sobre nuevas acciones militares si no hay acuerdo",
-      "link": "https://diarioversionfinal.com/mundo/rubio-advirtio-a-raulito-nieto-de-raul-castro-sobre-nuevas-acciones-militares-si-no-hay-acuerdo/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/09/images-13-678x430.jpg"
+      "title": "José Manuel Restrepo responde a Iván Cepeda sobre acuerdo comercial con EE.UU.",
+      "link": "https://diarioversionfinal.com/mundo/jose-manuel-restrepo-responde-a-ivan-cepeda-sobre-acuerdo-comercial-con-ee-uu/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/vdBNRXOi-image-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-30T07:39:16.059Z"
+  "lastUpdate": "2026-12-30T15:48:29.187Z"
 };
