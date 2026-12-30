@@ -1,12 +1,12 @@
 window.DASHBOARD_DATA = {
   "rates": {
     "bcv": {
-      "usd": "950,65",
-      "eur": "1014,43",
-      "fechaValor": "Miércoles, 30 Diciembre 2026"
+      "usd": "950,77",
+      "eur": "1009,72",
+      "fechaValor": "Lunes, 04 Enero 2027"
     },
     "binance": {
-      "usdt": "1108,00"
+      "usdt": "1120,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -27,9 +27,9 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticia al Día",
-      "title": "Castilletes: Un destino para soltar, sanar y cerrar el año con \"broche de oro\"",
-      "link": "https://noticialdia.com/zulia/castilletes-un-destino-para-soltar-sanar-y-cerrar-el-ano-con-broche-de-oro/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/IMG_20261219_123346_207-scaled.webp?x19188"
+      "title": "Aprobada la Reforma de la Ordenanza de Actividades Económicas de Maracaibo",
+      "link": "https://noticialdia.com/al-dia/aprobada-la-reforma-de-la-ordenanza-de-actividades-economicas-de-maracaibo/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/plantilla-erne-2026-12-30T172917.299.webp?x19188"
     },
     {
       "source": "CNN en Español",
@@ -39,28 +39,28 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticias Venevisión",
-      "title": "CIDH otorga medidas cautelares a Robinson Pirela Aguirre y a su núcleo familiar en Venezuela",
-      "link": "https://noticiasvenevision.com/noticias/politica/cidh-otorga-medidas-cautelares-a-robinson-pirela-aguirre-y-a-su-nucleo-familiar-en-venezuela",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/logo_cidh-2-e1777513965905-6eb7c5.jpg"
+      "title": "Miguel Pérez Pirela anunció que Venezuela actualizó relación con CAF para acceder a financiamiento multilateral",
+      "link": "https://noticiasvenevision.com/noticias/politica/miguel-perez-pirela-anuncio-que-venezuela-actualizo-relacion-con-caf-para-acceder-a-financiamiento-multilateral",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/plantillas-post-ori-18-035002.png"
     },
     {
       "source": "Noticiero Digital",
-      "title": "ASIGNAN «BONO CULTORES POPULARES» EQUIVALENTE A 49 DÓLARES",
-      "link": "https://noticierodigital.com/2026/12/asignan-bono-cultores-populares-equivalente-a-49-dolares/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2022/12/bonos-sistemapatria-19dic2022.jpg"
+      "title": "ECONOMÍA VENEZOLANA PODRÍA CRECER 12,8% EN 2027, «PERO NO ES EL LLEGADERO»: ASDRÚBAL OLIVEROS",
+      "link": "https://noticierodigital.com/2026/12/economia-venezolana-podria-crecer-128-en-2027-pero-no-es-el-llegadero-asdrubal-oliveros/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2026/11/Anadir-un-titulo-1-2-627x376.png"
     },
     {
       "source": "La Verdad",
-      "title": "Díaz-Canel insiste: No estamos dispuestos a “rendirnos, arrodillarnos” ante EE. UU.",
-      "link": "https://laverdad.com/diaz-canel-insiste-no-estamos-dispuestos-a-rendirnos-arrodillarnos-ante-ee-uu/",
-      "image": "https://laverdad.com/wp-content/uploads/2026/12/MIguel-Diaz-Canel.jpg"
+      "title": "Suben a 80 los muertos por el alud en carretera del sureste de Perú",
+      "link": "https://laverdad.com/suben-a-80-los-muertos-por-el-alud-en-carretera-del-sureste-de-peru/",
+      "image": "https://laverdad.com/wp-content/uploads/2026/12/Alud-Peru.jpg"
     },
     {
       "source": "Diario Versión Final",
-      "title": "José Manuel Restrepo responde a Iván Cepeda sobre acuerdo comercial con EE.UU.",
-      "link": "https://diarioversionfinal.com/mundo/jose-manuel-restrepo-responde-a-ivan-cepeda-sobre-acuerdo-comercial-con-ee-uu/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/vdBNRXOi-image-750x430.jpg"
+      "title": "Tribunal Supremo de Brasil ratifica condena de 27 años a Jair Bolsonaro",
+      "link": "https://diarioversionfinal.com/mundo/tribunal-supremo-de-brasil-ratifica-condena-de-27-anos-a-jair-bolsonaro/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/CiRAMCVC-image-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-30T15:48:29.187Z"
+  "lastUpdate": "2026-12-30T21:49:53.628Z"
 };
