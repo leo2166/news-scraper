@@ -6,7 +6,7 @@ window.DASHBOARD_DATA = {
       "fechaValor": "Lunes, 04 Enero 2027"
     },
     "binance": {
-      "usdt": "1120,00"
+      "usdt": "1113,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -15,9 +15,9 @@ window.DASHBOARD_DATA = {
   "news": [
     {
       "source": "Banca y Negocios",
-      "title": "#Claves: Los cambios más relevantes del Código Orgánico Tributario publicado en Gaceta Oficial",
-      "link": "https://www.bancaynegocios.com/claves-los-cambios-mas-relevantes-del-codigo-organico-tributario-publicado-en-gaceta-oficial/",
-      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/03/DECRETOS-GACETA-OFICIAL.jpg"
+      "title": "Sistema Patria cierra 2026 con batería de bonos para empleados y jubilados de la Administración Pública",
+      "link": "https://www.bancaynegocios.com/sistema-patria-cierra-2026-con-bateria-de-bonos-a-distintos-segmentos-de-la-administracion-publica/",
+      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/12/BONOS-SISTEMA-PATRIA-NUEVA.jpg"
     },
     {
       "source": "Infobae",
@@ -27,9 +27,9 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticia al Día",
-      "title": "El regreso a la vida de Marilin, la zuliana que solo quería pedir perdón",
-      "link": "https://noticialdia.com/zulia/el-regreso-a-la-vida-de-marilin-la-zuliana-que-solo-queria-pedir-perdon/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/PLANTILLA-WORDPRESS-2026-12-30T211731.620.webp?x19188"
+      "title": "Muere joven de 18 años tras presunto ataque de su hermana en JEL",
+      "link": "https://noticialdia.com/al-dia/muere-joven-de-18-anos-tras-presunto-ataque-de-su-hermana-en-jel/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/Plantilla-kelly-2026-12-31T125103.414.webp?x19188"
     },
     {
       "source": "CNN en Español",
@@ -39,15 +39,15 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Delcy Rodríguez envía mensaje navideño de esperanza, reencuentro y crecimiento económico para Venezuela",
-      "link": "https://noticiasvenevision.com/noticias/politica/delcy-rodriguez-envia-mensaje-navideno-de-esperanza-reencuentro-y-crecimiento-economico-para-venezuela",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/delcy-indultos-5-ee06d9.png"
+      "title": "Veppex propuso a Marco Rubio crear una mesa técnica para la reforma de la Fuerza Armada venezolana",
+      "link": "https://noticiasvenevision.com/noticias/politica/veppex-propuso-a-marco-rubio-crear-una-mesa-tecnica-para-la-reforma-de-la-fuerza-armada-venezolana",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/plantillas-post-ori-24-7cf03c.png"
     },
     {
       "source": "Noticiero Digital",
-      "title": "ECONOMÍA VENEZOLANA PODRÍA CRECER 12,8% EN 2027, «PERO NO ES EL LLEGADERO»: ASDRÚBAL OLIVEROS",
-      "link": "https://noticierodigital.com/2026/12/economia-venezolana-podria-crecer-128-en-2027-pero-no-es-el-llegadero-asdrubal-oliveros/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2026/11/Anadir-un-titulo-1-2-627x376.png"
+      "title": "CONOZCA LOS NUEVOS BONOS ASIGNADOS A TRAVÉS DEL SISTEMA PATRIA",
+      "link": "https://noticierodigital.com/2026/12/conozca-los-nuevos-bonos-asignados-a-traves-del-sistema-patria/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2022/12/bonos-sistemapatria-19dic2022.jpg"
     },
     {
       "source": "La Verdad",
@@ -57,10 +57,10 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Diario Versión Final",
-      "title": "Al menos 25 muertos por la nevada más intensa en décadas en Cachemira",
-      "link": "https://diarioversionfinal.com/mundo/al-menos-25-muertos-por-la-nevada-mas-intensa-en-decadas-en-cachemira/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/zpioDqSd-image-750x430.jpg"
+      "title": "El Pentágono advierte sobre la estrategia nuclear de China",
+      "link": "https://diarioversionfinal.com/mundo/el-pentagono-advierte-sobre-la-estrategia-nuclear-de-china/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/YHrQzCjc-image-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-31T10:15:43.920Z"
+  "lastUpdate": "2026-12-31T18:26:03.226Z"
 };
