@@ -27,9 +27,9 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticia al Día",
-      "title": "Aprobada la Reforma de la Ordenanza de Actividades Económicas de Maracaibo",
-      "link": "https://noticialdia.com/al-dia/aprobada-la-reforma-de-la-ordenanza-de-actividades-economicas-de-maracaibo/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/plantilla-erne-2026-12-30T172917.299.webp?x19188"
+      "title": "El regreso a la vida de Marilin, la zuliana que solo quería pedir perdón",
+      "link": "https://noticialdia.com/zulia/el-regreso-a-la-vida-de-marilin-la-zuliana-que-solo-queria-pedir-perdon/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/PLANTILLA-WORDPRESS-2026-12-30T211731.620.webp?x19188"
     },
     {
       "source": "CNN en Español",
@@ -39,15 +39,15 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Miguel Pérez Pirela anunció que Venezuela actualizó relación con CAF para acceder a financiamiento multilateral",
-      "link": "https://noticiasvenevision.com/noticias/politica/miguel-perez-pirela-anuncio-que-venezuela-actualizo-relacion-con-caf-para-acceder-a-financiamiento-multilateral",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/plantillas-post-ori-18-035002.png"
+      "title": "Delcy Rodríguez envía mensaje navideño de esperanza, reencuentro y crecimiento económico para Venezuela",
+      "link": "https://noticiasvenevision.com/noticias/politica/delcy-rodriguez-envia-mensaje-navideno-de-esperanza-reencuentro-y-crecimiento-economico-para-venezuela",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/delcy-indultos-5-ee06d9.png"
     },
     {
       "source": "Noticiero Digital",
-      "title": "ECONOMÍA VENEZOLANA PODRÍA CRECER 12,8% EN 2027, «PERO NO ES EL LLEGADERO»: ASDRÚBAL OLIVEROS",
-      "link": "https://noticierodigital.com/2026/12/economia-venezolana-podria-crecer-128-en-2027-pero-no-es-el-llegadero-asdrubal-oliveros/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2026/11/Anadir-un-titulo-1-2-627x376.png"
+      "title": "CRUZ ROJA VENEZOLANA DESTACÓ LOGROS DE 2026: MÁS DE 1600 VOLUNTARIOS ATENDIERON A AFECTADOS POR DOBLETE SÍSMICO",
+      "link": "https://noticierodigital.com/2026/12/cruz-roja-venezolana-destaco-logros-de-2026-mas-de-1600-voluntarios-atendieron-a-afectados-por-doblete-sismico/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2026/12/DD__7452.jpg-scaled-1-627x376.jpeg"
     },
     {
       "source": "La Verdad",
@@ -62,5 +62,5 @@ window.DASHBOARD_DATA = {
       "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/CiRAMCVC-image-750x430.jpg"
     }
   ],
-  "lastUpdate": "2026-12-30T21:49:53.628Z"
+  "lastUpdate": "2026-12-31T02:12:00.788Z"
 };
