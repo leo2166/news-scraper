@@ -6,7 +6,7 @@
       "fechaValor": "Lunes, 04 Enero 2027"
     },
     "binance": {
-      "usdt": "1116,90"
+      "usdt": "1117,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -27,9 +27,9 @@
     },
     {
       "source": "Noticia al Día",
-      "title": "El Round Robin 2027 de la LVBP ya tiene su calendario definido para enero",
-      "link": "https://noticialdia.com/al-dia/el-round-robin-2027-de-la-lvbp-ya-tiene-su-calendario-definido-para-enero/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2026/12/Diseno-sin-titulo_20261231_175916_0000.webp?x19188"
+      "title": "El periodista José Andara reporta el primer accidente vial de 2027 en la Avenida 16 Guajira",
+      "link": "https://noticialdia.com/al-dia/el-periodista-jose-andara-reporta-el-primer-accidente-vial-de-2027-en-la-avenida-16-guajira/",
+      "image": "https://noticialdia.com/wp-content/firewall/uploads/2027/01/IMG_7807.webp?x19188"
     },
     {
       "source": "CNN en Español",
@@ -39,9 +39,9 @@
     },
     {
       "source": "Noticias Venevisión",
-      "title": "Familiares de presos políticos exigen su liberación este 31 de diciembre en caracas",
-      "link": "https://noticiasvenevision.com/noticias/politica/familiares-de-presos-politicos-exigen-su-liberacion-este-31-de-diciembre-en-caracas",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/2-2-1536x979.jpg-047723.webp"
+      "title": "“La recuperación económica es imparable”: Delcy Rodríguez presentó balance de gestión  en mensaje  de fin de año",
+      "link": "https://noticiasvenevision.com/noticias/politica/la-recuperacion-economica-es-imparable-delcy-rodriguez-presenta-balance-2026-desde-miraflores-y-proyecta-metas-para-2027",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/af2a7250-3b17-4164-b299-6c6b8180380f-fd0717.jpg"
     },
     {
       "source": "Noticiero Digital",
@@ -62,5 +62,5 @@
       "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/YHrQzCjc-image-750x430.jpg"
     }
   ],
-  "lastUpdate": "2027-01-01T00:00:50.933Z"
+  "lastUpdate": "2027-01-01T06:32:28.508Z"
 }
