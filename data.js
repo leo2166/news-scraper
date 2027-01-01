@@ -6,7 +6,7 @@ window.DASHBOARD_DATA = {
       "fechaValor": "Lunes, 04 Enero 2027"
     },
     "binance": {
-      "usdt": "1117,00"
+      "usdt": "1120,00"
     },
     "kontigo": {
       "usd": "N/A"
@@ -15,21 +15,21 @@ window.DASHBOARD_DATA = {
   "news": [
     {
       "source": "Banca y Negocios",
-      "title": "Sistema Patria cierra 2026 con batería de bonos para empleados y jubilados de la Administración Pública",
-      "link": "https://www.bancaynegocios.com/sistema-patria-cierra-2026-con-bateria-de-bonos-a-distintos-segmentos-de-la-administracion-publica/",
-      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/12/BONOS-SISTEMA-PATRIA-NUEVA.jpg"
+      "title": "#Proyecciones: 2027, el reto de convertir las buenas perspectivas en mejores realidades",
+      "link": "https://www.bancaynegocios.com/proyecciones-2027-el-reto-de-convertir-las-buenas-perspectivas-en-mejores-realidades/",
+      "image": "https://www.bancaynegocios.com/wp-content/uploads/2026/12/PERSPECTIVAS-2027-INFORME.jpeg"
     },
     {
       "source": "Infobae",
-      "title": "Advierten que Venezuela podría tener un crecimiento económico del 12,8% en 2027, pero con una elevada conflictividad social",
-      "link": "https://www.infobae.com/venezuela/2026/12/31/advierten-que-venezuela-podria-tener-un-crecimiento-economico-del-128-en-2027-pero-con-una-elevada-conflictividad-social/",
-      "image": "https://www.infobae.com/resizer/v2/IZ44YWFP6VA75EDQWGOEUHBNZM.jpg?auth=d1351d629f93bbb7ab6c7865fdca6cc3cfbc27bfad4427aefd2b4da2848d4089&smart=true&width=350&height=197&quality=85"
+      "title": "El discurso de fin de año de Delcy Rodríguez en Venezuela: 913 palabras sin mencionar a Cuba ni a Nicolás Maduro",
+      "link": "https://www.infobae.com/venezuela/2027/01/01/el-discurso-de-fin-de-ano-de-delcy-rodriguez-en-venezuela-913-palabras-sin-mencionar-a-cuba-ni-a-nicolas-maduro/",
+      "image": "https://www.infobae.com/resizer/v2/M3W7JWRBUNAMBP2Q225PZ5MCW4.jpg?auth=3d768ab454b5f21b6900a057367a0b951eba8bce0b8d02d638c397c72d49e44f&smart=true&width=350&height=197&quality=85"
     },
     {
       "source": "Noticia al Día",
-      "title": "El periodista José Andara reporta el primer accidente vial de 2027 en la Avenida 16 Guajira",
-      "link": "https://noticialdia.com/al-dia/el-periodista-jose-andara-reporta-el-primer-accidente-vial-de-2027-en-la-avenida-16-guajira/",
-      "image": "https://noticialdia.com/wp-content/firewall/uploads/2027/01/IMG_7807.webp?x19188"
+      "title": "Pasaje urbano en Venezuela queda fijado en Bs. 265,00 desde este 1 de enero",
+      "link": "https://noticialdia.com/al-dia/pasaje-urbano-en-venezuela-queda-fijado-en-bs-26500-desde-este-1-de-enero/",
+      "image": null
     },
     {
       "source": "CNN en Español",
@@ -39,15 +39,15 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Noticias Venevisión",
-      "title": "“La recuperación económica es imparable”: Delcy Rodríguez presentó balance de gestión  en mensaje  de fin de año",
-      "link": "https://noticiasvenevision.com/noticias/politica/la-recuperacion-economica-es-imparable-delcy-rodriguez-presenta-balance-2026-desde-miraflores-y-proyecta-metas-para-2027",
-      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/af2a7250-3b17-4164-b299-6c6b8180380f-fd0717.jpg"
+      "title": "Dinorah Figuera comparte mensaje de fin de año: “Balance y compromiso democrático 2026-2027”",
+      "link": "https://noticiasvenevision.com/noticias/politica/dinorah-figuera-comparte-mensaje-de-fin-de-ano-balance-y-compromiso-democratico-2026-2027",
+      "image": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/img_5398-4b0a0a.jpeg"
     },
     {
       "source": "Noticiero Digital",
-      "title": "ASÍ CIERRAN LOS INDICADORES EN EL MERCADO DE VALORES EN EL 2026",
-      "link": "https://noticierodigital.com/2026/12/asi-cierran-los-indicadores-en-el-mercado-de-valores-en-el-2026/",
-      "image": "https://noticierodigital.com/wp-content/uploads/2025/09/Diseno-sin-titulo-24-627x376.jpg"
+      "title": "«NINGÚN CRIMINAL ESTÁ POR ENCIMA DEL ESTADO»: DE LA ESPRIELLA CONFIRMÓ 2 MUERTOS TRAS ATENTADO EN PAMPLONA",
+      "link": "https://noticierodigital.com/2027/01/ningun-criminal-esta-por-encima-del-estado-de-la-espriella-confirmo-2-muertos-tras-atentado-en-pamplona/",
+      "image": "https://noticierodigital.com/wp-content/uploads/2027/01/Gemini_Generated_Image_4d411f89850f6db9-627x376.jpeg"
     },
     {
       "source": "La Verdad",
@@ -57,10 +57,10 @@ window.DASHBOARD_DATA = {
     },
     {
       "source": "Diario Versión Final",
-      "title": "El Pentágono advierte sobre la estrategia nuclear de China",
-      "link": "https://diarioversionfinal.com/mundo/el-pentagono-advierte-sobre-la-estrategia-nuclear-de-china/",
-      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/YHrQzCjc-image-750x430.jpg"
+      "title": "El Papa abre 2027 denunciando la decapitación de cristianos en Mozambique",
+      "link": "https://diarioversionfinal.com/mundo/el-papa-abre-2027-denunciando-la-decapitacion-de-cristianos-en-mozambique/",
+      "image": "https://media.diarioversionfinal.com/wp-content/uploads/2027/01/WhatsApp-Image-2027-01-01-at-12.11.08-PM-750x430.jpeg"
     }
   ],
-  "lastUpdate": "2027-01-01T06:32:28.508Z"
+  "lastUpdate": "2027-01-01T15:37:58.012Z"
 };
